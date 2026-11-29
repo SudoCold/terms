@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowDownAZ, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, BookOpen, BriefcaseBusiness, Check, ChevronRight, Clock3, Command, GraduationCap, Layers3, Search, Shuffle, Sparkles, TrendingUp, X } from 'lucide-react';
+import { ArrowDownAZ, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, BookOpen, BriefcaseBusiness, Check, ChevronRight, Clock3, GraduationCap, Layers3, RotateCcw, Search, Shuffle, Sparkles, TrendingUp, X } from 'lucide-react';
 import { categories, dailyTerm, filterTerms, terms } from './data/terms.js';
-import { readIds, writeIds } from './storage.js';
+import { readIds, readVisitedIds, writeIds } from './storage.js';
+import { randomTermIds } from './learning.js';
+import { version } from '../package.json';
 
 const categoryIcons = { Finance: TrendingUp, Business: BriefcaseBusiness, MBA: GraduationCap };
 const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
@@ -9,8 +11,10 @@ const descriptions = {
   library: ['Big ideas.', 'Clear definitions.', 'Your companion to the language of finance, business, and the MBA classroom.'],
   saved: ['Good ideas.', 'Worth keeping.', 'Your personal collection of concepts to come back to.'],
   recent: ['Keep learning.', 'Pick up here.', 'A little reminder of the ideas you’ve explored recently.'],
+  random: ['Ten little ideas.', 'A fresh perspective.', 'Explore up to ten unopened terms at your own pace. Your set stays here until you shuffle.'],
 };
-const pageLabels = { library: 'All terms', saved: 'Saved terms', recent: 'Recently viewed' };
+const pageLabels = { library: 'All terms', saved: 'Saved terms', recent: 'Recently viewed', random: 'Random 10' };
+const termHref = (id, view) => `#/term/${id}?from=${view}`;
 
 function useRoute() {
   const [route, setRoute] = useState(() => location.hash.slice(1) || '/library');
@@ -57,14 +61,20 @@ export default function App() {
   const isDetail = route.startsWith('/term/');
   const routeView = route.slice(1);
   const [listView, setListView] = useState('library');
-  const view = isDetail ? listView : (pageLabels[routeView] ? routeView : 'library');
-  const term = isDetail ? terms.find(item => item.id === route.slice(6)) : null;
+  const origin = new URLSearchParams(route.split('?')[1] || '').get('from');
+  const view = isDetail ? (pageLabels[origin] ? origin : listView) : (pageLabels[routeView] ? routeView : 'library');
+  const term = isDetail ? terms.find(item => item.id === route.slice(6).split('?')[0]) : null;
   const [category, setCategory] = useState('All');
   const [query, setQuery] = useState('');
   const [letter, setLetter] = useState('All');
   const [sort, setSort] = useState('az');
   const [saved, setSaved] = useState(() => readIds('terms:saved'));
   const [recent, setRecent] = useState(() => readIds('terms:recent'));
+  const [visited, setVisited] = useState(readVisitedIds);
+  const [randomBatch, setRandomBatch] = useState(() => {
+    const stored = readIds('terms:random-ten');
+    return stored.length > 0 && stored.length <= 10 ? stored : randomTermIds(readVisitedIds());
+  });
   const [notice, setNotice] = useState('');
   const searchRef = useRef(null);
   const headingRef = useRef(null);
@@ -83,19 +93,26 @@ export default function App() {
 
   useEffect(() => {
     if (!term) return;
-    setRecent(previous => {
-      const next = [term.id, ...previous.filter(id => id !== term.id)].slice(0, 50);
-      if (!writeIds('terms:recent', next)) setNotice('Recent history could not be saved on this device.');
-      return next;
-    });
+    setRecent(previous => [term.id, ...previous.filter(id => id !== term.id)].slice(0, 50));
+    setVisited(previous => previous.includes(term.id) ? previous : [...previous, term.id]);
   }, [term?.id]);
+
+  useEffect(() => {
+    if (!writeIds('terms:recent', recent)) setNotice('Recent history could not be saved on this device.');
+  }, [recent]);
+  useEffect(() => {
+    if (!writeIds('terms:visited', visited)) setNotice('Clicked terms could not be saved on this device.');
+  }, [visited]);
+  useEffect(() => {
+    if (!writeIds('terms:random-ten', randomBatch)) setNotice('Your random ten could not be saved on this device.');
+  }, [randomBatch]);
 
   useEffect(() => {
     const onKey = event => {
       if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
         event.preventDefault();
-        if (isDetail) {
-          location.hash = `/${view}`;
+        if (isDetail || view === 'random') {
+          location.hash = `/${view === 'random' ? 'library' : view}`;
           requestAnimationFrame(() => searchRef.current?.focus());
         } else searchRef.current?.focus();
       }
@@ -117,24 +134,26 @@ export default function App() {
   }
   function surprise() {
     const candidates = terms.filter(item => item.id !== term?.id);
-    location.hash = `/term/${candidates[Math.floor(Math.random() * candidates.length)].id}`;
+    location.hash = termHref(candidates[Math.floor(Math.random() * candidates.length)].id, view);
   }
 
   const filtered = useMemo(() => {
+    if (view === 'random') return randomBatch.map(id => terms.find(term => term.id === id));
     const result = filterTerms({ query, category, letter, ids: view === 'saved' ? saved : view === 'recent' ? recent : null });
     if (sort === 'za') result.reverse();
     if (sort === 'recent') result.sort((a, b) => recent.indexOf(a.id) - recent.indexOf(b.id));
     return result;
-  }, [query, category, letter, view, saved, recent, sort]);
+  }, [query, category, letter, view, saved, recent, sort, randomBatch]);
   const availableLetters = new Set(filterTerms({ query, category, ids: view === 'saved' ? saved : view === 'recent' ? recent : null }).map(item => item.name[0]));
   const groups = [];
   for (const item of filtered) {
-    const key = sort === 'recent' ? 'Latest visits' : item.name[0];
+    const key = view === 'random' ? 'Your ten terms' : sort === 'recent' ? 'Latest visits' : item.name[0];
     if (groups.at(-1)?.key !== key) groups.push({ key, items: [] });
     groups.at(-1).items.push(item);
   }
   const related = term ? terms.filter(item => item.category === term.category && item.id !== term.id).slice(0, 3) : [];
   const description = descriptions[view];
+  const randomOpened = randomBatch.filter(id => visited.includes(id)).length;
 
   return <div className="app-shell">
     <a className="skip-link" href="#main-content" onClick={e => { e.preventDefault(); mainRef.current?.focus(); }}>Skip to content</a>
@@ -146,6 +165,7 @@ export default function App() {
         <button aria-label="All terms" className={view === 'library' ? 'nav-item active' : 'nav-item'} onClick={() => navigate('library')} aria-current={view === 'library' ? 'page' : undefined}><BookOpen size={19} /><span>All terms</span><span className="nav-count">{terms.length}</span></button>
         <button aria-label="Saved terms" className={view === 'saved' ? 'nav-item active' : 'nav-item'} onClick={() => navigate('saved')} aria-current={view === 'saved' ? 'page' : undefined}><Bookmark size={19} /><span>Saved terms</span>{saved.length > 0 && <span className="nav-count">{saved.length}</span>}</button>
         <button aria-label="Recently viewed" className={view === 'recent' ? 'nav-item active' : 'nav-item'} onClick={() => navigate('recent')} aria-current={view === 'recent' ? 'page' : undefined}><Clock3 size={19} /><span>Recently viewed</span></button>
+        <button aria-label="Random 10" className={view === 'random' ? 'nav-item active' : 'nav-item'} onClick={() => navigate('random')} aria-current={view === 'random' ? 'page' : undefined}><Shuffle size={19} /><span>Random 10</span><span className="nav-count">10</span></button>
       </nav>
       <div className="nav-label subjects-label">EXPLORE BY SUBJECT</div>
       <nav className="subject-nav" aria-label="Subjects">{categories.map(item => {
@@ -155,7 +175,7 @@ export default function App() {
       <div className="sidebar-bottom">
         <button className="compact-discover" onClick={surprise}><Shuffle size={15} />Discover a term<ArrowUpRight size={15} /></button>
         <div className="curiosity-card"><Sparkles size={22} strokeWidth={1.5} /><h3>Stay curious.</h3><p>Your next big idea starts<br />with a little understanding.</p><button onClick={surprise}>Discover a term <ArrowUpRight size={16} /></button></div>
-        <div className="offline-status"><span />Always available offline<span className="version">v1.0</span></div>
+        <div className="offline-status"><span />Always available offline<span className="version">v{version}</span></div>
       </div>
     </aside>
 
@@ -175,21 +195,22 @@ export default function App() {
             </div>
             <article className="definition-card"><div className="eyebrow"><BookOpen size={16} />IN PLAIN ENGLISH</div><p>{term.definition}</p><div className="definition-footer"><span className={`mini-dot ${term.category.toLowerCase()}`} />{term.category === 'MBA' ? 'MBA essentials' : `${term.category} fundamentals`}<span className="reading-time">A little clarity, every day.</span></div></article>
             {term.id === 'price-to-earnings-ratio' && <div className="example-card"><span className="eyebrow">FOR EXAMPLE</span><p>If a company's share price is $60 and its annual earnings per share are $3, its price-to-earnings ratio is 20. Investors are paying $20 for each $1 of annual earnings.</p></div>}
-            <section className="related-section"><div className="section-heading"><h2>Connect the dots</h2><span>More from {term.category}</span></div><div className="related-grid">{related.map(item => <a href={`#/term/${item.id}`} className="related-card" key={item.id}><CategoryBadge category={item.category} /><h3>{item.name}</h3><ArrowUpRight size={20} /></a>)}</div></section>
+            <section className="related-section"><div className="section-heading"><h2>Connect the dots</h2><span>More from {term.category}</span></div><div className="related-grid">{related.map(item => <a href={termHref(item.id, view)} className={`related-card ${visited.includes(item.id) ? 'is-opened' : ''}`} key={item.id}><CategoryBadge category={item.category} /><h3>{item.name}</h3>{visited.includes(item.id) && <span className="opened-label"><Check size={12} />Opened</span>}<ArrowUpRight size={20} /></a>)}</div></section>
             <div className="detail-bottom"><span>There’s always another idea to explore.</span><button onClick={surprise}><Shuffle size={16} />Surprise me</button></div>
           </> : <div className="empty-state"><BookOpen size={32} /><h1 ref={headingRef} tabIndex={-1}>Term not found</h1><p>That term isn’t in this glossary.</p><button className="primary-button" onClick={() => navigate('library')}>Explore all terms <ArrowRight size={16} /></button></div> : <>
             <section className="hero"><div className="hero-copy"><div className="eyebrow"><span className="tiny-line" />THE BUSINESS GLOSSARY</div><h1 ref={headingRef} tabIndex={-1}>{description[0]}<br /><em>{description[1]}</em></h1><p>{description[2]}</p></div><BookArt /></section>
-            {view === 'library' && <a href={`#/term/${featured.id}`} className="daily-card"><span className="daily-icon"><Sparkles size={23} strokeWidth={1.5} /></span><div className="daily-text"><span className="eyebrow">A TERM A DAY</span><span className="daily-title">{featured.name} <span className="daily-separator">/</span> <span className="daily-subtitle">A new idea to add to your vocabulary.</span></span></div><span className="daily-cta">Let’s explore <ArrowRight size={18} /></span></a>}
+            {view === 'library' && <a href={termHref(featured.id, view)} className={`daily-card ${visited.includes(featured.id) ? 'is-opened' : ''}`}><span className="daily-icon"><Sparkles size={23} strokeWidth={1.5} /></span><div className="daily-text"><span className="eyebrow">A TERM A DAY</span><span className="daily-title">{featured.name} <span className="daily-separator">/</span> <span className="daily-subtitle">A new idea to add to your vocabulary.</span></span></div><span className="daily-cta">{visited.includes(featured.id) ? 'Opened' : 'Let’s explore'} <ArrowRight size={18} /></span></a>}
             <section className="glossary" aria-label="Glossary">
-              <div className="section-heading glossary-heading"><div><h2>{view === 'library' ? 'Explore the glossary' : pageLabels[view]}</h2><span className="total-badge">{view === 'saved' ? saved.length : view === 'recent' ? recent.length : terms.length} terms</span></div><label className="sort-control"><ArrowDownAZ size={16} /><span className="sr-only">Sort terms</span><select value={sort} onChange={event => setSort(event.target.value)}>{view === 'recent' && <option value="recent">Most recent</option>}<option value="az">A to Z</option><option value="za">Z to A</option></select></label></div>
-              <div className="filters"><div className="category-tabs" role="group" aria-label="Filter by subject">{['All', ...categories].map(item => {
+              <div className="section-heading glossary-heading"><div><h2>{view === 'library' ? 'Explore the glossary' : view === 'random' ? 'Your random ten' : pageLabels[view]}</h2><span className="total-badge">{view === 'saved' ? saved.length : view === 'recent' ? recent.length : view === 'random' ? randomBatch.length : terms.length} terms</span></div>{view === 'random' ? <button className="shuffle-ten" disabled={visited.length === terms.length} onClick={() => setRandomBatch(randomTermIds(visited))}><Shuffle size={16} />Shuffle 10 terms</button> : <label className="sort-control"><ArrowDownAZ size={16} /><span className="sr-only">Sort terms</span><select value={sort} onChange={event => setSort(event.target.value)}>{view === 'recent' && <option value="recent">Most recent</option>}<option value="az">A to Z</option><option value="za">Z to A</option></select></label>}</div>
+              <div className="learning-toolbar"><span className="learning-count" role="status"><Check size={14} /><strong>{visited.length}</strong> of {terms.length} terms opened</span><button className="reset-clicked" disabled={!visited.length} onClick={() => setVisited([])}><RotateCcw size={14} />Reset clicked terms</button></div>
+              {view === 'random' ? <div className="random-session"><div><span className="eyebrow">ONE SET, YOUR PACE</span><p role="status">{!randomBatch.length ? 'Every term has been opened.' : randomOpened === randomBatch.length ? `All ${randomBatch.length} opened. Nicely done.` : `${randomOpened} of ${randomBatch.length} opened`}</p><span>{terms.length - visited.length} unopened terms remain. Shuffle skips every term you’ve opened.</span><span className="session-hint">This set stays here when you return, even after restarting the app.</span></div><progress aria-label="Random ten progress" value={randomOpened} max={randomBatch.length || 1} /></div> : <><div className="filters"><div className="category-tabs" role="group" aria-label="Filter by subject">{['All', ...categories].map(item => {
                 const Icon = categoryIcons[item];
                 return <button key={item} onClick={() => { setCategory(item); setLetter('All'); }} className={category === item ? 'category-tab selected' : 'category-tab'} aria-pressed={category === item}>{Icon && <Icon size={15} />}{item === 'All' ? 'All terms' : item}</button>;
               })}</div>
               <div className="search-container"><Search size={19} /><label className="sr-only" htmlFor="term-search">Search terms or abbreviations</label><input ref={searchRef} id="term-search" type="search" placeholder="Search a term or abbreviation…" value={query} onChange={event => { setQuery(event.target.value); setLetter('All'); }} autoComplete="off" spellCheck="false" />{query ? <button className="clear-search" aria-label="Clear search" onClick={() => { setQuery(''); searchRef.current?.focus(); }}><X size={17} /></button> : <kbd>Ctrl K</kbd>}</div></div>
               <div className="alphabet" role="group" aria-label="Filter by first letter"><button className={letter === 'All' ? 'selected' : ''} onClick={() => setLetter('All')} aria-pressed={letter === 'All'}>All</button><span className="alphabet-divider" />{letters.map(item => <button key={item} disabled={!availableLetters.has(item)} className={letter === item ? 'selected' : ''} aria-pressed={letter === item} onClick={() => setLetter(item)}>{item}</button>)}</div>
-              <div className="result-caption" aria-live="polite">{query || category !== 'All' || letter !== 'All' ? `${filtered.length} ${filtered.length === 1 ? 'term' : 'terms'} found${query ? ` for “${query}”` : ''}` : 'A world of ideas, one term at a time.'}<span>Click a term to get a little clarity <ArrowDownAZ size={13} /></span></div>
-              {filtered.length ? <div className="term-groups">{groups.map(group => <section className="term-group" key={group.key}><h3 className="letter-heading">{group.key}<span /></h3><div>{group.items.map(item => <div className="term-row" key={item.id}><a href={`#/term/${item.id}`} className="term-link"><span className="term-name">{item.name}{item.abbreviation && <span className="abbreviation">{item.abbreviation}</span>}</span><CategoryBadge category={item.category} /><ArrowUpRight className="row-arrow" size={18} /></a><button className={`bookmark-button ${saved.includes(item.id) ? 'is-saved' : ''}`} onClick={() => toggleSaved(item.id)} aria-label={`${saved.includes(item.id) ? 'Unsave' : 'Save'} ${item.name}`} aria-pressed={saved.includes(item.id)}><Bookmark size={17} fill={saved.includes(item.id) ? 'currentColor' : 'none'} /></button></div>)}</div></section>)}</div> : <div className="empty-state">{view === 'saved' && !saved.length ? <Bookmark size={32} /> : view === 'recent' && !recent.length ? <Clock3 size={32} /> : <Search size={32} />}<h3>{view === 'saved' && !saved.length ? 'Keep your favorite ideas close.' : view === 'recent' && !recent.length ? 'Your curiosity starts here.' : 'No terms found.'}</h3><p>{view === 'saved' && !saved.length ? 'Click the bookmark beside any term to save it here.' : view === 'recent' && !recent.length ? 'Open a term and it will appear here for next time.' : 'Try a different word, abbreviation, or subject.'}</p><button className="primary-button" onClick={() => navigate('library')}>{query || category !== 'All' || letter !== 'All' ? 'Reset filters' : 'Explore the glossary'}<ArrowRight size={16} /></button></div>}
+              <div className="result-caption" aria-live="polite">{query || category !== 'All' || letter !== 'All' ? `${filtered.length} ${filtered.length === 1 ? 'term' : 'terms'} found${query ? ` for “${query}”` : ''}` : 'A world of ideas, one term at a time.'}<span>Click a term to get a little clarity <ArrowDownAZ size={13} /></span></div></>}
+              {filtered.length ? <div className="term-groups">{groups.map(group => <section className="term-group" key={group.key}><h3 className="letter-heading">{group.key}<span /></h3><div>{group.items.map(item => <div className={`term-row ${visited.includes(item.id) ? 'is-opened' : ''}`} key={item.id} data-term-id={item.id}><a href={termHref(item.id, view)} className="term-link"><span className="term-name">{item.name}{item.abbreviation && <span className="abbreviation">{item.abbreviation}</span>}</span>{visited.includes(item.id) && <span className="opened-label"><Check size={12} />Opened</span>}<CategoryBadge category={item.category} /><ArrowUpRight className="row-arrow" size={18} /></a><button className={`bookmark-button ${saved.includes(item.id) ? 'is-saved' : ''}`} onClick={() => toggleSaved(item.id)} aria-label={`${saved.includes(item.id) ? 'Unsave' : 'Save'} ${item.name}`} aria-pressed={saved.includes(item.id)}><Bookmark size={17} fill={saved.includes(item.id) ? 'currentColor' : 'none'} /></button></div>)}</div></section>)}</div> : view === 'random' ? <div className="empty-state"><Check size={32} /><h3>You’ve opened every term.</h3><p>Reset clicked terms to make the full glossary available for another round.</p><button className="primary-button" onClick={() => { setVisited([]); setRandomBatch(randomTermIds()); }}><RotateCcw size={16} />Reset and start again</button></div> : <div className="empty-state">{view === 'saved' && !saved.length ? <Bookmark size={32} /> : view === 'recent' && !recent.length ? <Clock3 size={32} /> : <Search size={32} />}<h3>{view === 'saved' && !saved.length ? 'Keep your favorite ideas close.' : view === 'recent' && !recent.length ? 'Your curiosity starts here.' : 'No terms found.'}</h3><p>{view === 'saved' && !saved.length ? 'Click the bookmark beside any term to save it here.' : view === 'recent' && !recent.length ? 'Open a term and it will appear here for next time.' : 'Try a different word, abbreviation, or subject.'}</p><button className="primary-button" onClick={() => navigate('library')}>{query || category !== 'All' || letter !== 'All' ? 'Reset filters' : 'Explore the glossary'}<ArrowRight size={16} /></button></div>}
             </section>
             <footer className="page-footer"><span className="footer-brand">terms.</span><span>Finance. Business. MBA. A little clearer.</span><span>Made for curious minds.</span></footer>
           </>}

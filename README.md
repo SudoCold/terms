@@ -4,11 +4,13 @@ A Windows desktop glossary bringing finance, business, and MBA concepts into one
 
 ## Open the app
 
-[**Download Terms 1.0.0 for Windows**](https://github.com/SudoCold/terms/releases/download/v1.0.0/Terms-1.0.0-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
+[**Download Terms 2.0.0 for Windows**](https://github.com/SudoCold/terms/releases/download/v2.0.0/Terms-2.0.0-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
 
 ![The Terms glossary](docs/screenshots/library.png)
 
 ![A term definition](docs/screenshots/definition.png)
+
+![Random ten with opened-term markers](docs/screenshots/random-ten.png)
 
 ## Inside
 
@@ -19,11 +21,17 @@ A Windows desktop glossary bringing finance, business, and MBA concepts into one
 - Subject and first-letter filters, plus ascending or descending sorting.
 - Saved terms and the 50 most recently viewed terms, stored locally.
 - A daily recommendation and a random term discovery button.
+- Persistent purple highlights and “Opened” checkmarks for terms you have clicked.
+- A **Reset clicked terms** button that clears all opened markers while preserving bookmarks and recent history.
+- **Random 10** gives you up to ten unopened terms, with a progress indicator and a stable set you can open one by one.
+- **Shuffle 10 terms** excludes every term you have already opened. If fewer than ten remain, it shows only those remaining terms; after you finish the glossary, reset clicked terms to start again.
 - Keyboard navigation, visible focus states, reduced-motion support, and a compact layout.
 
 Press **Ctrl+K** to focus search. Use **Back to all terms** on a definition page to return to the glossary. Click a bookmark to save or unsave a term.
 
 Your saved terms and recent history are stored in Electron's local user data for this app, normally under `%APPDATA%/Terms` in the packaged version. The app makes no network requests during ordinary use. Moving the executable does not move the saved data to another computer.
+
+Opened markers and your current random set are also saved locally and survive app restarts. Your random set changes only when you shuffle or choose **Reset and start again** on the completed-glossary screen. Version 2 imports the known recent visits from version 1 as opened terms on first use; resetting markers prevents those old visits from being imported again. Close version 1 before opening version 2 so both versions can use the same local app data.
 
 ## Develop
 
@@ -41,7 +49,9 @@ npm run desktop
 npm test
 npm run build
 npm run test:desktop
+npm run test:learning
 npm run package
+node scripts/smoke-portable.mjs
 ```
 
 Packaging writes the single portable executable and the unpacked application to `release/`. Download caches stay inside `.cache/`. The generated executable is unsigned.

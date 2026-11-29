@@ -5,8 +5,10 @@ import { once } from 'node:events';
 import { setTimeout as delay } from 'node:timers/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 
-const executable=path.resolve('release/Terms-1.0.0-Windows.exe');
+const { version } = JSON.parse(readFileSync('package.json', 'utf8'));
+const executable=path.resolve(process.argv[2] || `release/Terms-${version}-Windows.exe`);
 const profile=path.resolve('.cache/portable-test-profile');
 async function launch() {
   const server=createServer();
@@ -32,7 +34,8 @@ async function launch() {
   }
   if(!browser) { child.kill(); throw new Error('The portable executable did not open its app window within 60 seconds.'); }
   const page=browser.contexts()[0].pages()[0];
-  page.setDefaultTimeout(10000);
+  page.setDefaultTimeout(30000);
+  await page.bringToFront();
   await page.locator('h1').waitFor();
   return {page,async close(){
     await page.evaluate(()=>window.close()).catch(()=>{});
@@ -51,10 +54,25 @@ try {
   await page.getByRole('heading',{name:'Return on Investment.'}).waitFor();
   assert.ok((await page.locator('.definition-card').innerText()).includes('net gain'));
   if(await page.getByRole('button',{name:'Save term',exact:true}).count()) await page.getByRole('button',{name:'Save term',exact:true}).click();
+  await page.getByRole('button',{name:'Random 10',exact:true}).click();
+  await page.getByRole('heading',{name:'Your random ten',exact:true}).waitFor();
+  const randomIds=await page.locator('.term-row').evaluateAll(rows=>rows.map(row=>row.dataset.termId));
+  assert.ok(randomIds.length > 0 && randomIds.length <= 10);
+  const firstId=randomIds[0];
+  await page.locator(`.term-row[data-term-id="${firstId}"] .term-link`).click();
+  await page.locator('.definition-card').waitFor();
   await app.close(); app=null;
   console.log('Portable launcher: extracted and opened successfully.');
   app=await launch(); page=app.page;
   await page.getByRole('button',{name:'Saved terms',exact:true}).click();
   await page.getByRole('link',{name:/Return on Investment/}).waitFor();
-  console.log('PASS: the single-file .exe launches, opens definitions, and preserves saved terms across complete restarts.');
+  assert.equal(await page.locator('.term-row.is-opened').filter({hasText:'Return on Investment'}).count(),1);
+  await page.getByRole('button',{name:'Random 10',exact:true}).click();
+  await page.getByRole('heading',{name:'Your random ten',exact:true}).waitFor();
+  assert.deepEqual(await page.locator('.term-row').evaluateAll(rows=>rows.map(row=>row.dataset.termId)),randomIds);
+  await page.locator(`.term-row.is-opened[data-term-id="${firstId}"]`).waitFor();
+  const visited=await page.evaluate(()=>JSON.parse(localStorage.getItem('terms:visited')));
+  await page.getByRole('button',{name:'Shuffle 10 terms'}).click();
+  await page.waitForFunction(visited=>[...document.querySelectorAll('.term-row')].every(row=>!visited.includes(row.dataset.termId)),visited);
+  console.log('PASS: the single-file .exe preserves saved terms, opened colors, and its random study set across complete restarts; shuffle excludes all previously opened terms.');
 } finally { await app?.close(); }

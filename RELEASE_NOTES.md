@@ -1,27 +1,22 @@
-# Terms 1.0.0
+# Terms 2.0.0
 
-The first release of **Terms**, an offline desktop glossary for the language of finance, business, and the MBA classroom.
+Track the terms you have opened and learn a random set at your own pace.
 
-## Download
+## What is new
 
-Download **Terms-1.0.0-Windows.exe** below and double-click to open it. This portable app runs on Windows 10/11, 64-bit, without an installer, administrator access, an account, or an internet connection.
+- **Opened-term colors:** opening a definition gives that term a purple highlight and an “Opened” checkmark throughout the glossary.
+- **Persistent progress:** opened markers stay saved after you close and reopen the app, independently of the 50-term recent-history list.
+- **Reset clicked terms:** clear all opened markers with one button while keeping your saved terms and recent history.
+- **Random 10:** explore a random set of up to ten unopened terms. Open them one by one, see their colors change, and track your progress.
+- **Stable study sets:** returning from a definition or restarting the app keeps the current random set and its order.
+- **Unopened-only shuffle:** pressing **Shuffle 10 terms** excludes every previously opened term. If fewer than ten unopened terms remain, only those terms are shown. Reset clicked terms after finishing the glossary to start another round.
 
-## Features
+All 174 finance, business, and MBA definitions, bookmarks, subject filters, and offline functionality remain available.
 
-- **174 terms** across finance (65), business (55), and MBA essentials (54).
-- An alphabetical term list with a separate, readable definition page for every entry.
-- Definitions in complete sentences, with extra explanation where helpful.
-- Search by term or abbreviation, including P/E, ROI, EBITDA, and SWOT.
-- Subject and alphabet filters, plus A–Z and Z–A sorting.
-- Saved terms and recent history stored on your computer.
-- A daily recommendation and random term discovery.
-- Keyboard support, Ctrl+K search, and layouts that adapt to smaller windows.
+## Download and upgrade
 
-## Notes
+Download **Terms-2.0.0-Windows.exe** and double-click it. This is a portable **Windows 10/11 x64** app; no installer, administrator access, account, or internet connection is required.
 
-- This release is for **Windows x64** and is **unsigned**.
-- The first launch may take a moment while the app extracts its bundled runtime.
-- Saved terms remain on the current computer; they do not sync between devices.
-- `SHA256SUMS.txt` contains the executable's SHA-256 checksum.
+Close version 1 before opening version 2. Existing saved terms and recent history remain in the same local app data. Known recent visits from version 1 become opened markers on first use; after resetting markers, those visits are not imported again.
 
-Built with Electron and React. No telemetry or account system.
+The executable is unsigned. The first launch may take a moment while the bundled runtime is extracted. `SHA256SUMS.txt` contains the executable's SHA-256 checksum.

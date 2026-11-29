@@ -12,3 +12,12 @@ export function writeIds(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); return true; }
   catch { return false; }
 }
+
+export function readVisitedIds() {
+  try {
+    // Import known visits from v1 once; an explicit empty list means the user reset them.
+    return localStorage.getItem('terms:visited') === null
+      ? readIds('terms:recent')
+      : readIds('terms:visited');
+  } catch { return []; }
+}

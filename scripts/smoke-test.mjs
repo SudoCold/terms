@@ -29,7 +29,7 @@ try {
   const search=page.getByRole('searchbox',{name:'Search terms or abbreviations'});
   await search.fill('P/E');
   await page.waitForFunction(()=>document.querySelectorAll('.term-link').length===1);
-  await page.getByRole('link',{name:/Price-to-Earnings Ratio P\/E Finance/}).click();
+  await page.locator('.term-link').filter({hasText:'Price-to-Earnings Ratio'}).click();
   await page.getByRole('heading',{level:1,name:'Price-to-Earnings Ratio.'}).waitFor();
   assert.ok((await page.locator('.definition-card').innerText()).includes('earnings per share'));
   await page.screenshot({path:'test-results/definition.png'});
