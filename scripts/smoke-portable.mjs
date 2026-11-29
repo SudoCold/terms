@@ -49,6 +49,15 @@ try {
   app=await launch();
   let page=app.page;
   await page.locator('.primary-nav').getByRole('button',{name:'All terms',exact:true}).click();
+  assert.equal(await page.locator('.version').innerText(), `v${version}`);
+  assert.equal(await page.locator('.total-badge').innerText(), '400 terms');
+  await page.locator('.category-tabs').getByRole('button', { name: 'Accounting', exact: true }).click();
+  assert.equal(await page.locator('.term-row').count(), 100);
+  await page.getByRole('searchbox').fill('FIFO');
+  await page.locator('.term-link').click();
+  await page.getByRole('heading', { name: 'First-In, First-Out.', exact: true }).waitFor();
+  if (await page.getByRole('button', { name: 'Save term', exact: true }).count()) await page.getByRole('button', { name: 'Save term', exact: true }).click();
+  await page.locator('.primary-nav').getByRole('button', { name: 'All terms', exact: true }).click();
   await page.getByRole('searchbox').fill('ROI');
   await page.getByRole('link',{name:/Return on Investment/}).click();
   await page.getByRole('heading',{name:'Return on Investment.'}).waitFor();
@@ -65,6 +74,7 @@ try {
   console.log('Portable launcher: extracted and opened successfully.');
   app=await launch(); page=app.page;
   await page.getByRole('button',{name:'Saved terms',exact:true}).click();
+  await page.getByRole('link', { name: /First-In, First-Out/ }).waitFor();
   await page.getByRole('link',{name:/Return on Investment/}).waitFor();
   assert.equal(await page.locator('.term-row.is-opened').filter({hasText:'Return on Investment'}).count(),1);
   await page.getByRole('button',{name:'Random 10',exact:true}).click();

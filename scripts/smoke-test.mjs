@@ -25,8 +25,29 @@ try {
   await page.getByRole('heading',{name:'Big ideas. Clear definitions.'}).waitFor();
   await page.screenshot({path:'test-results/library.png'});
   const counts=await page.locator('.total-badge').innerText();
+  assert.equal(counts, '400 terms');
+  assert.equal(await page.locator('.version').innerText(), 'v3.0.0');
   console.log('Loaded glossary:',counts);
   const search=page.getByRole('searchbox',{name:'Search terms or abbreviations'});
+  for (const [category, query, title] of [
+    ['Finance', 'DSCR', 'Debt Service Coverage Ratio'],
+    ['Business', 'NRR', 'Net Revenue Retention'],
+    ['MBA', 'ZOPA', 'Zone of Possible Agreement'],
+    ['Accounting', 'GAAP', 'Generally Accepted Accounting Principles'],
+  ]) {
+    await page.locator('.subject-nav').getByRole('button', { name: new RegExp(category) }).click();
+    assert.equal(await page.locator('.term-row').count(), 100);
+    assert.ok((await page.locator('.term-row .category-badge').allTextContents()).every(text => text === category));
+    await search.fill(query);
+    assert.equal(await page.locator('.term-row').count(), 1);
+    await page.locator('.term-link').click();
+    await page.getByRole('heading', { level: 1, name: `${title}.`, exact: true }).waitFor();
+    assert.equal(await page.locator('.detail-eyebrow .category-badge').innerText(), category);
+    assert.ok((await page.locator('.definition-card > p').innerText()).length > 45);
+    if (category === 'Accounting') await page.screenshot({ path: 'test-results/accounting-definition.png' });
+    await page.getByRole('link', { name: 'Back to all terms', exact: true }).click();
+  }
+  await page.locator('.primary-nav').getByRole('button', { name: 'All terms', exact: true }).click();
   await search.fill('P/E');
   await page.waitForFunction(()=>document.querySelectorAll('.term-link').length===1);
   await page.locator('.term-link').filter({hasText:'Price-to-Earnings Ratio'}).click();
@@ -64,6 +85,13 @@ try {
   await page.screenshot({path:'test-results/compact.png'});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   await page.setViewportSize({width:375,height:812});
+  await page.locator('.category-tabs').getByRole('button', { name: 'Accounting', exact: true }).click();
+  assert.equal(await page.locator('.term-row').count(), 100);
+  await page.locator('.category-tabs').getByRole('button', { name: 'Accounting', exact: true }).focus();
+  assert.equal(await page.locator('.category-tabs').getByRole('button', { name: 'Accounting', exact: true }).evaluate(el => document.activeElement === el), true);
+  await page.screenshot({ path: 'test-results/accounting-mobile.png' });
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  await page.locator('.category-tabs').getByRole('button', { name: 'All terms', exact: true }).click();
   await page.screenshot({path:'test-results/mobile.png'});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   await page.emulateMedia({reducedMotion:'reduce'});

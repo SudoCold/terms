@@ -1,20 +1,23 @@
 # Terms
 
-A Windows desktop glossary bringing finance, business, and MBA concepts into one quiet place to learn. Built with Electron, React, and Vite.
+A Windows desktop glossary bringing finance, business, MBA, and accounting concepts into one quiet place to learn. Built with Electron, React, and Vite.
 
 ## Open the app
 
-[**Download Terms 2.0.0 for Windows**](https://github.com/SudoCold/terms/releases/download/v2.0.0/Terms-2.0.0-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
+[**Download Terms 3.0.0 for Windows**](https://github.com/SudoCold/terms/releases/download/v3.0.0/Terms-3.0.0-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
 
 ![The Terms glossary](docs/screenshots/library.png)
 
 ![A term definition](docs/screenshots/definition.png)
 
+![The new Accounting subject](docs/screenshots/accounting.png)
+
 ![Random ten with opened-term markers](docs/screenshots/random-ten.png)
 
 ## Inside
 
-- 174 terms: 65 finance, 55 business, and 54 MBA concepts.
+- 400 terms: 100 each in Finance, Business, MBA, and Accounting.
+- 226 new definitions in version 3, including a new Accounting subject covering bookkeeping, financial statements, inventory costing, auditing, and managerial accounting.
 - A clickable alphabetical term list and a separate page for each definition.
 - Original prose definitions in complete sentences, with more than one sentence where helpful.
 - Search by name or abbreviation, including P/E, EBITDA, SWOT, and ROI.
@@ -31,7 +34,9 @@ Press **Ctrl+K** to focus search. Use **Back to all terms** on a definition page
 
 Your saved terms and recent history are stored in Electron's local user data for this app, normally under `%APPDATA%/Terms` in the packaged version. The app makes no network requests during ordinary use. Moving the executable does not move the saved data to another computer.
 
-Opened markers and your current random set are also saved locally and survive app restarts. Your random set changes only when you shuffle or choose **Reset and start again** on the completed-glossary screen. Version 2 imports the known recent visits from version 1 as opened terms on first use; resetting markers prevents those old visits from being imported again. Close version 1 before opening version 2 so both versions can use the same local app data.
+Opened markers and your current random set are also saved locally and survive app restarts. Your random set changes only when you shuffle or choose **Reset and start again** on the completed-glossary screen. The app imports known recent visits from version 1 as opened terms on first use; resetting markers prevents those old visits from being imported again.
+
+Close earlier versions before opening version 3. All 174 original term IDs are preserved, so saved terms, recent history, opened markers, and your current Random 10 set carry over. Newly added terms start unopened and become available when you shuffle; existing progress is measured against the expanded 400-term glossary.
 
 ## Develop
 
@@ -67,5 +72,7 @@ node scripts/smoke-test.mjs release/win-unpacked/Terms.exe
 The content lives in `src/data/terms.js`. Each source line contains a term name, optional abbreviation, and definition separated by vertical bars. Definitions are rendered as plain text. Keep IDs unique when adding terms; the tests check content integrity and filtering behavior.
 
 The explanations are introductory learning material. Reference sources consulted include the SEC's [Investor.gov glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary) and its [P/E ratio entry](https://www.investor.gov/introduction-investing/investing-basics/glossary/price-earnings-pe-ratio). The definitions are original summaries, rather than reproduced source text.
+
+Additional references for the expanded glossary include OpenStax's [Principles of Finance](https://openstax.org/books/principles-finance/pages/index), [Principles of Management](https://openstax.org/books/principles-management/pages/1-introduction), [Principles of Marketing](https://openstax.org/books/principles-marketing/pages/1-1-marketing-and-the-marketing-process), [Financial Accounting](https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters), and [Managerial Accounting](https://openstax.org/books/principles-managerial-accounting/pages/1-why-it-matters), along with the IFRS Foundation's [IAS 2 inventory guidance](https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/). Accounting treatments can differ by reporting framework; definitions identify relevant distinctions where helpful.
 
 The desktop shell follows [Electron's security guidance](https://www.electronjs.org/docs/latest/tutorial/security): isolated contexts, renderer sandboxing, disabled Node.js integration in the renderer, a restrictive content security policy, and blocked external navigation.

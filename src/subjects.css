@@ -1,0 +1,17 @@
+:root {
+  --accounting-ink: #365f7a;
+  --accounting-surface: #e5edf3;
+}
+
+.accounting .subject-icon,
+.category-badge.accounting {
+  color: var(--accounting-ink);
+  background: var(--accounting-surface);
+}
+
+.definition-footer .mini-dot.accounting { color: var(--accounting-ink); }
+.category-tabs { flex-wrap: wrap; }
+
+@media (min-width: 601px) {
+  .sidebar { overflow-y: auto; }
+}

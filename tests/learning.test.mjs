@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { terms } from '../src/data/terms.js';
 import { randomTermIds } from '../src/learning.js';
 import { readIds, readVisitedIds, writeIds } from '../src/storage.js';
@@ -62,4 +63,32 @@ test('stored IDs reject unknown terms, duplicates, and corrupted data', () => {
   globalThis.localStorage = { getItem() { throw Error('Unavailable'); }, setItem() { throw Error('Full'); } };
   assert.deepEqual(readVisitedIds(), []);
   assert.equal(writeIds('ids', []), false);
+});
+
+test('v3 preserves v2 progress and study sets while making every new term available', () => {
+  const previousIds = JSON.parse(readFileSync(new URL('./fixtures/v2-term-ids.json', import.meta.url), 'utf8'));
+  assert.equal(previousIds.length, 174);
+  const previousBatch = previousIds.slice(0, 10);
+  storage({
+    'terms:visited': JSON.stringify(previousIds),
+    'terms:saved': JSON.stringify(previousIds.slice(0, 3)),
+    'terms:recent': JSON.stringify(previousIds.slice(0, 50)),
+    'terms:random-ten': JSON.stringify(previousBatch),
+  });
+  assert.deepEqual(readVisitedIds(), previousIds);
+  assert.deepEqual(readIds('terms:saved'), previousIds.slice(0, 3));
+  assert.deepEqual(readIds('terms:recent'), previousIds.slice(0, 50));
+  assert.deepEqual(readIds('terms:random-ten'), previousBatch);
+  const added = terms.filter(term => !previousIds.includes(term.id));
+  assert.equal(added.length, 226);
+  assert.equal(added.filter(term => term.category === 'Accounting').length, 100);
+  const visited = [...previousIds];
+  while (visited.length < terms.length) {
+    const batch = randomTermIds(visited, () => 0);
+    assert.ok(batch.length > 0);
+    assert.ok(batch.every(id => !visited.includes(id)));
+    visited.push(...batch);
+  }
+  assert.equal(new Set(visited).size, 400);
+  assert.deepEqual(randomTermIds(visited), []);
 });
