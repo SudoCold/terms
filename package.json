@@ -1,0 +1,44 @@
+{
+  "name": "terms-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A personal, offline glossary of finance, business, and MBA concepts.",
+  "author": "Terms",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "start": "electron .",
+    "desktop": "npm run build && electron .",
+    "test": "node --test tests/*.test.mjs",
+    "test:desktop": "node scripts/smoke-test.mjs",
+    "package": "npm run build && node scripts/package.mjs",
+    "icon": "node scripts/create-icon.mjs"
+  },
+  "devDependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@vitejs/plugin-react": "6.3.0",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0",
+    "playwright-core": "1.65.1",
+    "vite": "8.4.0"
+  },
+  "build": {
+    "appId": "com.terms.glossary",
+    "productName": "Terms",
+    "electronLanguages": ["en-US"],
+    "electronDist": "node_modules/electron/dist",
+    "directories": { "output": "release" },
+    "files": ["dist/**/*", "electron/**/*", "assets/icon.png", "package.json"],
+    "win": {
+      "target": [{ "target": "portable", "arch": ["x64"] }],
+      "icon": "assets/icon.ico",
+      "signExecutable": false
+    },
+    "portable": { "artifactName": "Terms-${version}-Windows.exe", "useZip": true }
+  }
+}
