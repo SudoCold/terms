@@ -2,18 +2,27 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { terms, categories, filterTerms, dailyTerm } from '../src/data/terms.js';
 
-test('the offline glossary has complete, unique terms across all eight subjects', () => {
-  assert.deepEqual(categories, ['Finance', 'Business', 'MBA', 'Accounting', 'Investing', 'Management', 'Sales', 'Marketing']);
-  assert.ok(terms.length >= 800);
+test('the offline glossary has complete, unique terms across all ten subjects', () => {
+  assert.deepEqual(categories, ['Finance', 'Business', 'MBA', 'Accounting', 'Investing', 'Management', 'Sales', 'Marketing', 'Board of Directors Essentials', 'Venture Capital']);
+  assert.equal(terms.length, 1000);
   assert.equal(new Set(terms.map(t => t.id)).size, terms.length);
   assert.equal(new Set(terms.map(t => t.name)).size, terms.length);
-  for (const category of categories) assert.ok(terms.filter(t => t.category === category).length >= 100, category);
+  for (const category of categories) assert.equal(terms.filter(t => t.category === category).length, 100, category);
   for (const term of terms) {
     assert.match(term.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
     assert.ok(term.name && typeof term.abbreviation === 'string');
     assert.ok(term.definition.length > 45, term.name);
     assert.match(term.definition, /[.!?]$/, term.name);
     assert.ok(categories.includes(term.category));
+  }
+});
+test('new subject definitions stay within one or two short sentences', () => {
+  const added = terms.filter(t => ['Board of Directors Essentials', 'Venture Capital'].includes(t.category));
+  assert.equal(added.length, 200);
+  for (const term of added) {
+    const sentences = term.definition.match(/[.!?](?:\s|$)/g) || [];
+    assert.ok(sentences.length >= 1 && sentences.length <= 2, term.name);
+    assert.ok(term.definition.split(/\s+/).length <= 55, term.name);
   }
 });
 test('search handles acronyms, punctuation, case, and spacing', () => {
@@ -42,6 +51,11 @@ test('search handles acronyms, punctuation, case, and spacing', () => {
     ['ROAS', 'return-on-advertising-spend', 'Marketing'],
     ['SEO', 'search-engine-optimization', 'Marketing'],
     ['A/B testing', 'a-b-testing', 'Marketing'],
+    ['BOD', 'board-of-directors', 'Board of Directors Essentials'],
+    ['D&O', 'directors-and-officers-insurance', 'Board of Directors Essentials'],
+    ['LPAC', 'limited-partner-advisory-committee', 'Venture Capital'],
+    ['SAFE', 'simple-agreement-for-future-equity', 'Venture Capital'],
+    ['TVPI', 'total-value-to-paid-in-capital', 'Venture Capital'],
   ]) {
     assert.deepEqual(filterTerms({ query, category }).map(t => t.id), [id]);
   }
@@ -63,6 +77,9 @@ test('subject, letter, saved, and search filters intersect', () => {
   assert.deepEqual(filterTerms({query:'CPM'}).map(t => t.id), ['cost-per-mille','critical-path-method']);
   assert.deepEqual(filterTerms({category:'Marketing',query:'CPM'}).map(t => t.id), ['cost-per-mille']);
   assert.equal(filterTerms({category:'Sales',query:'ROAS'}).length, 0);
+  assert.deepEqual(filterTerms({category:'Board of Directors Essentials',letter:'D',query:'duty of care'}).map(t => t.id), ['duty-of-care']);
+  assert.deepEqual(filterTerms({category:'Venture Capital',letter:'L',ids:['liquidation-preference','limited-partner','board-chair']}).map(t => t.id), ['limited-partner','liquidation-preference']);
+  assert.equal(filterTerms({category:'Venture Capital',query:'BOD'}).length, 0);
 });
 test('daily recommendation is stable for a local calendar day', () => {
   const a=dailyTerm(new Date(2026,10,30,1)), b=dailyTerm(new Date(2026,10,30,23));

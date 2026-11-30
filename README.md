@@ -1,10 +1,10 @@
 # Terms
 
-A Windows desktop glossary bringing finance, business, MBA, accounting, investing, management, sales, and marketing concepts into one quiet place to learn. Built with Electron, React, and Vite.
+A Windows desktop glossary bringing finance, business, MBA, accounting, investing, management, sales, marketing, board governance, and venture capital concepts into one quiet place to learn. Built with Electron, React, and Vite.
 
 ## Open the app
 
-[**Download Terms 3.0.2 for Windows**](https://github.com/SudoCold/terms/releases/download/v3.0.2/Terms-3.0.2-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
+[**Download Terms 3.0.3 for Windows**](https://github.com/SudoCold/terms/releases/download/v3.0.3/Terms-3.0.3-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
 
 ![The Terms glossary](docs/screenshots/library.png)
 
@@ -20,14 +20,18 @@ A Windows desktop glossary bringing finance, business, MBA, accounting, investin
 
 ![The new Marketing subject](docs/screenshots/marketing.png)
 
+![Board of Directors Essentials](docs/screenshots/board.png)
+
+![Venture Capital](docs/screenshots/venture-capital.png)
+
 ![Random ten with opened-term markers](docs/screenshots/random-ten.png)
 
 ## Inside
 
-- 800 terms: 100 each in Finance, Business, MBA, Accounting, Investing, Management, Sales, and Marketing.
-- 200 new definitions in version 3.0.2 across two new subjects: Sales covers prospecting, qualification, negotiation, account relationships, and sales metrics; Marketing covers branding, campaign planning, digital channels, and measurement.
+- 1,000 terms: 100 each in Finance, Business, MBA, Accounting, Investing, Management, Sales, Marketing, Board of Directors Essentials, and Venture Capital.
+- 200 new definitions in version 3.0.3: Board of Directors Essentials covers director duties, meetings, committees, risk, and oversight; Venture Capital covers startup funding, investor rights, fund structures, and performance measures.
 - A clickable alphabetical term list and a separate page for each definition.
-- Original prose definitions in complete sentences, with more than one sentence where helpful.
+- Original prose definitions in complete sentences; every new version 3.0.3 definition is one or two short sentences.
 - Search by name or abbreviation, including P/E, EBITDA, SWOT, and ROI.
 - Subject and first-letter filters, plus ascending or descending sorting.
 - Saved terms and the 50 most recently viewed terms, stored locally.
@@ -44,7 +48,7 @@ Your saved terms and recent history are stored in Electron's local user data for
 
 Opened markers and your current random set are also saved locally and survive app restarts. Your random set changes only when you shuffle or choose **Reset and start again** on the completed-glossary screen. The app imports known recent visits from version 1 as opened terms on first use; resetting markers prevents those old visits from being imported again.
 
-Close earlier versions before opening version 3.0.2. All 600 terms from version 3.0.1 retain their IDs and definitions, so saved terms, recent history, opened markers, and your current Random 10 set carry over. The 200 newly added terms start unopened and become available when you shuffle; existing progress is measured against the expanded 800-term glossary.
+Close earlier versions before opening version 3.0.3. All 800 terms from version 3.0.2 retain their IDs and definitions, so saved terms, recent history, opened markers, and your current Random 10 set carry over. The 200 newly added terms start unopened and become available when you shuffle; existing progress is measured against the expanded 1,000-term glossary.
 
 ## Develop
 
@@ -77,7 +81,7 @@ node scripts/smoke-test.mjs release/win-unpacked/Terms.exe
 
 ## Edit the glossary
 
-The glossary is assembled in `src/data/terms.js`, which contains the original four subjects. Investing, Management, Sales, and Marketing content live in the corresponding `src/data/investing.js`, `src/data/management.js`, `src/data/sales.js`, and `src/data/marketing.js` files. Each source line contains a term name, optional abbreviation, and definition separated by vertical bars. Definitions are rendered as plain text. Keep names and IDs unique across all subjects when adding terms; the tests check content integrity, filtering, and compatibility with earlier saved progress.
+The glossary is assembled in `src/data/terms.js`, which contains the original four subjects. Other subjects live in `src/data/investing.js`, `src/data/management.js`, `src/data/sales.js`, `src/data/marketing.js`, `src/data/board.js`, and `src/data/venture-capital.js`. Each source line contains a term name, optional abbreviation, and definition separated by vertical bars. Definitions are rendered as plain text. Keep names and IDs unique across all subjects when adding terms; the tests check content integrity, filtering, definition length, and compatibility with earlier saved progress.
 
 The explanations are introductory learning material. Reference sources consulted include the SEC's [Investor.gov glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary) and its [P/E ratio entry](https://www.investor.gov/introduction-investing/investing-basics/glossary/price-earnings-pe-ratio). The definitions are original summaries, rather than reproduced source text.
 
@@ -88,3 +92,5 @@ The desktop shell follows [Electron's security guidance](https://www.electronjs.
 References consulted for version 3.0.1 include Investor.gov's [dollar-cost averaging explanation](https://www.investor.gov/introduction-investing/investing-basics/glossary/dollar-cost-averaging) and [stop-order guidance](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15), plus OpenStax's [management functions overview](https://openstax.org/books/introduction-business/pages/6-summary-of-learning-outcomes) and [planning process](https://openstax.org/books/principles-management/pages/17-2-the-planning-process). Investment definitions explain concepts and limitations rather than recommend particular investments.
 
 References consulted for version 3.0.2 include OpenStax's [personal selling process](https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process), [marketing communications concepts](https://openstax.org/books/principles-marketing/pages/13-key-terms), and [digital marketing concepts](https://openstax.org/books/principles-marketing/pages/16-key-terms), Huthwaite International's [SPIN methodology](https://www.huthwaiteinternational.com/spin-methodology), and MEDDICC's [qualification framework overview](https://meddicc.com/meddpicc-sales-methodology-and-process). Sales and marketing metrics should use explicitly defined scopes, periods, and attribution rules.
+
+References consulted for version 3.0.3 include the OECD's [board responsibilities principles](https://www.oecd.org/en/publications/2023/09/g20-oecd-principles-of-corporate-governance-2023_60836fcb/full-report/component-8.html), NVCA's [model financing documents](https://nvca.org/model-legal-documents/), Y Combinator's [SAFE overview and documents](https://www.ycombinator.com/safe), and ILPA's [fund partnership principles](https://ilpa.org/industry-guidance/principles-best-practices/ilpa-principles/). These are introductory explanations: governance rules vary by jurisdiction, and financing rights depend on the actual agreements.

@@ -1,8 +1,8 @@
 {
   "name": "terms-desktop",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "private": true,
-  "description": "A personal, offline glossary of finance, business, MBA, accounting, investing, management, sales, and marketing concepts.",
+  "description": "A personal, offline glossary of finance, business, MBA, accounting, investing, management, sales, marketing, board governance, and venture capital concepts.",
   "author": "Terms",
   "type": "module",
   "main": "electron/main.cjs",

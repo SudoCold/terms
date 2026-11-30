@@ -2,6 +2,8 @@ import investing from './investing.js';
 import management from './management.js';
 import sales from './sales.js';
 import marketing from './marketing.js';
+import board from './board.js';
+import ventureCapital from './venture-capital.js';
 
 // Original, plain-language explanations. Categories indicate the primary area of study.
 const finance = `
@@ -416,7 +418,7 @@ Weighted-Average Cost||Weighted-average cost assigns an average cost to intercha
 Work in Process|WIP|Work in process is inventory that has entered production but is not yet complete. Its cost includes the materials, labor, and overhead assigned to work performed so far.
 `;
 
-export const categories = ['Finance', 'Business', 'MBA', 'Accounting', 'Investing', 'Management', 'Sales', 'Marketing'];
+export const categories = ['Finance', 'Business', 'MBA', 'Accounting', 'Investing', 'Management', 'Sales', 'Marketing', 'Board of Directors Essentials', 'Venture Capital'];
 export function slugify(value) {
   return value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
@@ -429,6 +431,8 @@ export const terms = [
   ...parse(management, 'Management'),
   ...parse(sales, 'Sales'),
   ...parse(marketing, 'Marketing'),
+  ...parse(board, 'Board of Directors Essentials'),
+  ...parse(ventureCapital, 'Venture Capital'),
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 function parse(text, category) {

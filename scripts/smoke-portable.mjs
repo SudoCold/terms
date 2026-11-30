@@ -57,6 +57,8 @@ try {
     ['Management', 'MBO', 'Management by Objectives'],
     ['Sales', 'BANT', 'BANT Qualification'],
     ['Marketing', 'ROAS', 'Return on Advertising Spend'],
+    ['Board of Directors Essentials', 'BOD', 'Board of Directors'],
+    ['Venture Capital', 'SAFE', 'Simple Agreement for Future Equity'],
   ]) {
     await page.locator('.category-tabs').getByRole('button', { name: category, exact: true }).click();
     assert.equal(await page.locator('.term-row').count(), 100);
@@ -89,7 +91,7 @@ try {
   console.log('Portable launcher: extracted and opened successfully.');
   app=await launch(); page=app.page;
   await page.getByRole('button',{name:'Saved terms',exact:true}).click();
-  for (const title of ['Dollar-Cost Averaging', 'Management by Objectives', 'BANT Qualification', 'Return on Advertising Spend']) {
+  for (const title of ['Dollar-Cost Averaging', 'Management by Objectives', 'BANT Qualification', 'Return on Advertising Spend', 'Board of Directors', 'Simple Agreement for Future Equity']) {
     const savedRow = page.locator('.term-row').filter({ hasText: title });
     await savedRow.waitFor();
     assert.ok((await savedRow.getAttribute('class')).includes('is-opened'));

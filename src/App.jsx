@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowDownAZ, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, BookOpen, BriefcaseBusiness, Calculator, ChartNoAxesCombined, Check, ChevronRight, Clock3, GraduationCap, Handshake, Layers3, Megaphone, RotateCcw, Search, Shuffle, Sparkles, TrendingUp, UsersRound, X } from 'lucide-react';
-import { categories, dailyTerm, filterTerms, terms } from './data/terms.js';
+import { ArrowDownAZ, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, BookOpen, BriefcaseBusiness, Calculator, ChartNoAxesCombined, Check, ChevronRight, Clock3, GraduationCap, Handshake, Landmark, Layers3, Megaphone, Rocket, RotateCcw, Search, Shuffle, Sparkles, TrendingUp, UsersRound, X } from 'lucide-react';
+import { categories, dailyTerm, filterTerms, slugify, terms } from './data/terms.js';
 import { readIds, readVisitedIds, writeIds } from './storage.js';
 import { randomTermIds } from './learning.js';
 import { version } from '../package.json';
 
-const categoryIcons = { Finance: TrendingUp, Business: BriefcaseBusiness, MBA: GraduationCap, Accounting: Calculator, Investing: ChartNoAxesCombined, Management: UsersRound, Sales: Handshake, Marketing: Megaphone };
+const categoryIcons = { Finance: TrendingUp, Business: BriefcaseBusiness, MBA: GraduationCap, Accounting: Calculator, Investing: ChartNoAxesCombined, Management: UsersRound, Sales: Handshake, Marketing: Megaphone, 'Board of Directors Essentials': Landmark, 'Venture Capital': Rocket };
 const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const descriptions = {
-  library: ['Big ideas.', 'Clear definitions.', 'Build your business vocabulary across eight subjects, from finance and accounting to sales and marketing.'],
+  library: ['Big ideas.', 'Clear definitions.', 'Build your business vocabulary across ten subjects, from finance and accounting to board governance and venture capital.'],
   saved: ['Good ideas.', 'Worth keeping.', 'Your personal collection of concepts to come back to.'],
   recent: ['Keep learning.', 'Pick up here.', 'A little reminder of the ideas you’ve explored recently.'],
   random: ['Ten little ideas.', 'A fresh perspective.', 'Explore up to ten unopened terms at your own pace. Your set stays here until you shuffle.'],
@@ -53,7 +53,7 @@ function BookArt() {
 }
 
 function CategoryBadge({ category }) {
-  return <span className={`category-badge ${category.toLowerCase()}`}><span />{category}</span>;
+  return <span className={`category-badge ${slugify(category)}`}><span />{category}</span>;
 }
 
 export default function App() {
@@ -170,7 +170,7 @@ export default function App() {
       <div className="nav-label subjects-label">EXPLORE BY SUBJECT</div>
       <nav className="subject-nav" aria-label="Subjects">{categories.map(item => {
         const Icon = categoryIcons[item];
-        return <button key={item} className={`subject-item ${item.toLowerCase()} ${category === item && view === 'library' ? 'selected' : ''}`} onClick={() => navigate('library', item)} aria-pressed={category === item && view === 'library'}><span className="subject-icon"><Icon size={17} /></span><span>{item === 'MBA' ? 'MBA essentials' : item}</span><span className="subject-count">{terms.filter(t => t.category === item).length}</span></button>;
+        return <button key={item} className={`subject-item ${slugify(item)} ${category === item && view === 'library' ? 'selected' : ''}`} onClick={() => navigate('library', item)} aria-pressed={category === item && view === 'library'}><span className="subject-icon"><Icon size={17} /></span><span className="subject-name">{item === 'MBA' ? 'MBA essentials' : item}</span><span className="subject-count">{terms.filter(t => t.category === item).length}</span></button>;
       })}</nav>
       <div className="sidebar-bottom">
         <button className="compact-discover" onClick={surprise}><Shuffle size={15} />Discover a term<ArrowUpRight size={15} /></button>
@@ -193,7 +193,7 @@ export default function App() {
             <div className="detail-title-row"><div><h1 ref={headingRef} tabIndex={-1}>{term.name}<span className="title-period">.</span></h1>{term.abbreviation && <div className="detail-abbreviation">Also known as <strong>{term.abbreviation}</strong></div>}</div>
               <button className={`save-detail ${saved.includes(term.id) ? 'is-saved' : ''}`} onClick={() => toggleSaved(term.id)} aria-pressed={saved.includes(term.id)}>{saved.includes(term.id) ? <Check size={17} /> : <Bookmark size={17} />}{saved.includes(term.id) ? 'Saved' : 'Save term'}</button>
             </div>
-            <article className="definition-card"><div className="eyebrow"><BookOpen size={16} />IN PLAIN ENGLISH</div><p>{term.definition}</p><div className="definition-footer"><span className={`mini-dot ${term.category.toLowerCase()}`} />{term.category === 'MBA' ? 'MBA essentials' : `${term.category} fundamentals`}<span className="reading-time">A little clarity, every day.</span></div></article>
+            <article className="definition-card"><div className="eyebrow"><BookOpen size={16} />IN PLAIN ENGLISH</div><p>{term.definition}</p><div className="definition-footer"><span className={`mini-dot ${slugify(term.category)}`} />{term.category === 'MBA' ? 'MBA essentials' : term.category === 'Board of Directors Essentials' ? term.category : `${term.category} fundamentals`}<span className="reading-time">A little clarity, every day.</span></div></article>
             {term.id === 'price-to-earnings-ratio' && <div className="example-card"><span className="eyebrow">FOR EXAMPLE</span><p>If a company's share price is $60 and its annual earnings per share are $3, its price-to-earnings ratio is 20. Investors are paying $20 for each $1 of annual earnings.</p></div>}
             <section className="related-section"><div className="section-heading"><h2>Connect the dots</h2><span>More from {term.category}</span></div><div className="related-grid">{related.map(item => <a href={termHref(item.id, view)} className={`related-card ${visited.includes(item.id) ? 'is-opened' : ''}`} key={item.id}><CategoryBadge category={item.category} /><h3>{item.name}</h3>{visited.includes(item.id) && <span className="opened-label"><Check size={12} />Opened</span>}<ArrowUpRight size={20} /></a>)}</div></section>
             <div className="detail-bottom"><span>There’s always another idea to explore.</span><button onClick={surprise}><Shuffle size={16} />Surprise me</button></div>
@@ -212,7 +212,7 @@ export default function App() {
               <div className="result-caption" aria-live="polite">{query || category !== 'All' || letter !== 'All' ? `${filtered.length} ${filtered.length === 1 ? 'term' : 'terms'} found${query ? ` for “${query}”` : ''}` : 'A world of ideas, one term at a time.'}<span>Click a term to get a little clarity <ArrowDownAZ size={13} /></span></div></>}
               {filtered.length ? <div className="term-groups">{groups.map(group => <section className="term-group" key={group.key}><h3 className="letter-heading">{group.key}<span /></h3><div>{group.items.map(item => <div className={`term-row ${visited.includes(item.id) ? 'is-opened' : ''}`} key={item.id} data-term-id={item.id}><a href={termHref(item.id, view)} className="term-link"><span className="term-name">{item.name}{item.abbreviation && <span className="abbreviation">{item.abbreviation}</span>}</span>{visited.includes(item.id) && <span className="opened-label"><Check size={12} />Opened</span>}<CategoryBadge category={item.category} /><ArrowUpRight className="row-arrow" size={18} /></a><button className={`bookmark-button ${saved.includes(item.id) ? 'is-saved' : ''}`} onClick={() => toggleSaved(item.id)} aria-label={`${saved.includes(item.id) ? 'Unsave' : 'Save'} ${item.name}`} aria-pressed={saved.includes(item.id)}><Bookmark size={17} fill={saved.includes(item.id) ? 'currentColor' : 'none'} /></button></div>)}</div></section>)}</div> : view === 'random' ? <div className="empty-state"><Check size={32} /><h3>You’ve opened every term.</h3><p>Reset clicked terms to make the full glossary available for another round.</p><button className="primary-button" onClick={() => { setVisited([]); setRandomBatch(randomTermIds()); }}><RotateCcw size={16} />Reset and start again</button></div> : <div className="empty-state">{view === 'saved' && !saved.length ? <Bookmark size={32} /> : view === 'recent' && !recent.length ? <Clock3 size={32} /> : <Search size={32} />}<h3>{view === 'saved' && !saved.length ? 'Keep your favorite ideas close.' : view === 'recent' && !recent.length ? 'Your curiosity starts here.' : 'No terms found.'}</h3><p>{view === 'saved' && !saved.length ? 'Click the bookmark beside any term to save it here.' : view === 'recent' && !recent.length ? 'Open a term and it will appear here for next time.' : 'Try a different word, abbreviation, or subject.'}</p><button className="primary-button" onClick={() => navigate('library')}>{query || category !== 'All' || letter !== 'All' ? 'Reset filters' : 'Explore the glossary'}<ArrowRight size={16} /></button></div>}
             </section>
-            <footer className="page-footer"><span className="footer-brand">terms.</span><span>Eight subjects. A little clearer.</span><span>Made for curious minds.</span></footer>
+            <footer className="page-footer"><span className="footer-brand">terms.</span><span>Ten subjects. A little clearer.</span><span>Made for curious minds.</span></footer>
           </>}
         </div>
       </main>

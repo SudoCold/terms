@@ -65,7 +65,7 @@ test('stored IDs reject unknown terms, duplicates, and corrupted data', () => {
   assert.equal(writeIds('ids', []), false);
 });
 
-for (const [version, count] of [['v2', 174], ['v3', 400], ['v3.0.1', 600]]) {
+for (const [version, count] of [['v2', 174], ['v3', 400], ['v3.0.1', 600], ['v3.0.2', 800]]) {
   test(`upgrading from ${version} preserves progress and study sets while making every new term available`, () => {
     const previousIds = JSON.parse(readFileSync(new URL(`./fixtures/${version}-term-ids.json`, import.meta.url), 'utf8'));
     assert.equal(previousIds.length, count);
@@ -82,13 +82,17 @@ for (const [version, count] of [['v2', 174], ['v3', 400], ['v3.0.1', 600]]) {
     assert.deepEqual(readIds('terms:random-ten'), previousBatch);
     const added = terms.filter(term => !previousIds.includes(term.id));
     assert.equal(added.length, terms.length - count);
-    assert.equal(added.filter(term => term.category === 'Sales').length, 100);
-    assert.equal(added.filter(term => term.category === 'Marketing').length, 100);
+    assert.equal(added.filter(term => term.category === 'Board of Directors Essentials').length, 100);
+    assert.equal(added.filter(term => term.category === 'Venture Capital').length, 100);
+    if (count <= 600) {
+      assert.equal(added.filter(term => term.category === 'Sales').length, 100);
+      assert.equal(added.filter(term => term.category === 'Marketing').length, 100);
+    }
     if (count <= 400) {
       assert.equal(added.filter(term => term.category === 'Investing').length, 100);
       assert.equal(added.filter(term => term.category === 'Management').length, 100);
     }
-    if (version === 'v3.0.1') assert.ok(added.every(term => ['Sales', 'Marketing'].includes(term.category)));
+    if (version === 'v3.0.2') assert.ok(added.every(term => ['Board of Directors Essentials', 'Venture Capital'].includes(term.category)));
     const visited = [...previousIds];
     while (visited.length < terms.length) {
       const batch = randomTermIds(visited, () => 0);
