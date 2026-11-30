@@ -1,23 +1,27 @@
 # Terms
 
-A Windows desktop glossary bringing finance, business, MBA, and accounting concepts into one quiet place to learn. Built with Electron, React, and Vite.
+A Windows desktop glossary bringing finance, business, MBA, accounting, investing, and management concepts into one quiet place to learn. Built with Electron, React, and Vite.
 
 ## Open the app
 
-[**Download Terms 3.0.0 for Windows**](https://github.com/SudoCold/terms/releases/download/v3.0.0/Terms-3.0.0-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
+[**Download Terms 3.0.1 for Windows**](https://github.com/SudoCold/terms/releases/download/v3.0.1/Terms-3.0.1-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
 
 ![The Terms glossary](docs/screenshots/library.png)
 
 ![A term definition](docs/screenshots/definition.png)
 
-![The new Accounting subject](docs/screenshots/accounting.png)
+![The Accounting subject](docs/screenshots/accounting.png)
+
+![The new Investing subject](docs/screenshots/investing.png)
+
+![The new Management subject](docs/screenshots/management.png)
 
 ![Random ten with opened-term markers](docs/screenshots/random-ten.png)
 
 ## Inside
 
-- 400 terms: 100 each in Finance, Business, MBA, and Accounting.
-- 226 new definitions in version 3, including a new Accounting subject covering bookkeeping, financial statements, inventory costing, auditing, and managerial accounting.
+- 600 terms: 100 each in Finance, Business, MBA, Accounting, Investing, and Management.
+- 200 new definitions in version 3.0.1 across two new subjects: Investing covers portfolios, funds, investment risk, market orders, and returns; Management covers planning, delegation, leadership, people development, and project delivery.
 - A clickable alphabetical term list and a separate page for each definition.
 - Original prose definitions in complete sentences, with more than one sentence where helpful.
 - Search by name or abbreviation, including P/E, EBITDA, SWOT, and ROI.
@@ -36,7 +40,7 @@ Your saved terms and recent history are stored in Electron's local user data for
 
 Opened markers and your current random set are also saved locally and survive app restarts. Your random set changes only when you shuffle or choose **Reset and start again** on the completed-glossary screen. The app imports known recent visits from version 1 as opened terms on first use; resetting markers prevents those old visits from being imported again.
 
-Close earlier versions before opening version 3. All 174 original term IDs are preserved, so saved terms, recent history, opened markers, and your current Random 10 set carry over. Newly added terms start unopened and become available when you shuffle; existing progress is measured against the expanded 400-term glossary.
+Close earlier versions before opening version 3.0.1. All 400 terms from version 3.0.0 retain their IDs and definitions, so saved terms, recent history, opened markers, and your current Random 10 set carry over. The 200 newly added terms start unopened and become available when you shuffle; existing progress is measured against the expanded 600-term glossary.
 
 ## Develop
 
@@ -69,10 +73,12 @@ node scripts/smoke-test.mjs release/win-unpacked/Terms.exe
 
 ## Edit the glossary
 
-The content lives in `src/data/terms.js`. Each source line contains a term name, optional abbreviation, and definition separated by vertical bars. Definitions are rendered as plain text. Keep IDs unique when adding terms; the tests check content integrity and filtering behavior.
+The glossary is assembled in `src/data/terms.js`, which contains the original four subjects. Investing and Management content live in `src/data/investing.js` and `src/data/management.js`. Each source line contains a term name, optional abbreviation, and definition separated by vertical bars. Definitions are rendered as plain text. Keep names and IDs unique across all subjects when adding terms; the tests check content integrity, filtering, and compatibility with earlier saved progress.
 
 The explanations are introductory learning material. Reference sources consulted include the SEC's [Investor.gov glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary) and its [P/E ratio entry](https://www.investor.gov/introduction-investing/investing-basics/glossary/price-earnings-pe-ratio). The definitions are original summaries, rather than reproduced source text.
 
 Additional references for the expanded glossary include OpenStax's [Principles of Finance](https://openstax.org/books/principles-finance/pages/index), [Principles of Management](https://openstax.org/books/principles-management/pages/1-introduction), [Principles of Marketing](https://openstax.org/books/principles-marketing/pages/1-1-marketing-and-the-marketing-process), [Financial Accounting](https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters), and [Managerial Accounting](https://openstax.org/books/principles-managerial-accounting/pages/1-why-it-matters), along with the IFRS Foundation's [IAS 2 inventory guidance](https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/). Accounting treatments can differ by reporting framework; definitions identify relevant distinctions where helpful.
 
 The desktop shell follows [Electron's security guidance](https://www.electronjs.org/docs/latest/tutorial/security): isolated contexts, renderer sandboxing, disabled Node.js integration in the renderer, a restrictive content security policy, and blocked external navigation.
+
+References consulted for version 3.0.1 include Investor.gov's [dollar-cost averaging explanation](https://www.investor.gov/introduction-investing/investing-basics/glossary/dollar-cost-averaging) and [stop-order guidance](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15), plus OpenStax's [management functions overview](https://openstax.org/books/introduction-business/pages/6-summary-of-learning-outcomes) and [planning process](https://openstax.org/books/principles-management/pages/17-2-the-planning-process). Investment definitions explain concepts and limitations rather than recommend particular investments.

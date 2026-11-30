@@ -6,6 +6,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { terms } from '../src/data/terms.js';
 
 const { version } = JSON.parse(readFileSync('package.json', 'utf8'));
 const executable=path.resolve(process.argv[2] || `release/Terms-${version}-Windows.exe`);
@@ -50,7 +51,19 @@ try {
   let page=app.page;
   await page.locator('.primary-nav').getByRole('button',{name:'All terms',exact:true}).click();
   assert.equal(await page.locator('.version').innerText(), `v${version}`);
-  assert.equal(await page.locator('.total-badge').innerText(), '400 terms');
+  assert.equal(await page.locator('.total-badge').innerText(), `${terms.length} terms`);
+  for (const [category, query, title] of [
+    ['Investing', 'DCA', 'Dollar-Cost Averaging'],
+    ['Management', 'MBO', 'Management by Objectives'],
+  ]) {
+    await page.locator('.category-tabs').getByRole('button', { name: category, exact: true }).click();
+    assert.equal(await page.locator('.term-row').count(), 100);
+    await page.getByRole('searchbox').fill(query);
+    await page.locator('.term-link').click();
+    await page.getByRole('heading', { name: `${title}.`, exact: true }).waitFor();
+    if (await page.getByRole('button', { name: 'Save term', exact: true }).count()) await page.getByRole('button', { name: 'Save term', exact: true }).click();
+    await page.locator('.primary-nav').getByRole('button', { name: 'All terms', exact: true }).click();
+  }
   await page.locator('.category-tabs').getByRole('button', { name: 'Accounting', exact: true }).click();
   assert.equal(await page.locator('.term-row').count(), 100);
   await page.getByRole('searchbox').fill('FIFO');
@@ -74,6 +87,11 @@ try {
   console.log('Portable launcher: extracted and opened successfully.');
   app=await launch(); page=app.page;
   await page.getByRole('button',{name:'Saved terms',exact:true}).click();
+  for (const title of ['Dollar-Cost Averaging', 'Management by Objectives']) {
+    const savedRow = page.locator('.term-row').filter({ hasText: title });
+    await savedRow.waitFor();
+    assert.ok((await savedRow.getAttribute('class')).includes('is-opened'));
+  }
   await page.getByRole('link', { name: /First-In, First-Out/ }).waitFor();
   await page.getByRole('link',{name:/Return on Investment/}).waitFor();
   assert.equal(await page.locator('.term-row.is-opened').filter({hasText:'Return on Investment'}).count(),1);

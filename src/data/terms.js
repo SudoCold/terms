@@ -1,3 +1,6 @@
+import investing from './investing.js';
+import management from './management.js';
+
 // Original, plain-language explanations. Categories indicate the primary area of study.
 const finance = `
 Accounts Payable|AP|Accounts payable is the money a business owes its suppliers for goods or services it has received but has not yet paid for.
@@ -411,7 +414,7 @@ Weighted-Average Cost||Weighted-average cost assigns an average cost to intercha
 Work in Process|WIP|Work in process is inventory that has entered production but is not yet complete. Its cost includes the materials, labor, and overhead assigned to work performed so far.
 `;
 
-export const categories = ['Finance', 'Business', 'MBA', 'Accounting'];
+export const categories = ['Finance', 'Business', 'MBA', 'Accounting', 'Investing', 'Management'];
 export function slugify(value) {
   return value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
@@ -420,6 +423,8 @@ export const terms = [
   ...parse(business, 'Business'),
   ...parse(mba, 'MBA'),
   ...parse(accounting, 'Accounting'),
+  ...parse(investing, 'Investing'),
+  ...parse(management, 'Management'),
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 function parse(text, category) {

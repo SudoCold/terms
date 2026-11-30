@@ -1,6 +1,10 @@
 :root {
   --accounting-ink: #365f7a;
   --accounting-surface: #e5edf3;
+  --investing-ink: #245f53;
+  --investing-surface: #e2efe9;
+  --management-ink: #7d425a;
+  --management-surface: #f2e5eb;
 }
 
 .accounting .subject-icon,
@@ -10,7 +14,20 @@
 }
 
 .definition-footer .mini-dot.accounting { color: var(--accounting-ink); }
-.category-tabs { flex-wrap: wrap; }
+.investing .subject-icon,
+.category-badge.investing {
+  color: var(--investing-ink);
+  background: var(--investing-surface);
+}
+.management .subject-icon,
+.category-badge.management {
+  color: var(--management-ink);
+  background: var(--management-surface);
+}
+.definition-footer .mini-dot.investing { color: var(--investing-ink); }
+.definition-footer .mini-dot.management { color: var(--management-ink); }
+.filters { flex-wrap: wrap; }
+.category-tabs { flex-wrap: wrap; max-width: 100%; min-width: 0; }
 
 @media (min-width: 601px) {
   .sidebar { overflow-y: auto; }
