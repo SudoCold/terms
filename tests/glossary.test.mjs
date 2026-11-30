@@ -2,9 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { terms, categories, filterTerms, dailyTerm } from '../src/data/terms.js';
 
-test('the offline glossary has complete, unique terms across all six subjects', () => {
-  assert.deepEqual(categories, ['Finance', 'Business', 'MBA', 'Accounting', 'Investing', 'Management']);
-  assert.ok(terms.length >= 600);
+test('the offline glossary has complete, unique terms across all eight subjects', () => {
+  assert.deepEqual(categories, ['Finance', 'Business', 'MBA', 'Accounting', 'Investing', 'Management', 'Sales', 'Marketing']);
+  assert.ok(terms.length >= 800);
   assert.equal(new Set(terms.map(t => t.id)).size, terms.length);
   assert.equal(new Set(terms.map(t => t.name)).size, terms.length);
   for (const category of categories) assert.ok(terms.filter(t => t.category === category).length >= 100, category);
@@ -36,6 +36,12 @@ test('search handles acronyms, punctuation, case, and spacing', () => {
     ['PDCA', 'plan-do-check-act', 'Management'],
     ['SMART', 'smart-goals', 'Management'],
     ['WBS', 'work-breakdown-structure', 'Management'],
+    ['BANT', 'bant-qualification', 'Sales'],
+    ['SQL', 'sales-qualified-lead', 'Sales'],
+    ['RFP', 'request-for-proposal', 'Sales'],
+    ['ROAS', 'return-on-advertising-spend', 'Marketing'],
+    ['SEO', 'search-engine-optimization', 'Marketing'],
+    ['A/B testing', 'a-b-testing', 'Marketing'],
   ]) {
     assert.deepEqual(filterTerms({ query, category }).map(t => t.id), [id]);
   }
@@ -52,6 +58,11 @@ test('subject, letter, saved, and search filters intersect', () => {
   assert.deepEqual(filterTerms({category:'Investing',letter:'S',query:'stop limit'}).map(t => t.id), ['stop-limit-order']);
   assert.deepEqual(filterTerms({category:'Management',letter:'S',ids:['smart-goals','stock','delegation']}).map(t => t.id), ['smart-goals']);
   assert.equal(filterTerms({category:'Management',query:'DCA'}).length, 0);
+  assert.deepEqual(filterTerms({category:'Sales',letter:'S',query:'SPIN'}).map(t => t.id), ['spin-selling']);
+  assert.deepEqual(filterTerms({category:'Marketing',letter:'C',ids:['cost-per-click','cold-calling','brand-awareness']}).map(t => t.id), ['cost-per-click']);
+  assert.deepEqual(filterTerms({query:'CPM'}).map(t => t.id), ['cost-per-mille','critical-path-method']);
+  assert.deepEqual(filterTerms({category:'Marketing',query:'CPM'}).map(t => t.id), ['cost-per-mille']);
+  assert.equal(filterTerms({category:'Sales',query:'ROAS'}).length, 0);
 });
 test('daily recommendation is stable for a local calendar day', () => {
   const a=dailyTerm(new Date(2026,10,30,1)), b=dailyTerm(new Date(2026,10,30,23));

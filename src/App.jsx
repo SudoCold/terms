@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowDownAZ, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, BookOpen, BriefcaseBusiness, Calculator, ChartNoAxesCombined, Check, ChevronRight, Clock3, GraduationCap, Layers3, RotateCcw, Search, Shuffle, Sparkles, TrendingUp, UsersRound, X } from 'lucide-react';
+import { ArrowDownAZ, ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, BookOpen, BriefcaseBusiness, Calculator, ChartNoAxesCombined, Check, ChevronRight, Clock3, GraduationCap, Handshake, Layers3, Megaphone, RotateCcw, Search, Shuffle, Sparkles, TrendingUp, UsersRound, X } from 'lucide-react';
 import { categories, dailyTerm, filterTerms, terms } from './data/terms.js';
 import { readIds, readVisitedIds, writeIds } from './storage.js';
 import { randomTermIds } from './learning.js';
 import { version } from '../package.json';
 
-const categoryIcons = { Finance: TrendingUp, Business: BriefcaseBusiness, MBA: GraduationCap, Accounting: Calculator, Investing: ChartNoAxesCombined, Management: UsersRound };
+const categoryIcons = { Finance: TrendingUp, Business: BriefcaseBusiness, MBA: GraduationCap, Accounting: Calculator, Investing: ChartNoAxesCombined, Management: UsersRound, Sales: Handshake, Marketing: Megaphone };
 const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const descriptions = {
-  library: ['Big ideas.', 'Clear definitions.', 'Explore finance, business, MBA, accounting, investing, and management in plain English.'],
+  library: ['Big ideas.', 'Clear definitions.', 'Build your business vocabulary across eight subjects, from finance and accounting to sales and marketing.'],
   saved: ['Good ideas.', 'Worth keeping.', 'Your personal collection of concepts to come back to.'],
   recent: ['Keep learning.', 'Pick up here.', 'A little reminder of the ideas you’ve explored recently.'],
   random: ['Ten little ideas.', 'A fresh perspective.', 'Explore up to ten unopened terms at your own pace. Your set stays here until you shuffle.'],
@@ -212,7 +212,7 @@ export default function App() {
               <div className="result-caption" aria-live="polite">{query || category !== 'All' || letter !== 'All' ? `${filtered.length} ${filtered.length === 1 ? 'term' : 'terms'} found${query ? ` for “${query}”` : ''}` : 'A world of ideas, one term at a time.'}<span>Click a term to get a little clarity <ArrowDownAZ size={13} /></span></div></>}
               {filtered.length ? <div className="term-groups">{groups.map(group => <section className="term-group" key={group.key}><h3 className="letter-heading">{group.key}<span /></h3><div>{group.items.map(item => <div className={`term-row ${visited.includes(item.id) ? 'is-opened' : ''}`} key={item.id} data-term-id={item.id}><a href={termHref(item.id, view)} className="term-link"><span className="term-name">{item.name}{item.abbreviation && <span className="abbreviation">{item.abbreviation}</span>}</span>{visited.includes(item.id) && <span className="opened-label"><Check size={12} />Opened</span>}<CategoryBadge category={item.category} /><ArrowUpRight className="row-arrow" size={18} /></a><button className={`bookmark-button ${saved.includes(item.id) ? 'is-saved' : ''}`} onClick={() => toggleSaved(item.id)} aria-label={`${saved.includes(item.id) ? 'Unsave' : 'Save'} ${item.name}`} aria-pressed={saved.includes(item.id)}><Bookmark size={17} fill={saved.includes(item.id) ? 'currentColor' : 'none'} /></button></div>)}</div></section>)}</div> : view === 'random' ? <div className="empty-state"><Check size={32} /><h3>You’ve opened every term.</h3><p>Reset clicked terms to make the full glossary available for another round.</p><button className="primary-button" onClick={() => { setVisited([]); setRandomBatch(randomTermIds()); }}><RotateCcw size={16} />Reset and start again</button></div> : <div className="empty-state">{view === 'saved' && !saved.length ? <Bookmark size={32} /> : view === 'recent' && !recent.length ? <Clock3 size={32} /> : <Search size={32} />}<h3>{view === 'saved' && !saved.length ? 'Keep your favorite ideas close.' : view === 'recent' && !recent.length ? 'Your curiosity starts here.' : 'No terms found.'}</h3><p>{view === 'saved' && !saved.length ? 'Click the bookmark beside any term to save it here.' : view === 'recent' && !recent.length ? 'Open a term and it will appear here for next time.' : 'Try a different word, abbreviation, or subject.'}</p><button className="primary-button" onClick={() => navigate('library')}>{query || category !== 'All' || letter !== 'All' ? 'Reset filters' : 'Explore the glossary'}<ArrowRight size={16} /></button></div>}
             </section>
-            <footer className="page-footer"><span className="footer-brand">terms.</span><span>Six subjects. A little clearer.</span><span>Made for curious minds.</span></footer>
+            <footer className="page-footer"><span className="footer-brand">terms.</span><span>Eight subjects. A little clearer.</span><span>Made for curious minds.</span></footer>
           </>}
         </div>
       </main>

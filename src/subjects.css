@@ -5,6 +5,10 @@
   --investing-surface: #e2efe9;
   --management-ink: #7d425a;
   --management-surface: #f2e5eb;
+  --sales-ink: #464f8b;
+  --sales-surface: #e7e9f6;
+  --marketing-ink: #87531c;
+  --marketing-surface: #f5ebda;
 }
 
 .accounting .subject-icon,
@@ -26,6 +30,18 @@
 }
 .definition-footer .mini-dot.investing { color: var(--investing-ink); }
 .definition-footer .mini-dot.management { color: var(--management-ink); }
+.sales .subject-icon,
+.category-badge.sales {
+  color: var(--sales-ink);
+  background: var(--sales-surface);
+}
+.marketing .subject-icon,
+.category-badge.marketing {
+  color: var(--marketing-ink);
+  background: var(--marketing-surface);
+}
+.definition-footer .mini-dot.sales { color: var(--sales-ink); }
+.definition-footer .mini-dot.marketing { color: var(--marketing-ink); }
 .filters { flex-wrap: wrap; }
 .category-tabs { flex-wrap: wrap; max-width: 100%; min-width: 0; }
 

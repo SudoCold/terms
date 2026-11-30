@@ -38,6 +38,8 @@ try {
     ['Accounting', 'GAAP', 'Generally Accepted Accounting Principles'],
     ['Investing', 'DCA', 'Dollar-Cost Averaging'],
     ['Management', 'MBO', 'Management by Objectives'],
+    ['Sales', 'BANT', 'BANT Qualification'],
+    ['Marketing', 'ROAS', 'Return on Advertising Spend'],
   ]) {
     await page.locator('.subject-nav').getByRole('button', { name: new RegExp(category) }).click();
     assert.equal(await page.locator('.term-row').count(), 100);
@@ -49,7 +51,7 @@ try {
     assert.equal(await page.locator('.detail-eyebrow .category-badge').innerText(), category);
     assert.ok((await page.locator('.definition-card > p').innerText()).length > 45);
     if (category === 'Accounting') await page.screenshot({ path: 'test-results/accounting-definition.png' });
-    if (['Investing', 'Management'].includes(category)) await page.screenshot({ path: `test-results/${category.toLowerCase()}-definition.png`, animations: 'disabled' });
+    if (['Investing', 'Management', 'Sales', 'Marketing'].includes(category)) await page.screenshot({ path: `test-results/${category.toLowerCase()}-definition.png`, animations: 'disabled' });
     await page.getByRole('link', { name: 'Back to all terms', exact: true }).click();
   }
   await page.locator('.primary-nav').getByRole('button', { name: 'All terms', exact: true }).click();
@@ -89,14 +91,14 @@ try {
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].setSize(800,650));
   await page.setViewportSize({width:800,height:650});
-  const managementButton = page.locator('.subject-nav').getByRole('button', { name: /Management/ });
-  await managementButton.click();
+  const lastSubjectButton = page.locator('.subject-nav').getByRole('button', { name: /Marketing/ });
+  await lastSubjectButton.click();
   assert.equal(await page.locator('.term-row').count(), 100);
-  assert.equal(await managementButton.evaluate(el => { const rect = el.getBoundingClientRect(); return rect.top >= 0 && rect.bottom <= innerHeight; }), true);
+  assert.equal(await lastSubjectButton.evaluate(el => { const rect = el.getBoundingClientRect(); return rect.top >= 0 && rect.bottom <= innerHeight; }), true);
   await page.screenshot({path:'test-results/compact.png'});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   await page.setViewportSize({width:375,height:812});
-  for (const category of ['Accounting', 'Investing', 'Management']) {
+  for (const category of ['Accounting', 'Investing', 'Management', 'Sales', 'Marketing']) {
     const tab = page.locator('.category-tabs').getByRole('button', { name: category, exact: true });
     await tab.click();
     assert.equal(await page.locator('.term-row').count(), 100);
