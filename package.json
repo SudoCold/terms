@@ -2,6 +2,7 @@
   "name": "terms-desktop",
   "version": "3.0.4",
   "private": true,
+  "license": "MIT",
   "description": "A personal, offline glossary of finance, business, MBA, accounting, investing, management, sales, marketing, board governance, and venture capital concepts.",
   "author": "Terms",
   "type": "module",
@@ -34,7 +35,7 @@
     "electronLanguages": ["en-US"],
     "electronDist": "node_modules/electron/dist",
     "directories": { "output": "release" },
-    "files": ["dist/**/*", "electron/**/*", "assets/icon.png", "package.json"],
+    "files": ["dist/**/*", "electron/**/*", "assets/icon.png", "package.json", "LICENSE"],
     "win": {
       "target": [{ "target": "portable", "arch": ["x64"] }],
       "icon": "assets/icon.ico",

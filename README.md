@@ -2,6 +2,10 @@
 
 A Windows desktop glossary bringing finance, business, MBA, accounting, investing, management, sales, marketing, board governance, and venture capital concepts into one quiet place to learn. Built with Electron, React, and Vite.
 
+## License
+
+Terms is open source under the [MIT License](LICENSE). You may use, modify, share, and sell copies, provided you retain the copyright and license notices. Third-party dependencies retain their own licenses.
+
 ## Open the app
 
 [**Download Terms 3.0.4 for Windows**](https://github.com/SudoCold/terms/releases/download/v3.0.4/Terms-3.0.4-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
