@@ -78,7 +78,7 @@ try {
   await page.getByRole('searchbox').fill('ROI');
   await page.getByRole('link',{name:/Return on Investment/}).click();
   await page.getByRole('heading',{name:'Return on Investment.'}).waitFor();
-  assert.ok((await page.locator('.definition-card').innerText()).includes('net gain'));
+  assert.equal(await page.locator('.definition-card > p').innerText(), terms.find(term => term.id === 'return-on-investment').definition);
   if(await page.getByRole('button',{name:'Save term',exact:true}).count()) await page.getByRole('button',{name:'Save term',exact:true}).click();
   await page.getByRole('button',{name:'Random 10',exact:true}).click();
   await page.getByRole('heading',{name:'Your random ten',exact:true}).waitFor();

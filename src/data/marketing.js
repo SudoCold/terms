@@ -1,103 +1,103 @@
 // Original introductory explanations for marketing strategy, channels, and measurement.
 export default `
-Marketing||Marketing identifies customer needs and coordinates how an organization creates, communicates, delivers, and exchanges value. It includes research and strategic choices as well as promotion.
-Advertising||Advertising is paid communication placed by an identified sponsor to inform or influence an audience about an offering, organization, or idea.
-Marketing Strategy||A marketing strategy defines whom an organization intends to serve, the value it will offer, and how its marketing choices will support business objectives.
-Marketing Plan||A marketing plan translates strategy into objectives, activities, budgets, responsibilities, timing, and measures used to guide execution and review progress.
-Marketing Mix||The marketing mix is the set of coordinated decisions used to bring an offering to market, commonly organized around product, price, place, and promotion.
-Four Ps|4Ps|The four Ps organize marketing decisions into product, price, place, and promotion. The framework helps examine whether the offering, commercial terms, distribution, and communication fit together.
-Seven Ps|7Ps|The seven Ps extend the traditional marketing mix with people, process, and physical evidence, helping examine service delivery as well as the original four areas.
-Integrated Marketing Communications|IMC|Integrated marketing communications coordinates messages and communication channels so an audience receives a coherent account of an offering and its value.
-Digital Marketing||Digital marketing uses digital channels and technologies to understand audiences, communicate value, and support customer actions. Its effectiveness depends on objectives, execution, and measurement.
-Content Marketing||Content marketing creates and shares useful material for a defined audience to build understanding and support a commercial relationship over time.
-Outbound Marketing||Outbound marketing initiates communication toward an audience through channels such as advertising or direct outreach rather than relying solely on people seeking out the business.
-Performance Marketing||Performance marketing emphasizes measurable actions and results, such as qualified inquiries or purchases, when managing campaigns. A measurable attributed result is not necessarily a result caused by the campaign.
-Growth Marketing||Growth marketing uses coordinated testing and analysis across the customer lifecycle to improve sustainable acquisition, activation, retention, and business outcomes.
-Product Marketing||Product marketing connects knowledge of customers and markets with an offering's positioning, messaging, launch, and adoption. Its responsibilities often bridge product, marketing, and sales teams.
-Brand Marketing||Brand marketing builds and reinforces the identity, associations, and perceived value of a brand over time through coordinated experiences and communication.
-Trade Marketing||Trade marketing supports an offering's availability and performance through distributors, wholesalers, retailers, or other channel partners rather than addressing only the final consumer.
-Relationship Marketing||Relationship marketing develops lasting customer relationships through relevant communication, service, and continuing value rather than focusing only on isolated transactions.
-Cause Marketing||Cause marketing connects a commercial campaign with support for a social or environmental cause. Clear terms help audiences understand what contribution or benefit the campaign actually provides.
-Social Marketing||Social marketing applies marketing principles to encourage behaviors intended to benefit individuals or society. It differs from marketing through social media platforms.
-Experiential Marketing||Experiential marketing engages people through an interactive or memorable experience designed to communicate a brand's value or encourage a relationship.
-Event Marketing||Event marketing uses organized gatherings or participation in events to connect with an audience, demonstrate value, or support defined communication and commercial goals.
-Influencer Marketing||Influencer marketing works with people who have an audience or recognized credibility to communicate about an offering. Audience fit and transparent commercial relationships affect the quality of that communication.
-Affiliate Marketing||Affiliate marketing rewards a partner for a defined action, such as a tracked referral purchase, under agreed attribution and payment rules.
-Referral Marketing||Referral marketing encourages existing customers or other advocates to introduce new potential customers, sometimes through a structured incentive program.
-Email Marketing||Email marketing uses permission-aware email communication to inform, engage, or retain an audience and support relevant customer actions.
-Social Media Marketing|SMM|Social media marketing uses social platforms to publish content, communicate with audiences, build relationships, and support marketing objectives through organic or paid activity.
-Search Engine Optimization|SEO|Search engine optimization improves how accessible, understandable, and useful website content is for search users and search engines, with the aim of earning relevant unpaid visibility.
-Search Engine Marketing|SEM|Search engine marketing promotes visibility in search results, often referring specifically to paid search advertising. Some uses of the term also include search engine optimization.
-Pay-Per-Click|PPC|Pay-per-click is an advertising payment model in which an advertiser pays for recorded clicks under the platform's rules. A click does not necessarily produce a valuable customer action.
-Display Advertising||Display advertising places visual messages, such as banners or video units, on digital properties to reach an audience and support campaign objectives.
-Native Advertising||Native advertising is paid content designed to fit the format or surrounding experience of its placement while remaining identifiable as advertising.
-Programmatic Advertising||Programmatic advertising uses automated systems to buy, sell, or place advertising inventory according to defined rules and signals. Not every programmatic purchase uses a real-time auction.
-Remarketing||Remarketing reconnects with people who previously interacted with a business through suitable follow-up or advertising. Its methods depend on available data, permissions, and channel capabilities.
-Contextual Advertising||Contextual advertising places messages according to the subject or content of a page, video, or other environment rather than relying only on a viewer's past behavior.
-Behavioral Targeting||Behavioral targeting selects or adapts marketing based on observed actions, such as visits or purchases. The relevance of those signals depends on their quality, age, and permitted use.
-Demographic Segmentation||Demographic segmentation groups an audience using characteristics such as age, household composition, or income. Shared demographic traits do not guarantee shared needs or preferences.
-Psychographic Segmentation||Psychographic segmentation groups people by characteristics such as values, interests, attitudes, or lifestyles to better understand meaningful differences in customer needs.
-Behavioral Segmentation||Behavioral segmentation groups customers according to actions or patterns such as usage frequency, benefits sought, purchase occasions, or loyalty.
-Geographic Segmentation||Geographic segmentation divides a market using location-based groups such as regions, cities, or climate areas when those differences help explain relevant customer needs.
-Buyer Persona||A buyer persona is a research-informed representation of an important customer type, including goals, circumstances, and decision factors. It should summarize evidence rather than substitute stereotypes for research.
-Customer Journey||A customer journey is the sequence of interactions and decisions a person experiences in meeting a need, potentially extending from initial awareness through use and renewal.
-Customer Journey Map||A customer journey map visualizes a customer's actions, questions, interactions, and experiences across a defined journey to identify gaps and opportunities for improvement.
-Touchpoint||A touchpoint is an interaction or exposure connecting a person with a brand or offering, such as an advertisement, store visit, support call, or product experience.
-Marketing Qualified Lead|MQL|A marketing qualified lead meets an organization's marketing criteria for further attention based on fit, interest, or behavior. It is not necessarily ready for an active sales opportunity.
-Demand Generation||Demand generation develops awareness, understanding, and interest in a category or offering across an audience. Its scope is broader than collecting individual leads alone.
-Brand Awareness||Brand awareness is the extent to which a relevant audience knows of or recognizes a brand. Different measures capture prompted recognition and unaided recall.
-Brand Recall||Brand recall is a person's ability to retrieve a brand from memory when given a relevant category or need, often assessed without showing the brand itself.
-Brand Recognition||Brand recognition is a person's ability to identify a brand when exposed to cues such as its name, logo, packaging, or sound.
-Brand Identity||Brand identity is the set of intended visual, verbal, and behavioral elements through which an organization presents a brand and expresses what it stands for.
-Brand Image||Brand image is the collection of perceptions and associations an audience actually holds about a brand. It can differ from the identity the organization intends to communicate.
-Brand Loyalty||Brand loyalty describes a customer's continuing preference or commitment to a brand, which may support repeat purchases. Repeated buying alone can also result from habit or limited alternatives.
-Brand Promise||A brand promise expresses the value or experience customers should consistently expect from a brand. Credibility depends on whether actual delivery supports that expectation.
-Brand Voice||Brand voice is the recognizable style and character of a brand's communication. Its expression can adapt to context while maintaining a consistent underlying identity.
-Brand Architecture||Brand architecture defines how an organization's brands, sub-brands, and offerings relate to one another and to the parent organization.
-Brand Extension||A brand extension uses an existing brand name for an offering in a new category or area. Its success depends partly on perceived fit and the effect on existing brand associations.
-Co-Branding||Co-branding combines two or more brands in an offering or campaign to draw on their respective associations, capabilities, or audiences.
-Rebranding||Rebranding changes aspects of a brand's identity, positioning, or presentation to support a revised direction. A new name or design alone does not ensure changed customer perceptions.
-Public Relations|PR|Public relations manages communication and relationships between an organization and relevant publics, supporting understanding, reputation, and responses to important issues.
-Publicity||Publicity is public attention or media coverage received by an organization, person, or offering. It may be favorable or unfavorable and is not controlled in the same way as purchased advertising.
-Earned Media||Earned media is exposure gained through others' independent coverage or sharing rather than the brand buying the placement or publishing on its own channel.
-Owned Media||Owned media consists of communication channels an organization controls, such as its website or newsletter, while recognizing that distribution may still depend on outside platforms.
-Paid Media||Paid media is audience exposure obtained through purchased placements or distribution, such as advertisements, sponsored content, or paid search listings.
-Share of Voice|SOV|Share of voice compares a brand's presence with the total presence of a defined competitive set using a stated measure, such as advertising impressions or mentions.
-Word of Mouth|WOM|Word of mouth is communication between people about a product, service, or organization. It can arise from customer experiences and can be positive, neutral, or negative.
-Social Proof||Social proof is the influence that other people's behavior or approval can have on a person's judgment, such as when reviews help inform a purchase evaluation.
-User-Generated Content|UGC|User-generated content is material created by customers or other users rather than the brand itself, such as reviews, photos, or videos. Commercial use requires appropriate rights and permissions.
-Testimonial||A testimonial is an account of someone's experience with an offering used to help others evaluate it. Its relevance depends on credibility, context, and whether claims accurately reflect that experience.
-Case Study||A marketing case study describes a customer's situation, the approach taken, and the resulting outcomes. Clear evidence and context help readers assess how applicable the example is to them.
-Call to Action|CTA|A call to action is a clear prompt asking an audience to take a specific next step, such as requesting information, starting a trial, or making a purchase.
-Landing Page||A landing page is a destination designed around a particular audience or campaign objective, usually with focused information and a clear next action.
-Lead Magnet||A lead magnet is an offering, such as a guide or tool, intended to attract a relevant audience and encourage a voluntary exchange of contact information or another defined action.
-Gated Content||Gated content requires a user to complete a step, such as registering or submitting information, before access. The expected value should justify the requested effort or information.
-Content Calendar||A content calendar schedules planned material across channels, including topics, publication dates, owners, and relevant campaign connections.
-Copywriting||Copywriting creates words intended to communicate value and encourage a relevant response in contexts such as advertisements, websites, emails, and product descriptions.
-Creative Brief||A creative brief summarizes a communication assignment's objective, audience, key message, constraints, and expected outputs so contributors can develop work toward a shared direction.
-Media Planning||Media planning decides which channels, placements, timing, and audience coverage will best support a campaign within its budget and other constraints.
-Media Buying||Media buying purchases advertising placements or inventory and manages the commercial arrangements needed to deliver a media plan.
-Reach||Reach estimates the number of distinct people, households, or accounts exposed to communication during a defined period. The unit and deduplication method should be stated.
-Impressions||Impressions count recorded displays or deliveries of content or advertising under a measurement system's rules. They do not necessarily represent unique people or verified attention.
-Advertising Frequency||Advertising frequency measures how often an audience is exposed to a message over a period, commonly estimated as impressions divided by reach using compatible measures.
-Click-Through Rate|CTR|Click-through rate divides recorded clicks by recorded impressions for the same placement and period, usually as a percentage. It measures response to exposure rather than completed purchases.
-Cost per Click|CPC|Cost per click divides advertising cost by the number of recorded clicks in the same scope. An average cost measure can differ from an individual bid or maximum price.
-Cost per Mille|CPM|Cost per mille expresses advertising cost per thousand impressions. It compares exposure costs but does not establish audience quality, attention, or commercial impact.
-Cost per Lead|CPL|Cost per lead divides relevant campaign or acquisition spending by the number of leads generated under a stated definition. Lead quality and later conversion affect its business significance.
-Cost per Acquisition|CPA|Cost per acquisition divides relevant spending by the number of defined acquisitions or completed actions. Comparisons require consistent treatment of costs and what counts as an acquisition.
-Return on Advertising Spend|ROAS|Return on advertising spend divides revenue attributed to advertising by the corresponding advertising spend. It is not a profit measure and does not by itself establish incremental revenue.
-Marketing Attribution||Marketing attribution assigns credit for outcomes to marketing interactions under a defined model. Assigned credit does not necessarily establish that an interaction caused the outcome.
-First-Touch Attribution||First-touch attribution assigns an outcome's credit to the first recorded qualifying interaction in a defined customer path. Its result depends on tracking boundaries and the attribution window.
-Last-Touch Attribution||Last-touch attribution assigns an outcome's credit to the last recorded qualifying interaction before it. The model can overlook earlier influences on the customer's decision.
-Multi-Touch Attribution|MTA|Multi-touch attribution distributes credit for an outcome across several recorded interactions using stated rules or a model. Missing observations and model assumptions affect the result.
-A/B Testing||A/B testing compares two versions of an experience using a defined outcome measure, ideally with random assignment and suitable controls. Sample size and test design affect the reliability of conclusions.
-Marketing Experiment||A marketing experiment tests a defined hypothesis by changing an intervention and comparing relevant outcomes. A credible comparison helps separate the intervention's effect from other influences.
-Incrementality||Incrementality is the additional outcome caused by an activity compared with what would have happened without it. Estimating it requires a credible counterfactual, often supported by controlled experiments.
-Marketing Automation||Marketing automation uses software and rules to coordinate repeatable activities such as messaging, lead handoffs, and follow-up. Useful automation depends on suitable data and relevant customer experiences.
-Customer Data Platform|CDP|A customer data platform brings customer information from multiple sources into profiles that can support analysis and activation. Its capabilities depend on data quality, identity matching, and permitted use.
-Marketing Analytics||Marketing analytics examines data about audiences, activities, and outcomes to assess performance and improve decisions. Useful analysis distinguishes observed relationships from evidence of causal effects.
-Organic Traffic||Organic traffic generally refers to unpaid visits from search results, although some reporting contexts use broader definitions. The classification depends on the analytics system and acquisition rules.
-Direct Traffic||Direct traffic is a reporting category commonly used when a visit has no identifiable referral or campaign source. It does not necessarily mean the visitor typed the address or used a bookmark.
-Bounce Rate||Bounce rate measures a defined type of low-engagement or single-page session, depending on the analytics system. Values from different systems are not directly comparable without checking their definitions.
-Marketing Campaign||A marketing campaign is a coordinated set of activities directed toward a defined audience and objective over a stated scope or period.
+Marketing||Understanding customers and arranging how to create, explain, deliver, and exchange something valuable to them, including much more than adverts.
+Advertising||Paid messages from an identified sponsor meant to tell people about or influence interest in a product, organization, or idea.
+Marketing Strategy||The bigger choices about which customers to serve, what value to offer, and how marketing will help the business reach its goals.
+Marketing Plan||A practical plan listing marketing goals, activities, budget, owners, timing, and ways to check progress.
+Marketing Mix||The connected choices used to bring an offering to customers, commonly grouped as product, price, place, and promotion.
+Four Ps|4Ps|Four connected marketing choices: product, price, place, and promotion, covering what you offer, its cost, how it reaches people, and how you explain it.
+Seven Ps|7Ps|The four marketing Ps plus people, process, and physical evidence, adding attention to who delivers a service, how, and what customers can see.
+Integrated Marketing Communications|IMC|Making messages across channels fit together so people hear a clear, consistent explanation of an offering and its value.
+Digital Marketing||Using digital tools and channels, like websites, search, and email, to understand audiences and help people discover and use an offering.
+Content Marketing||Sharing useful or interesting material for a chosen audience to build understanding and a business relationship over time.
+Outbound Marketing||Sending messages out to an audience first, such as through adverts or direct outreach, instead of only waiting to be found.
+Performance Marketing||Managing marketing around measurable actions and results, like sign-ups or purchases, while checking whether the activity actually caused them.
+Growth Marketing||Using tests and data across the customer experience to improve how people discover, start using, and keep using an offering.
+Product Marketing||Connecting knowledge of customers with how a product is positioned, explained, launched, and adopted, often linking product, sales, and marketing teams.
+Brand Marketing||Building a brand's identity, meaning, and value over time through consistent messages and customer experiences.
+Trade Marketing||Helping products succeed through retailers, wholesalers, and other selling partners, like working with shops on shelf displays and availability.
+Relationship Marketing||Building lasting customer relationships through helpful service, relevant communication, and continuing value rather than focusing only on individual purchases.
+Cause Marketing||A sales or promotional campaign connected to a social or environmental cause, like a clearly stated donation for each item sold.
+Social Marketing||Using marketing ideas to encourage behavior that helps people or society, like a campaign encouraging handwashing or safer roads.
+Experiential Marketing||Helping people experience a brand through an activity or interaction, like trying a product at a hands-on demonstration.
+Event Marketing||Using organized events to connect with people, show an offering, or support a clear communication or business goal.
+Influencer Marketing||Working with someone who has an audience or trusted expertise to communicate about an offering, with the business relationship made clear.
+Affiliate Marketing||Rewarding a partner for a tracked action they help bring in, like paying a website when its link leads to a purchase.
+Referral Marketing||Encouraging customers or supporters to introduce new possible customers, sometimes with a reward for a suitable introduction.
+Email Marketing||Using email to inform and stay connected with an audience, respecting permission and sending messages relevant to them.
+Social Media Marketing|SMM|Using social platforms to share content, talk with audiences, build relationships, or advertise in support of marketing goals.
+Search Engine Optimization|SEO|Making website content easier for people and search engines to understand and use, aiming to earn relevant visits from unpaid search results.
+Search Engine Marketing|SEM|Promoting visibility in search results, often meaning paid search adverts, though some uses also include unpaid search improvements.
+Pay-Per-Click|PPC|An advertising payment method where the advertiser pays for recorded clicks, even if those clicks do not lead to purchases.
+Display Advertising||Visual adverts placed on digital pages or apps, such as banners, pictures, and video ads.
+Native Advertising||Paid content designed to fit the style of its surroundings while still being clearly identifiable as advertising.
+Programmatic Advertising||Using automated systems and rules to buy, sell, or place adverts, sometimes through auctions and sometimes through other arrangements.
+Remarketing||Reconnecting with people who previously interacted with a business through suitable follow-up or adverts, using available data and permissions.
+Contextual Advertising||Placing adverts based on the surrounding content, like showing an advert for hiking shoes beside an article about mountain walks.
+Behavioral Targeting||Choosing or changing marketing messages based on observed actions, like showing a relevant offer after someone browses a product category.
+Demographic Segmentation||Grouping people by traits such as age, income, or household type, while remembering that similar traits do not guarantee similar needs.
+Psychographic Segmentation||Grouping people by things like interests, values, attitudes, or lifestyles to better understand different needs.
+Behavioral Segmentation||Grouping customers by what they do or seek, like frequent buyers, occasional users, or people shopping for gifts.
+Geographic Segmentation||Grouping customers by location, like city, region, or climate, when those differences help explain what they need.
+Buyer Persona||A research-based picture of an important customer type, describing their goals, situation, and buying concerns without treating everyone as identical.
+Customer Journey||The steps and experiences someone goes through while meeting a need, from first hearing about a product to using it and possibly renewing.
+Customer Journey Map||A picture of a customer's steps, questions, and experiences, helping a business spot confusing or frustrating parts.
+Touchpoint||Any interaction or exposure connecting someone with a brand, like seeing an advert, visiting a shop, or asking customer support for help.
+Marketing Qualified Lead|MQL|A possible customer meeting marketing's rules for further attention based on fit or interest, though they may not be ready for a sales discussion.
+Demand Generation||Building awareness and interest in a kind of product or a particular offering, beyond just collecting names of possible buyers.
+Brand Awareness||How much a relevant audience knows about or recognizes a brand, like knowing that a particular shoe brand exists.
+Brand Recall||Remembering a brand when a category or need is mentioned without being shown the brand, like naming a cereal from memory.
+Brand Recognition||Knowing which brand something belongs to when you see or hear a clue, like recognizing its logo or tune.
+Brand Identity||How a business chooses to present its brand through things like its name, colors, words, behavior, and design.
+Brand Image||What people actually think and feel about a brand, which may differ from what the business wants them to think.
+Brand Loyalty||A continuing preference for a brand that can encourage people to choose it again, beyond simply buying out of habit or necessity.
+Brand Promise||The value or experience a brand says people can expect, like reliable delivery, which it needs to keep providing to earn trust.
+Brand Voice||The usual style and personality of a brand's words, like friendly and playful or calm and serious.
+Brand Architecture||The way a company's brands and product names fit together, like a family tree showing the parent name and related brands.
+Brand Extension||Using an existing brand name for a new kind of product, like a trusted soap brand launching shampoo.
+Co-Branding||Two or more brands appearing together in a product or campaign, like a sports brand teaming up with a game company.
+Rebranding||Changing a brand's name, design, message, or position to support a new direction, though a new look alone may not change people's minds.
+Public Relations|PR|Managing communication and relationships with groups that matter to an organization, helping build understanding and handle reputation or important issues.
+Publicity||Public attention or media coverage about someone or something, which can be positive or negative and is less controlled than paid advertising.
+Earned Media||Attention gained when others independently talk about or share a brand, like a newspaper covering its work without a paid placement.
+Owned Media||Communication channels a business controls, like its website or newsletter, even when outside services help deliver them.
+Paid Media||Attention a business buys through placements or distribution, like sponsored posts, display adverts, or paid search listings.
+Share of Voice|SOV|A brand's portion of a defined group's advertising presence or mentions, using a clearly chosen measure and set of competitors.
+Word of Mouth|WOM|People talking to other people about a product or business, whether their comments are positive, neutral, or negative.
+Social Proof||Letting other people's choices or approval influence your judgment, like feeling more confident about a product after reading useful reviews.
+User-Generated Content|UGC|Photos, videos, reviews, or other material made by users rather than the brand, with appropriate rights needed before business reuse.
+Testimonial||Someone's account of their experience with a product or service, used to help others judge it, with credibility and context affecting its usefulness.
+Case Study||A detailed example showing a customer's problem, what was done, and the results, with context and evidence to help others judge it.
+Call to Action|CTA|A clear prompt telling people the next step they can take, like asking them to sign up, learn more, or buy.
+Landing Page||A focused page people arrive at from a campaign or link, built to explain something and guide a clear next action.
+Lead Magnet||Something useful offered to attract suitable people and encourage a voluntary action, like a free guide in exchange for contact details.
+Gated Content||Material people can access only after completing a step, like signing up or sharing contact information.
+Content Calendar||A schedule showing what a business plans to publish, where, when, and who will make it.
+Copywriting||Writing words that explain value and encourage a response, like the text on an advert, product page, or email.
+Creative Brief||A short guide explaining a creative project's goal, audience, main message, limits, and expected output so everyone works toward the same result.
+Media Planning||Choosing where and when adverts should appear, who they should reach, and how to use the available budget.
+Media Buying||Purchasing advertising space or placements and managing the arrangements needed to put the media plan into action.
+Reach||An estimate of how many different people, households, or accounts encountered a message during a chosen period, using stated counting rules.
+Impressions||The number of times content or an advert is recorded as displayed or delivered, which does not necessarily mean distinct people noticed it.
+Advertising Frequency||How often an audience sees an advert during a period, often estimated by dividing total displays by the number reached.
+Click-Through Rate|CTR|The number of recorded clicks divided by recorded advert displays for the same scope, usually shown as a percentage.
+Cost per Click|CPC|Advertising cost divided by recorded clicks, showing the average amount spent for each click in the chosen scope.
+Cost per Mille|CPM|The advertising cost for one thousand recorded displays, which measures exposure cost rather than attention or sales success.
+Cost per Lead|CPL|Relevant spending divided by the number of possible-customer contacts gained, while remembering that some contacts are more useful than others.
+Cost per Acquisition|CPA|Relevant spending divided by the number of defined new customers or completed actions, using the same counting rules throughout.
+Return on Advertising Spend|ROAS|Sales revenue credited to adverts divided by the money spent on those adverts, which does not measure profit or prove the adverts caused every sale.
+Marketing Attribution||Assigning credit for an outcome to marketing interactions under chosen rules, which does not by itself prove what caused the outcome.
+First-Touch Attribution||Giving the first recorded qualifying marketing interaction credit for an outcome, depending on what was tracked and the time window used.
+Last-Touch Attribution||Giving the last recorded qualifying marketing interaction before an outcome all the credit, which can overlook earlier influences.
+Multi-Touch Attribution|MTA|Sharing credit for an outcome among several recorded marketing interactions according to chosen rules or a model.
+A/B Testing||Comparing two versions to see which does better on a chosen measure, ideally giving people versions randomly so the comparison is fair.
+Marketing Experiment||Testing an idea by changing a marketing activity and comparing results fairly to learn whether the change made a difference.
+Incrementality||The extra result an activity actually caused beyond what would have happened anyway, usually estimated using a credible comparison.
+Marketing Automation||Using software and rules for repeating marketing tasks, like sending a welcome message after someone signs up.
+Customer Data Platform|CDP|Software that brings customer information from different places into connected profiles for useful analysis and communication, depending on data quality and allowed use.
+Marketing Analytics||Studying marketing data to understand audiences and results, while checking whether patterns show relationships or actual causes.
+Organic Traffic||Website visits usually coming from unpaid search results, with the exact grouping depending on the reporting system.
+Direct Traffic||Website visits recorded without an identifiable source, which may include typed addresses but can also include visits whose tracking information is missing.
+Bounce Rate||A website measure of visits with limited engagement or only one page, depending on the system's rules, so definitions must be checked before comparing.
+Marketing Campaign||A connected set of marketing activities aimed at a chosen audience and goal within a defined scope or time.
 `;

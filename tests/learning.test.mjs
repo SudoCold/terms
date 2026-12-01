@@ -65,6 +65,26 @@ test('stored IDs reject unknown terms, duplicates, and corrupted data', () => {
   assert.equal(writeIds('ids', []), false);
 });
 
+test('v3.0.3 progress survives the v3.0.4 definition rewrite for all 1000 terms', () => {
+  const previousIds = JSON.parse(readFileSync(new URL('./fixtures/v3.0.3-term-ids.json', import.meta.url), 'utf8'));
+  assert.equal(previousIds.length, 1000);
+  assert.deepEqual(terms.map(term => term.id), previousIds);
+  const saved = previousIds.filter((_, index) => index % 17 === 0);
+  const recent = previousIds.slice(-50);
+  const batch = previousIds.slice(25, 35);
+  storage({
+    'terms:visited': JSON.stringify(previousIds),
+    'terms:saved': JSON.stringify(saved),
+    'terms:recent': JSON.stringify(recent),
+    'terms:random-ten': JSON.stringify(batch),
+  });
+  assert.deepEqual(readVisitedIds(), previousIds);
+  assert.deepEqual(readIds('terms:saved'), saved);
+  assert.deepEqual(readIds('terms:recent'), recent);
+  assert.deepEqual(readIds('terms:random-ten'), batch);
+  assert.deepEqual(randomTermIds(readVisitedIds()), []);
+});
+
 for (const [version, count] of [['v2', 174], ['v3', 400], ['v3.0.1', 600], ['v3.0.2', 800]]) {
   test(`upgrading from ${version} preserves progress and study sets while making every new term available`, () => {
     const previousIds = JSON.parse(readFileSync(new URL(`./fixtures/${version}-term-ids.json`, import.meta.url), 'utf8'));

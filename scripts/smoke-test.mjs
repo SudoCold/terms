@@ -51,7 +51,7 @@ try {
     await page.locator('.term-link').click();
     await page.getByRole('heading', { level: 1, name: `${title}.`, exact: true }).waitFor();
     assert.equal(await page.locator('.detail-eyebrow .category-badge').innerText(), category);
-    assert.ok((await page.locator('.definition-card > p').innerText()).length > 45);
+    assert.equal(await page.locator('.definition-card > p').innerText(), terms.find(term => term.name === title).definition);
     if (category === 'Accounting') await page.screenshot({ path: 'test-results/accounting-definition.png' });
     if (['Investing', 'Management', 'Sales', 'Marketing', 'Board of Directors Essentials', 'Venture Capital'].includes(category)) await page.screenshot({ path: `test-results/${category.toLowerCase().replaceAll(' ', '-')}-definition.png`, animations: 'disabled' });
     await page.getByRole('link', { name: 'Back to all terms', exact: true }).click();

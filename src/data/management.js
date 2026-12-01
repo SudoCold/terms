@@ -1,103 +1,103 @@
 // Original, plain-language explanations for practical management study.
 export default `
-Management||Management coordinates people and other resources to achieve organizational goals through activities such as planning, organizing, leading, and controlling.
-Planning||Planning identifies desired outcomes and determines actions, resources, responsibilities, and timing for achieving them. Effective plans also make important assumptions and constraints explicit.
-Organizing||Organizing arranges work, people, and resources so an organization can carry out its plans. It includes defining roles, reporting relationships, and coordination mechanisms.
-Leading||Leading influences and supports people in working toward shared goals. It includes communicating direction, motivating effort, and helping people respond to challenges.
-Controlling||Controlling compares actual results with objectives or standards and takes appropriate corrective action. In management, it concerns performance oversight rather than restricting every employee decision.
-Delegation||Delegation assigns work and sufficient authority to another person while clarifying expected outcomes and boundaries. The manager still retains accountability for appropriate oversight.
-Accountability||Accountability is being answerable for decisions, conduct, and results. Clear accountability identifies who must explain outcomes and ensure necessary action is taken.
-Authority||Authority is the legitimate right to make specified decisions, direct work, or commit resources within an organization. Its scope should match the responsibilities assigned.
-Responsibility||Responsibility is the obligation to carry out assigned duties or achieve agreed outcomes. It should be clear enough that people understand what is expected of them.
-Chain of Command||The chain of command is the sequence of formal reporting and authority relationships through an organization. It helps identify who directs work and handles escalated decisions.
-Unity of Command||Unity of command is the principle that each employee should receive direction from one immediate supervisor. Organizations with multiple reporting relationships need other mechanisms to resolve competing instructions.
-Departmentalization||Departmentalization groups activities and people into units based on factors such as function, product, geography, or customer type.
-Division of Labor||Division of labor separates work into specialized tasks or roles. Specialization can improve efficiency but also creates a need for coordination and attention to job quality.
-Functional Structure||A functional structure groups people by expertise or activity, such as marketing, operations, and finance. Coordination across functions is important for serving shared business goals.
-Divisional Structure||A divisional structure groups work around products, markets, customers, or regions, with each division often containing several business functions.
-Flat Organization||A flat organization has relatively few layers of management. It can shorten communication paths while increasing managers' spans of control and the need for employee autonomy.
-Hierarchical Organization||A hierarchical organization arranges roles in levels with formal reporting relationships. It can clarify authority but may slow decisions when information must pass through many levels.
-Line Management||Line management directly supervises people and work involved in delivering an organization's core activities. Its responsibilities commonly include performance, staffing, and day-to-day coordination.
-Middle Management||Middle management connects senior leadership with frontline teams by translating strategy into coordinated plans, allocating resources, and overseeing operational managers or specialist units.
-Top Management||Top management sets organization-wide direction, makes major resource decisions, and oversees overall performance. It remains accountable to the relevant governing body or owners.
-Supervision||Supervision provides day-to-day guidance, support, and oversight of work so people can meet expected standards safely and effectively.
-Situational Leadership||Situational leadership adapts the level of direction and support to a person's capability, commitment, and the task context. Different tasks may require different approaches for the same employee.
-Transactional Leadership||Transactional leadership emphasizes clear expectations, agreed rewards, and corrective action tied to performance. It can support reliable execution when duties and standards are well defined.
-Participative Leadership||Participative leadership involves employees in relevant decisions by seeking their knowledge and views. The leader clarifies who ultimately makes the decision and how input will be used.
-Autocratic Leadership||Autocratic leadership concentrates decisions with the leader and provides limited employee participation. Its effects depend on circumstances such as urgency, expertise, and the need for commitment.
-Laissez-Faire Leadership||Laissez-faire leadership gives people substantial discretion over their work with little direct intervention. Without clear goals and appropriate support, it can become an absence of needed leadership.
-Coaching||Coaching helps a person improve performance or develop capabilities through questions, feedback, practice, and agreed actions. It usually focuses on specific goals and observable progress.
-Mentoring||Mentoring supports a person's longer-term development through guidance, perspective, and a relationship with someone who has relevant experience. It may extend beyond immediate job performance.
-Performance Management||Performance management is the ongoing process of setting expectations, supporting work, reviewing results, and developing people. It extends beyond a single annual assessment.
-Performance Appraisal||A performance appraisal is a structured review of an employee's work and contributions over a defined period. Useful appraisals rely on relevant evidence and clear criteria.
-Performance Improvement Plan|PIP|A performance improvement plan documents specific performance gaps, required improvements, available support, review dates, and consequences under the organization's procedures.
-Feedback||Feedback communicates information about actions and their effects to support learning or improvement. It is more useful when it is specific, timely, and connected to behavior the person can address.
-One-on-One Meeting||A one-on-one meeting is a recurring conversation between a manager and an employee about progress, concerns, support, and development. It provides space for topics beyond routine status reporting.
-Goal Setting||Goal setting defines desired outcomes and how progress will be assessed. Clear goals help people prioritize work and understand what successful performance looks like.
-SMART Goals|SMART|SMART goals are commonly described as specific, measurable, achievable, relevant, and time-bound. The framework helps turn a broad intention into a clearer commitment.
-Management by Objectives|MBO|Management by objectives aligns managers and employees around agreed goals and reviews results against those goals. Effective use also considers how outcomes are achieved and whether circumstances change.
-Strategic Planning||Strategic planning defines an organization's longer-term direction, priorities, and major choices about how to achieve its purpose within its environment.
-Tactical Planning||Tactical planning translates broader strategic priorities into medium-term initiatives, resource commitments, and responsibilities for particular functions or business units.
-Operational Planning||Operational planning specifies the near-term activities, staffing, schedules, and resources needed to deliver day-to-day results.
-Action Plan||An action plan turns a goal into defined tasks with owners, deadlines, and resources. It should also explain how progress and obstacles will be reviewed.
-Resource Allocation||Resource allocation assigns limited money, people, equipment, and time among competing activities. Decisions should consider priorities, constraints, and expected benefits.
-Workforce Planning||Workforce planning assesses the people and capabilities an organization will need and compares them with available capacity to identify hiring, development, or redeployment needs.
-Succession Planning||Succession planning prepares for future vacancies in important roles by identifying required capabilities and developing possible successors. It should support readiness rather than promise a particular promotion.
-Talent Management||Talent management coordinates how an organization attracts, develops, deploys, and retains people with capabilities needed for its goals.
-Recruitment||Recruitment attracts a pool of candidates for an organization's roles through activities such as outreach, job advertising, and referrals.
-Selection||Selection evaluates candidates against relevant job requirements and chooses whom to offer a role. Clear criteria and consistent assessment can improve decision quality.
-Onboarding||Onboarding helps a new employee learn their role, working relationships, systems, and organizational expectations. It continues beyond initial paperwork or a first-day introduction.
-Training and Development|T&D|Training and development build knowledge, skills, and capabilities for current work and future responsibilities through structured learning, practice, and experience.
-Competency Model||A competency model describes the knowledge, skills, and behaviors associated with effective performance in particular roles or an organization. It can guide hiring, development, and assessment.
-Employee Engagement||Employee engagement describes employees' involvement in and commitment to their work and organization. It is influenced by factors such as purpose, trust, resources, and opportunities to contribute.
-Employee Empowerment||Employee empowerment gives people the authority, information, resources, and support needed to make relevant decisions about their work.
-Employee Recognition||Employee recognition acknowledges contributions or achievements in ways that reinforce valued behavior. Effective recognition is specific, credible, and appropriate to the person and context.
-Job Design||Job design determines a role's tasks, responsibilities, relationships, and degree of autonomy. It affects both operational performance and the employee's experience of work.
-Job Rotation||Job rotation moves employees among different tasks or roles to broaden experience, build flexibility, or reduce excessive repetition. It requires suitable preparation and support.
-Job Enlargement||Job enlargement adds a wider range of tasks at a similar responsibility level to a role. It differs from giving the employee greater authority or deeper responsibility.
-Role Clarity||Role clarity is a shared understanding of a person's responsibilities, decision boundaries, priorities, and expected working relationships.
-Role Conflict||Role conflict occurs when a person faces incompatible expectations or demands associated with their work or other roles.
-Conflict Management||Conflict management addresses disagreements by understanding their causes and choosing responses that support constructive outcomes. Appropriate responses depend on the issues, relationships, and urgency involved.
-Mediation||Mediation uses an impartial third party to help people discuss a dispute and seek a mutually acceptable resolution. The mediator generally supports agreement rather than imposing a decision.
-Active Listening||Active listening gives deliberate attention to a speaker, checks understanding, and responds to the meaning of the message rather than merely preparing a reply.
-Assertive Communication||Assertive communication expresses needs, views, and boundaries clearly and respectfully while recognizing the rights and perspectives of others.
-Communication Plan||A communication plan identifies who needs which information, why they need it, who will provide it, and the channels and timing to use.
-Stakeholder Analysis||Stakeholder analysis identifies relevant people or groups and considers their interests, influence, needs, and potential responses to an initiative.
-Stakeholder Engagement||Stakeholder engagement builds appropriate involvement and communication with people affected by or able to influence an initiative. It includes listening and responding as well as providing information.
-Team Charter||A team charter records a team's purpose, goals, roles, decision rules, and working agreements so members share an understanding of how they will collaborate.
-Cross-Functional Team||A cross-functional team brings people from different specialties or departments together to work on a shared objective.
-Virtual Team||A virtual team collaborates primarily through digital tools while members work in different locations. Clear communication practices help manage time zones, coordination, and trust.
-Team Cohesion||Team cohesion is the degree of connection and commitment members feel toward their team and its work. Strong cohesion should still allow disagreement and critical evaluation.
-Team Norms||Team norms are shared expectations about how members behave, communicate, and work together. Making them explicit helps teams address misunderstandings and inconsistent behavior.
-Social Loafing||Social loafing is the tendency for some people to contribute less effort in a group when their individual contribution is less visible or identifiable.
-Forming||Forming is the early stage in a common team-development model when members learn about the task, one another, and expected behavior. Real teams do not always follow a fixed sequence.
-Storming||Storming is a stage in a common team-development model marked by disagreements about priorities, roles, or ways of working as members test expectations.
-Norming||Norming is a stage in a common team-development model when members develop working agreements, clearer relationships, and greater coordination.
-Performing||Performing is a stage in a common team-development model when members coordinate effectively and focus substantial effort on shared results.
-Adjourning||Adjourning is the stage in a common team-development model when a team completes its work, reviews the experience, and prepares to disband or transition.
-Decision Rights||Decision rights specify who can make, approve, advise on, or challenge particular decisions. Clear rights help prevent repeated escalation and competing instructions.
-Escalation Path||An escalation path identifies where to take an issue when it exceeds someone's authority, capability, or agreed resolution time.
-Risk Register||A risk register records identified uncertainties, their potential effects, assigned owners, and planned responses. It is reviewed as circumstances and information change.
-Risk Mitigation||Risk mitigation takes action to reduce the likelihood or impact of an unfavorable event. It reduces exposure rather than necessarily removing the underlying risk entirely.
-Issue Management||Issue management identifies, assigns, tracks, and resolves problems that have already occurred or require a present decision. It differs from managing uncertain future events.
-Project Scope||Project scope defines the work and outputs included in a project and clarifies relevant boundaries. Clear exclusions and acceptance criteria help manage expectations.
-Scope Creep||Scope creep is the uncontrolled expansion of project requirements or work without corresponding decisions about resources, schedule, and other constraints.
-Milestone||A milestone is a significant point or event used to monitor progress, such as approval of a design or completion of a major phase. It is distinct from a task's duration.
-Deliverable||A deliverable is a defined output, result, or capability a project or activity must produce. Acceptance criteria explain how its satisfactory completion will be assessed.
-Work Breakdown Structure|WBS|A work breakdown structure divides the total project scope into smaller components that can be planned and managed. It organizes the work rather than setting its sequence by itself.
-Gantt Chart||A Gantt chart displays activities as bars against a timeline, often showing durations, dependencies, and progress. Its accuracy depends on a maintained and realistic schedule.
-Project Management Office|PMO|A project management office supports or oversees project practices, information, and coordination across an organization. Its authority can range from advisory support to direct governance.
-Project Sponsor||A project sponsor provides senior ownership and support for a project, helping secure resources, resolve major issues, and maintain alignment with business objectives.
-Change Control||Change control evaluates proposed changes to an agreed baseline before approval and implementation. It considers consequences for scope, cost, schedule, quality, and other commitments.
-Change Readiness||Change readiness is the extent to which people and an organization are prepared and able to adopt a proposed change, considering understanding, commitment, capacity, and support.
-Continuous Improvement||Continuous improvement repeatedly examines work and makes changes to improve outcomes. It uses evidence and learning to test whether changes produce the intended benefits.
-Plan-Do-Check-Act|PDCA|Plan-do-check-act is an improvement cycle that plans a change, tries it, reviews the evidence, and acts on what was learned before repeating the cycle.
-Root Cause Analysis|RCA|Root cause analysis investigates the underlying conditions that contribute to a problem so corrective action can address more than its immediate symptoms.
-Five Whys||Five whys explores a problem by repeatedly asking why it occurred. The number of questions can vary, and conclusions need evidence rather than an assumed single cause.
-Standard Operating Procedure|SOP|A standard operating procedure documents the agreed method for carrying out a recurring activity. It supports consistency while requiring review when conditions or better methods change.
-Knowledge Management|KM|Knowledge management develops ways to create, capture, share, and apply useful knowledge across an organization. It includes people's experience as well as documented information.
-Lessons Learned||Lessons learned are insights from experience that can improve later decisions and work. Capturing a lesson is most useful when it leads to an accessible record and an actionable change.
-Management by Exception|MBE|Management by exception directs attention toward significant deviations from agreed standards or plans while allowing routine work to proceed within defined boundaries.
-Time Management||Time management plans and protects how time is used to support priorities, commitments, and sustainable work. It includes allowing for interruptions and realistic capacity.
-Prioritization||Prioritization ranks competing work or goals so limited resources address the most important needs. Useful criteria can include impact, urgency, dependencies, and effort.
+Management||Coordinating people, time, money, and tools to reach goals by planning work, organizing it, leading people, and checking results.
+Planning||Deciding what you want to happen and choosing the actions, people, resources, and timing needed to make it happen.
+Organizing||Arranging people, tasks, and resources so a plan can be carried out and everyone knows how their work connects.
+Leading||Helping people move toward shared goals by explaining the direction, encouraging effort, and supporting them through problems.
+Controlling||Checking results against the plan and making corrections when needed, like noticing late deliveries and fixing the cause.
+Delegation||Giving someone a task and enough decision power to do it, while the manager still answers for proper oversight.
+Accountability||Being the person who must explain a decision or result and make sure needed action happens, even when others help do the work.
+Authority||The agreed right to make certain decisions, direct work, or use resources, like a team leader approving a schedule.
+Responsibility||The duty to do assigned work or achieve an agreed result, like being responsible for sending orders on time.
+Chain of Command||The line showing who reports to whom, helping people know where instructions and bigger decisions should go.
+Unity of Command||The principle that a worker should receive direction from one immediate supervisor, helping avoid conflicting instructions.
+Departmentalization||Grouping people and work into departments, such as by job type, product, customer group, or location.
+Division of Labor||Splitting work into specialized tasks so different people handle different parts, like one person baking and another packing orders.
+Functional Structure||Organizing people by the kind of work they do, like putting finance, sales, and production in separate departments.
+Divisional Structure||Organizing a business into units for different products, places, or customer groups, often with each unit having its own support teams.
+Flat Organization||A business with few management layers, so people may communicate more directly and managers may support larger teams.
+Hierarchical Organization||A workplace arranged in levels, with people reporting upward to managers who have different amounts of decision power.
+Line Management||Directly managing the people doing a business's main work, including everyday guidance, staffing, and checking performance.
+Middle Management||Managers who connect senior leaders with frontline teams, turning big goals into plans and coordinating the people who carry them out.
+Top Management||The senior leaders who set the whole organization's direction, make major resource choices, and answer for its overall performance.
+Supervision||Giving everyday guidance, support, and checks so people can do their work safely and meet the expected standard.
+Situational Leadership||Adjusting how much guidance and support you give based on the person, the task, and what they need at that time.
+Transactional Leadership||A style based on clear expectations, rewards for meeting them, and corrective action when results fall short.
+Participative Leadership||A style where the leader invites team members' ideas and knowledge into decisions while making the final decision process clear.
+Autocratic Leadership||A style where the leader makes most decisions with little input from the team, which may suit some situations better than others.
+Laissez-Faire Leadership||A style giving people lots of freedom and little direct intervention, which still needs clear goals and enough support to work well.
+Coaching||Helping someone improve a skill through questions, practice, feedback, and agreed next steps, like a coach helping a player improve passing.
+Mentoring||An experienced person helping someone grow over time by sharing guidance, perspective, and lessons from their own experience.
+Performance Management||The ongoing work of setting expectations, supporting people, checking results, and helping them improve, rather than only giving a yearly review.
+Performance Appraisal||A structured review of someone's work over a period, using evidence and agreed expectations to discuss contributions and improvement.
+Performance Improvement Plan|PIP|A written plan explaining work problems, required improvements, available help, review dates, and what happens next under workplace procedures.
+Feedback||Information about what someone did and its effect, helping them understand what worked and what they could improve.
+One-on-One Meeting||A regular private conversation between a manager and worker about progress, concerns, support, and development.
+Goal Setting||Deciding what you want to achieve and how you will know you are making progress or have succeeded.
+SMART Goals|SMART|Goals that are specific, measurable, achievable, relevant, and time-bound, like reading ten useful pages each day for a month.
+Management by Objectives|MBO|Managers and workers agreeing on goals together, then checking results against those goals and discussing any needed changes.
+Strategic Planning||Choosing the organization's longer-term direction and the major priorities and decisions that will help it get there.
+Tactical Planning||Turning big goals into medium-term plans for a team or department, including who will act and what resources they need.
+Operational Planning||Planning the near-term details of everyday work, such as next week's staffing, supplies, tasks, and schedules.
+Action Plan||A list turning a goal into tasks, with who will do each one, what they need, and when it should be finished.
+Resource Allocation||Deciding how to share limited people, money, time, and equipment among different jobs or goals.
+Workforce Planning||Working out how many people and which skills a business will need, then comparing that with the team it has now.
+Succession Planning||Preparing for important roles becoming vacant by developing people who could be ready to take them on.
+Talent Management||Helping a business attract, develop, use, and keep people with the skills it needs to reach its goals.
+Recruitment||Attracting people who might be suitable for a job, through activities like job adverts, outreach, and recommendations.
+Selection||Comparing job candidates with the role's requirements and deciding whom to offer the job, using clear and consistent criteria.
+Onboarding||Helping a new worker learn their role, tools, teammates, and workplace expectations so they can settle in and contribute.
+Training and Development|T&D|Helping people build knowledge and skills for their current work and future responsibilities through learning, practice, and experience.
+Competency Model||A description of the knowledge, skills, and behaviors needed to do a job well, used to guide hiring and learning.
+Employee Engagement||How involved and committed people feel toward their work and workplace, influenced by trust, purpose, support, and chances to contribute.
+Employee Empowerment||Giving workers the permission, information, tools, and support to make suitable decisions about their work.
+Employee Recognition||Noticing and acknowledging someone's useful contribution, like thanking a worker specifically for helping solve a difficult customer problem.
+Job Design||Deciding what a role includes, how its tasks fit together, who it works with, and how much freedom it has.
+Job Rotation||Moving workers between tasks or roles to broaden their skills, share knowledge, or reduce doing the same thing repeatedly.
+Job Enlargement||Adding more kinds of tasks at about the same responsibility level, like a packer also labeling parcels without becoming a supervisor.
+Role Clarity||Everyone understanding what a person's job includes, what decisions they can make, and how they work with others.
+Role Conflict||When a person faces expectations that cannot all be met together, like two managers demanding different tasks at the same time.
+Conflict Management||Handling disagreements by understanding what caused them and finding a useful response for the people and situation involved.
+Mediation||Getting a neutral person to help people discuss a disagreement and find their own acceptable solution, rather than deciding for them.
+Active Listening||Paying close attention to someone, checking that you understood, and responding to what they mean instead of just waiting to speak.
+Assertive Communication||Saying what you need, think, or will accept clearly and respectfully, while respecting other people's views and boundaries too.
+Communication Plan||A plan for who needs what information, who will share it, and when and how they will receive it.
+Stakeholder Analysis||Identifying people affected by a project and understanding their needs, interests, influence, and possible reactions.
+Stakeholder Engagement||Involving and communicating with people affected by a project, including listening to their concerns and responding appropriately.
+Team Charter||A shared document explaining a team's purpose, goals, roles, decision rules, and agreements about working together.
+Cross-Functional Team||A team made of people from different specialties or departments who work together on one shared goal.
+Virtual Team||A team whose members work from different places and mainly use digital tools to communicate and cooperate.
+Team Cohesion||How connected and committed team members feel to each other and their shared work, while still allowing healthy disagreement.
+Team Norms||The shared expectations for how teammates behave and work together, like arriving on time and raising problems early.
+Social Loafing||Putting in less effort in a group because your own contribution is harder to notice, like letting teammates do most of the work.
+Forming||The early team stage when people get to know each other, the task, and what is expected, though teams develop in different ways.
+Storming||The team stage when disagreements about roles, priorities, or ways of working become more visible and need attention.
+Norming||The team stage when people build shared working habits, clearer roles, and better ways to cooperate.
+Performing||The team stage when members work together effectively and put much of their effort into reaching shared goals.
+Adjourning||The stage when a team finishes its work, looks back at what it learned, and gets ready to separate or move on.
+Decision Rights||Clear rules about who may make a decision, who approves it, who gives advice, and who can question it.
+Escalation Path||The route for taking a problem to someone with more authority or the right skills when you cannot resolve it.
+Risk Register||A list of possible future problems, their likely effects, who watches them, and what the team plans to do about them.
+Risk Mitigation||Taking steps to make a possible problem less likely or less harmful, like keeping spare equipment for breakdowns.
+Issue Management||Recording and dealing with problems that already need attention, including assigning someone to solve them and checking progress.
+Project Scope||The agreed work and results included in a project, along with boundaries showing what falls outside it.
+Scope Creep||When extra work keeps being added to a project without proper agreement about more time, money, or other needed changes.
+Milestone||An important checkpoint in a project, like getting a design approved or finishing a major stage.
+Deliverable||A specific thing a project must produce, like a working website, a finished report, or a completed training session.
+Work Breakdown Structure|WBS|Splitting a project's full work into smaller, manageable parts, like breaking a school fair into food, games, tickets, and setup.
+Gantt Chart||A timeline showing tasks as bars, so people can see when work starts, how long it lasts, and what overlaps.
+Project Management Office|PMO|A team that helps an organization manage projects consistently through guidance, shared information, coordination, or oversight.
+Project Sponsor||A senior supporter who helps a project get resources, handles major obstacles, and keeps it connected to business goals.
+Change Control||Checking and approving a proposed change before carrying it out, including what it means for time, cost, and promised work.
+Change Readiness||How prepared and able people are to use a new way of working, including whether they understand it and have support.
+Continuous Improvement||Regularly looking for better ways to work, trying changes, and checking whether they actually help.
+Plan-Do-Check-Act|PDCA|A repeating improvement cycle: plan a change, try it, check the results, and act on what you learned.
+Root Cause Analysis|RCA|Investigating the deeper reasons a problem happened so a fix addresses the cause rather than only the visible symptoms.
+Five Whys||Asking why a problem happened, then asking why again to explore deeper causes, using evidence rather than forcing exactly five questions.
+Standard Operating Procedure|SOP|Written instructions for doing a repeating task in an agreed way, helping people work consistently and update methods when needed.
+Knowledge Management|KM|Helping people capture, share, find, and use what the organization knows, including written instructions and lessons from experience.
+Lessons Learned||Useful insights from experience that can improve future work, especially when recorded clearly and turned into practical changes.
+Management by Exception|MBE|Letting normal work continue within agreed limits and focusing management attention on important problems or unusual results.
+Time Management||Planning how to use time for important work, allowing for realistic workloads, commitments, breaks, and unexpected interruptions.
+Prioritization||Deciding what matters most so limited time and resources go to the most important work first.
 `;

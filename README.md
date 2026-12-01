@@ -4,7 +4,7 @@ A Windows desktop glossary bringing finance, business, MBA, accounting, investin
 
 ## Open the app
 
-[**Download Terms 3.0.3 for Windows**](https://github.com/SudoCold/terms/releases/download/v3.0.3/Terms-3.0.3-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
+[**Download Terms 3.0.4 for Windows**](https://github.com/SudoCold/terms/releases/download/v3.0.4/Terms-3.0.4-Windows.exe), then double-click the downloaded file. This is a portable Windows x64 app: no installer, account, internet connection, or Node.js installation is needed to use it. The first launch may take a moment while the bundled runtime is extracted.
 
 ![The Terms glossary](docs/screenshots/library.png)
 
@@ -29,9 +29,9 @@ A Windows desktop glossary bringing finance, business, MBA, accounting, investin
 ## Inside
 
 - 1,000 terms: 100 each in Finance, Business, MBA, Accounting, Investing, Management, Sales, Marketing, Board of Directors Essentials, and Venture Capital.
-- 200 new definitions in version 3.0.3: Board of Directors Essentials covers director duties, meetings, committees, risk, and oversight; Venture Capital covers startup funding, investor rights, fund structures, and performance measures.
+- All 1,000 definitions rewritten in version 3.0.4 with simpler words and familiar situations, such as shop bills, teamwork, pizza slices, and saving money.
 - A clickable alphabetical term list and a separate page for each definition.
-- Original prose definitions in complete sentences; every new version 3.0.3 definition is one or two short sentences.
+- Original, kid-friendly explanations of one or two sentences each, with at most 40 words per definition and important distinctions preserved.
 - Search by name or abbreviation, including P/E, EBITDA, SWOT, and ROI.
 - Subject and first-letter filters, plus ascending or descending sorting.
 - Saved terms and the 50 most recently viewed terms, stored locally.
@@ -48,7 +48,7 @@ Your saved terms and recent history are stored in Electron's local user data for
 
 Opened markers and your current random set are also saved locally and survive app restarts. Your random set changes only when you shuffle or choose **Reset and start again** on the completed-glossary screen. The app imports known recent visits from version 1 as opened terms on first use; resetting markers prevents those old visits from being imported again.
 
-Close earlier versions before opening version 3.0.3. All 800 terms from version 3.0.2 retain their IDs and definitions, so saved terms, recent history, opened markers, and your current Random 10 set carry over. The 200 newly added terms start unopened and become available when you shuffle; existing progress is measured against the expanded 1,000-term glossary.
+Close earlier versions before opening version 3.0.4. All 1,000 terms from version 3.0.3 retain their IDs, names, abbreviations, and subjects; their definitions now use simpler language. Saved terms, recent history, opened markers, and your current Random 10 set carry over because the local storage format and term IDs are unchanged. No progress reset is needed.
 
 ## Develop
 

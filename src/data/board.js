@@ -1,103 +1,103 @@
 // Original introductory explanations. Governance requirements vary by jurisdiction and company.
 export default `
-Board of Directors|BOD|A board of directors is the group responsible for directing and overseeing a company at the governance level. Its powers and duties depend on applicable law and the company's governing documents.
-Board Charter||A board charter records how a board organizes its work and carries out its responsibilities. It commonly covers meetings, leadership, committees, and access to information.
-Board Chair||The board chair leads the board's work, helps set meeting agendas, and supports effective discussion. The role's authority depends on the company's governance arrangements.
-Lead Independent Director||A lead independent director coordinates independent directors when the chair is not independent or when the board chooses this structure. Duties may include leading private sessions and communicating concerns to the chair.
-Executive Director||An executive director serves on the board while also holding a management role in the company. The combined roles provide operating insight but can create conflicts requiring careful handling.
-Non-Executive Director|NED|A non-executive director serves on the board without holding a company executive role. Being non-executive does not automatically make a director independent.
-Independent Director||An independent director is judged free of relationships that could materially impair objective oversight. The applicable independence tests vary across laws, listing rules, and company policies.
-Nominee Director||A nominee director is appointed or proposed by a particular shareholder or other stakeholder. That relationship does not automatically override duties the director owes under applicable law.
-Alternate Director||An alternate director acts in place of another director when permitted by law and company documents. The appointment's scope and the alternate's responsibilities depend on those rules.
-Board Observer||A board observer may attend specified board meetings without voting as a director. Contract terms usually govern information access, confidentiality, and exclusions from sensitive discussions.
-Corporate Secretary||A corporate secretary supports the board's procedures, records, and governance administration. The role often includes arranging meetings and helping directors receive timely information.
-Fiduciary Duty||A fiduciary duty requires someone entrusted with authority to act according to legally defined obligations toward another party. Directors' duties and their beneficiaries depend on the relevant jurisdiction and circumstances.
-Duty of Care||The duty of care generally requires directors to take appropriate care and become sufficiently informed when performing their responsibilities. Its precise legal standard depends on the applicable law.
-Duty of Loyalty||The duty of loyalty generally requires directors to put the legally protected interests of the company ahead of conflicting personal interests. Applicable law determines how conflicts must be disclosed and managed.
-Good Faith||Good faith describes acting honestly for a proper purpose when exercising entrusted authority. Its legal meaning and relationship to directors' duties vary by jurisdiction.
-Business Judgment Rule||The business judgment rule is a legal doctrine that can protect qualifying board decisions from judicial second-guessing. Its availability and conditions vary, and it does not excuse every poor or conflicted decision.
-Proper Purpose||Proper purpose means using a corporate power for the objective for which that power was granted. A director's honest belief alone may not establish that a use of power was proper.
-Conflict of Interest||A conflict of interest exists when a personal interest or another obligation could interfere with objective judgment. Disclosure, withdrawal, or independent approval may be needed under the applicable rules.
-Conflict Register||A conflict register records declared interests and potential conflicts involving directors or other decision-makers. Keeping it current supports informed decisions about participation and approval.
-Recusal||Recusal means stepping aside from a discussion, decision, or vote because of a conflict or another disqualifying reason. The required extent of withdrawal depends on the applicable rules.
-Related-Party Transaction|RPT|A related-party transaction involves the company and a person or entity connected to it under a relevant definition. Such transactions may require disclosure, independent review, or special approval.
-Arm's-Length Transaction||An arm's-length transaction is negotiated by parties acting independently in their own interests. A transaction between connected parties needs evidence before its terms can be treated as comparable.
-Corporate Opportunity||A corporate opportunity is a business prospect that may belong to the company rather than to an individual director. Applicable law determines when taking that opportunity personally breaches a duty.
-Director Confidentiality||Director confidentiality means protecting nonpublic information obtained through board service. Obligations and permitted disclosures depend on law, agreements, and the circumstances.
-Inside Information||Inside information is nonpublic information meeting a jurisdiction's legal test for information relevant to securities trading. Improper trading or disclosure can breach applicable market rules.
-Insider Trading Policy||An insider trading policy sets company rules for handling sensitive information and trading company securities. It commonly includes approval procedures, restricted periods, and reporting requirements.
-Directors and Officers Insurance|D&O|Directors and officers insurance covers specified claims arising from service in covered roles. Policy limits, exclusions, and local law determine the protection actually available.
-Director Indemnification||Director indemnification is a company's agreement or obligation to reimburse specified costs or liabilities from board service. The protection is subject to applicable law and the terms of the arrangement.
-Exculpation Clause||An exculpation clause limits certain personal liabilities where the law permits. It does not remove every duty or protect every type of misconduct.
-Articles of Incorporation||Articles of incorporation are a foundational document filed to establish a corporation in jurisdictions using that term. They commonly state basic features such as share structure and corporate purpose.
-Corporate Bylaws||Corporate bylaws set internal rules for a corporation's governance and procedures. Their effect is subject to applicable law and higher-ranking governing documents.
-Shareholders' Agreement||A shareholders' agreement sets contractual rights and obligations among participating shareholders and sometimes the company. It may address transfers, voting, funding, and dispute resolution.
-Reserved Matters||Reserved matters are decisions requiring approval by a specified body or investor group. They limit delegated authority according to the relevant governance documents.
-Delegation of Authority|DOA|Delegation of authority assigns defined decision powers to management, committees, or other roles. The board retains responsibilities that applicable law does not allow it to delegate.
-Board Resolution||A board resolution is a formal decision adopted through an authorized board procedure. It records the action approved and may state who can carry it out.
-Written Consent||A written consent approves an action through a documented procedure without holding a meeting where permitted. Required signatures and other conditions depend on law and company documents.
-Quorum||A quorum is the minimum participation required for a meeting or decision to proceed validly. The relevant rules determine who counts and whether a quorum must remain throughout.
-Meeting Notice||A meeting notice tells eligible participants when and where a meeting will occur and may describe its business. Timing, delivery, and content requirements depend on the governing rules.
-Meeting Agenda||A meeting agenda lists the matters planned for discussion or decision. A clear agenda helps allocate time and identify the preparation each item requires.
-Board Pack||A board pack is the collection of papers supplied to directors before a meeting. It should provide enough timely information to support informed oversight and decisions.
-Board Minutes||Board minutes are the formal record of a board meeting's proceedings and decisions. They usually summarize key considerations rather than reproduce every spoken word.
-Consent Agenda||A consent agenda groups routine, noncontroversial items for approval together. Directors should have a way to request separate discussion of an item.
-Executive Session||An executive session is a board discussion held without specified attendees, often management. Its purpose can include candid discussion of leadership, performance, or sensitive matters.
-Casting Vote||A casting vote is an additional vote available to a chair to break a tie when the governing rules allow it. Chairs do not automatically possess this power.
-Abstention||An abstention occurs when an eligible participant chooses not to vote for or against a proposal. Its effect on approval thresholds depends on the applicable voting rules.
-Recorded Dissent||Recorded dissent is a director's disagreement formally entered in a meeting record or other permitted notice. Its legal effect depends on the jurisdiction and how the dissent is documented.
-Board Action Tracker||A board action tracker lists tasks arising from board decisions, their owners, and due dates. It helps the board monitor follow-through between meetings.
-Annual Board Calendar||An annual board calendar schedules recurring oversight topics and major decisions across the year. It helps reserve time for strategy, risk, reporting, and leadership review.
-Committee Charter||A committee charter defines a board committee's purpose, membership, authority, and reporting duties. It clarifies which decisions the committee may make and which it must recommend to the board.
-Audit Committee||An audit committee supports board oversight of financial reporting, audit relationships, and related controls. Its required composition and responsibilities vary across companies and jurisdictions.
-Risk Committee||A risk committee helps oversee the company's major risks and risk management arrangements. Its work should connect with other committees to avoid gaps or duplicated oversight.
-Nomination Committee||A nomination committee helps identify and assess candidates for board roles. It commonly considers independence, skills, succession, and the board's overall composition.
-Compensation Committee||A compensation committee oversees or recommends executive and director pay arrangements. Its work considers incentives, performance, risk, and applicable approval requirements.
-Governance Committee||A governance committee reviews the company's governance framework and board practices. It may coordinate policy reviews, evaluations, and director development.
-Special Committee||A special committee is established to examine a particular matter or transaction. Independent membership and clear authority can help address conflicts in the full board.
-Committee Reporting||Committee reporting keeps the full board informed about a committee's work, findings, and recommendations. Delegating work does not remove the need for appropriate board oversight.
-Board Skills Matrix||A board skills matrix maps directors' experience and capabilities against the company's needs. It helps reveal gaps for recruitment, training, or succession.
-Board Composition||Board composition is the mix of people, roles, experience, and perspectives on a board. An appropriate mix depends on the company's circumstances and governance requirements.
-Board Diversity||Board diversity is the presence of varied backgrounds, perspectives, and relevant experiences among directors. Its value depends in part on an inclusive process that lets those perspectives inform decisions.
-Director Tenure||Director tenure is the length of time a person has served on the board. Boards consider tenure alongside experience, independence, and succession needs.
-Board Refreshment||Board refreshment is the planned renewal of board membership and capabilities. It balances continuity with changes in company strategy and oversight needs.
-Director Onboarding||Director onboarding introduces a new director to the company, its risks, and the board's working practices. It helps the director contribute effectively from the start.
-Director Continuing Education||Director continuing education develops knowledge relevant to board responsibilities. Topics can include industry developments, reporting, technology, and governance requirements.
-Board Evaluation||A board evaluation assesses how effectively the board performs its responsibilities. Findings should lead to practical improvements in composition, information, discussion, or follow-through.
-Director Independence Assessment||A director independence assessment examines relationships that may affect a director's objective judgment. It applies the relevant legal, listing, and company standards.
-CEO Appointment||CEO appointment is the process of selecting and authorizing a chief executive under the company's governance arrangements. It should establish clear expectations, authority, and accountability.
-CEO Performance Review||A CEO performance review assesses the chief executive against agreed objectives and leadership expectations. It combines evidence about results with consideration of conduct and longer-term company needs.
-CEO Succession Plan||A CEO succession plan prepares for replacing the chief executive in planned or unexpected circumstances. It identifies leadership requirements, potential candidates, and transition responsibilities.
-Emergency Succession||Emergency succession arrangements provide temporary leadership and decision authority after an unexpected leadership loss. They help the company continue operating while a longer-term appointment is considered.
-Management Reporting||Management reporting provides directors with information about operations, finances, risks, and performance. Useful reports highlight exceptions, assumptions, and matters needing board attention.
-Board Dashboard||A board dashboard summarizes selected measures relevant to strategy and oversight. It should explain trends and exceptions without overwhelming directors with operational detail.
-Strategy Oversight||Strategy oversight is the board's work in reviewing and challenging the company's direction and major strategic choices. Management generally develops and executes plans within the approved framework.
-Budget Approval||Budget approval authorizes a financial plan through the company's required decision process. The board can use it to test assumptions, resource priorities, and funding needs.
-Capital Allocation Oversight||Capital allocation oversight reviews how the company commits financial resources among competing uses. It considers expected value, risk, liquidity, and strategic fit.
-Risk Appetite||Risk appetite is the amount and types of risk an organization is willing to take in pursuing its objectives. It should guide choices and be supported by practical limits.
-Risk Oversight||Risk oversight is the board's review of how major risks are identified, assessed, and managed. Management remains responsible for operating the risk management processes.
-Enterprise Risk Management|ERM|Enterprise risk management coordinates the identification and handling of risks across an organization. It connects risk decisions with strategy, performance, and available resources.
-Internal Control Framework||An internal control framework organizes the processes used to support reliable reporting, effective operations, and compliance. Controls provide reasonable assurance rather than a guarantee against every failure.
-Internal Audit Function||An internal audit function provides independent, objective assurance and advice about governance, risk management, and controls. Its reporting arrangements should support access and freedom from improper influence.
-External Auditor Independence||External auditor independence is the ability to audit objectively without disqualifying relationships or influences. Applicable professional and regulatory rules determine the required safeguards.
-Financial Reporting Oversight||Financial reporting oversight reviews the processes, judgments, and controls supporting company financial reports. It includes questioning significant estimates and discussing concerns with management and auditors.
-Going Concern Assessment||A going concern assessment considers whether an entity can continue operating over the period required by its reporting framework. The board's role includes challenging assumptions and reviewing relevant uncertainties and disclosures.
-Whistleblowing Policy||A whistleblowing policy sets ways to report suspected wrongdoing and explains how concerns are handled. Effective arrangements support confidential reporting and protection against retaliation.
-Speak-Up Culture||A speak-up culture encourages people to raise concerns and challenge questionable conduct. Leaders support it through fair responses and visible follow-through.
-Code of Conduct||A code of conduct states expected behavior and ethical standards within an organization. Training, reporting channels, and consistent enforcement help turn the document into practice.
-Tone at the Top||Tone at the top is the example senior leaders set through their conduct and decisions. It influences whether employees treat ethical standards and controls as meaningful.
-Compliance Oversight||Compliance oversight reviews whether the company has suitable arrangements to meet its legal and regulatory obligations. It includes examining significant breaches and management's corrective actions.
-Cybersecurity Oversight||Cybersecurity oversight reviews how the company manages threats to its systems, information, and operations. Directors need understandable reporting about exposure, preparedness, and response capabilities.
-Data Privacy Oversight||Data privacy oversight reviews how the company handles personal information and related obligations. It considers accountability, access controls, incidents, and the risks of new data uses.
-Crisis Governance||Crisis governance defines board and management roles during a major disruption. Clear escalation and communication arrangements support timely decisions under pressure.
-Sustainability Oversight||Sustainability oversight reviews environmental and social matters relevant to the company's strategy, risks, and obligations. The board should assess the quality of related measures and disclosures.
-Stakeholder Accountability||Stakeholder accountability is the process of explaining decisions and responding to parties affected by the company. Specific legal obligations differ from broader voluntary commitments.
-Shareholder Engagement||Shareholder engagement is communication between a company and its owners about performance, governance, and priorities. It should respect applicable disclosure rules and equitable treatment requirements.
-Annual General Meeting|AGM|An annual general meeting is a recurring shareholder meeting held where required by law or company rules. Its business often includes elections, reports, and other matters requiring shareholder action.
-Proxy Voting||Proxy voting allows a shareholder to authorize another person to vote on their behalf under specified rules. The authorization may provide instructions for particular resolutions.
-Director Election||A director election is the process through which eligible voters select board members. Nomination procedures and voting thresholds depend on the applicable governance framework.
-Board Information Rights||Board information rights determine directors' access to information needed for their responsibilities. Access should be handled consistently with applicable law, confidentiality, and valid restrictions.
-Overboarding||Overboarding occurs when a director holds more commitments than they can serve effectively. Assessing it requires considering workload and complexity as well as the number of positions.
-Clawback Policy||A clawback policy allows specified compensation to be recovered after defined events such as misconduct or reporting corrections. Its scope depends on the policy and applicable requirements.
-Board Escalation Protocol||A board escalation protocol identifies which issues must reach the board, through whom, and how quickly. It helps prevent serious concerns from remaining at the wrong decision level.
+Board of Directors|BOD|The group that guides and watches over a company at the top level, with powers and duties set by law and company rules.
+Board Charter||A guide to how the board works and carries out its duties, including leadership, meetings, committees, and access to information.
+Board Chair||The person who leads the board's work and discussions, with authority depending on the company's governance rules.
+Lead Independent Director||A director who coordinates independent board members, often when the chair is not independent, and may lead their private discussions.
+Executive Director||A board member who also works as a company executive, bringing firsthand knowledge but sometimes facing conflicts between the roles.
+Non-Executive Director|NED|A board member who does not hold an executive management job at the company, which alone does not prove they are independent.
+Independent Director||A director judged free of relationships that could seriously interfere with fair oversight, according to the relevant independence tests.
+Nominee Director||A director proposed or appointed by a particular owner or stakeholder, who still has the duties required by applicable law.
+Alternate Director||Someone allowed to act in another director's place, with their powers and duties set by law and the company's rules.
+Board Observer||Someone allowed to attend certain board meetings and receive agreed information without having a director's vote.
+Corporate Secretary||The person who helps organize board procedures, meetings, records, and information so directors can carry out their work properly.
+Fiduciary Duty||A legal duty to use entrusted power for the people or organization the law protects, with exact duties depending on the role and place.
+Duty of Care||A director's duty to take appropriate care and become sufficiently informed before acting, with the exact standard depending on the law.
+Duty of Loyalty||A director's duty to put the company's legally protected interests ahead of conflicting personal interests, following the law's rules for handling conflicts.
+Good Faith||Acting honestly for a proper purpose when using trusted authority, with the exact legal meaning depending on the place and situation.
+Business Judgment Rule||A legal rule that can protect certain board decisions from being second-guessed by courts, with conditions and limits depending on the law.
+Proper Purpose||Using a company power for the reason it was given, which can matter even when the director believes they mean well.
+Conflict of Interest||When personal interests or another duty could pull someone's judgment away from their proper role, requiring handling under the relevant rules.
+Conflict Register||A record of declared interests and possible conflicts, helping decide who should join a discussion or approve a decision.
+Recusal||Stepping away from a discussion, decision, or vote because a conflict or another reason makes participation unsuitable under the rules.
+Related-Party Transaction|RPT|A deal between the company and someone connected to it under the relevant rules, which may require disclosure, independent review, or special approval.
+Arm's-Length Transaction||A deal negotiated by independent parties each looking after their own interests, like a normal sale between unrelated businesses.
+Corporate Opportunity||A business chance that may properly belong to the company, so a director taking it personally could break their duties under applicable law.
+Director Confidentiality||Keeping private company information learned through board work protected, with any sharing governed by law, agreements, and the circumstances.
+Inside Information||Important nonpublic information meeting the local legal test for securities trading, where improper use or sharing can break market rules.
+Insider Trading Policy||Company rules for handling sensitive information and trading company investments, often including approval steps and times when trading is restricted.
+Directors and Officers Insurance|D&O|Insurance for certain claims against directors and officers for their work, with protection depending on policy limits, exclusions, and law.
+Director Indemnification||A company's promise or duty to cover certain costs or liabilities from a director's service, within legal and agreement limits.
+Exculpation Clause||A rule limiting some personal liability where the law allows, without removing every duty or protecting every kind of wrongdoing.
+Articles of Incorporation||The founding document filed to create a corporation in places using that term, usually stating basic facts about its purpose and shares.
+Corporate Bylaws||The corporation's internal rulebook for governance and procedures, which must fit the law and higher-ranking company documents.
+Shareholders' Agreement||A contract among participating owners, and sometimes the company, covering matters such as voting, share transfers, funding, and disputes.
+Reserved Matters||Important decisions that need approval from a specified group, such as the board or certain investors, rather than ordinary delegated permission.
+Delegation of Authority|DOA|Giving defined decision powers to managers, committees, or others, while the board keeps any duties the law says it cannot hand over.
+Board Resolution||A formal board decision made using an approved process, recording what was agreed and sometimes who may carry it out.
+Written Consent||Approving an action in writing without a meeting when allowed, with the required signatures and conditions set by law and company rules.
+Quorum||The minimum participation needed for a valid meeting or decision, with the rules setting who counts and when they must be present.
+Meeting Notice||A message telling eligible people when and where a meeting will happen and possibly what it covers, following the required notice rules.
+Meeting Agenda||A list of topics planned for a meeting, helping people prepare and leave enough time for important discussions and decisions.
+Board Pack||The papers directors receive before a meeting to help them understand the topics, ask good questions, and make informed decisions.
+Board Minutes||The formal written record of a board meeting's main discussions and decisions, usually a summary rather than every word spoken.
+Consent Agenda||A group of routine meeting items approved together to save time, with a way to pull out an item for separate discussion.
+Executive Session||A board discussion held without certain attendees, often managers, so directors can speak openly about sensitive matters.
+Casting Vote||An extra vote a chair may use to break a tie, but only if the governing rules give that power.
+Abstention||Choosing not to vote yes or no, with the effect on the result depending on the meeting's voting rules.
+Recorded Dissent||A director's disagreement formally written into the meeting record or another allowed notice, with legal effects depending on applicable rules.
+Board Action Tracker||A list of tasks from board decisions, showing who must do them and by when, so follow-through can be checked.
+Annual Board Calendar||A yearly schedule of important board topics and decisions, like financial reports, strategy reviews, and leadership planning.
+Committee Charter||A document explaining a board committee's job, members, powers, and reporting duties, including what it can decide itself.
+Audit Committee||A smaller board group that helps check financial reporting, audit work, and related safeguards, with duties depending on applicable rules.
+Risk Committee||A board group that helps oversee major risks and how they are managed, coordinating with other committees to avoid gaps.
+Nomination Committee||A board group that helps find and assess possible directors, considering skills, independence, future replacements, and the board's overall mix.
+Compensation Committee||A board group that reviews or recommends leader and director pay, considering performance, incentives, risks, and required approvals.
+Governance Committee||A board group that reviews how the company is governed and may help improve policies, evaluations, and director development.
+Special Committee||A temporary board group set up for a particular issue or deal, often using independent members to handle conflicts fairly.
+Committee Reporting||Keeping the full board informed about a committee's work, findings, and advice so the board can provide proper oversight.
+Board Skills Matrix||A chart comparing directors' skills and experience with what the company needs, helping show gaps for hiring or learning.
+Board Composition||The mix of people, roles, skills, and viewpoints on a board, chosen to suit the company's needs and rules.
+Board Diversity||Having directors with varied backgrounds, experiences, and perspectives, and making room for those views to help decisions.
+Director Tenure||How long a person has served on the board, considered alongside their experience, independence, and the need for future changes.
+Board Refreshment||Planning changes to board membership and skills, balancing experienced directors with new people and changing company needs.
+Director Onboarding||Helping a new director learn about the company, its risks, and how the board works so they can contribute effectively.
+Director Continuing Education||Ongoing learning that helps directors keep their knowledge and skills useful for overseeing the company and understanding new issues.
+Board Evaluation||A review of how well the board does its job, used to improve its skills, information, discussions, and follow-through.
+Director Independence Assessment||Checking whether a director's relationships could affect their fair judgment, using the relevant legal, market-listing, and company standards.
+CEO Appointment||Choosing and authorizing a company's chief executive under its rules, with clear expectations about the role, powers, and responsibility for results.
+CEO Performance Review||Checking how the chief executive is doing against agreed goals and leadership expectations, including both results and behavior.
+CEO Succession Plan||A plan for replacing the chief executive when needed, including required skills, possible candidates, and who handles the transition.
+Emergency Succession||A backup plan for temporary leadership if an important leader suddenly cannot serve, keeping decisions and work moving while a lasting solution is considered.
+Management Reporting||Information managers give the board about operations, finances, risks, and results, highlighting what needs directors' attention.
+Board Dashboard||A short summary of important measures and trends that helps directors see performance, risks, and matters needing attention.
+Strategy Oversight||The board reviewing and questioning the company's big direction and choices, while managers generally develop and carry out the detailed plans.
+Budget Approval||Formally agreeing to a financial plan after checking its assumptions, spending priorities, and funding needs through the required process.
+Capital Allocation Oversight||The board checking how company money is committed among choices like projects, purchases, debt repayment, and owner payments.
+Risk Appetite||The amount and kinds of risk an organization is willing to take while pursuing its goals, supported by practical limits.
+Risk Oversight||The board checking how major risks are spotted and handled, while managers run the everyday risk-management work.
+Enterprise Risk Management|ERM|Coordinating how a whole organization spots and handles risks, connecting those choices with its goals, performance, and available resources.
+Internal Control Framework||An organized set of checks and processes supporting reliable reports, effective work, and rule-following, without guaranteeing that every failure is prevented.
+Internal Audit Function||A team or service that gives objective checks and advice on governance, risk, and safeguards, with enough independence to report concerns freely.
+External Auditor Independence||An outside auditor's ability to check reports objectively without relationships or pressures that disqualify them under the applicable rules.
+Financial Reporting Oversight||Checking the processes and judgments behind financial reports, including questioning important estimates and discussing concerns with managers and auditors.
+Going Concern Assessment||Checking whether the business can keep operating over the required reporting period, including questioning assumptions and explaining important uncertainties.
+Whistleblowing Policy||Rules explaining how to report suspected wrongdoing, how reports are handled, and what protections help people speak up without retaliation.
+Speak-Up Culture||A workplace where people feel encouraged to raise concerns and question doubtful behavior, with leaders responding fairly and following through.
+Code of Conduct||A written guide to expected behavior and ethical standards, supported by training, reporting routes, and consistent action.
+Tone at the Top||The example senior leaders set through their actions and choices, showing whether honesty, rules, and safeguards are taken seriously.
+Compliance Oversight||Checking that the company has suitable ways to follow laws and regulations and to fix important failures.
+Cybersecurity Oversight||The board checking how the company prepares for and handles threats to its digital systems, information, and operations.
+Data Privacy Oversight||Checking how the company protects and uses personal information and meets its related duties, including handling incidents and new uses of data.
+Crisis Governance||The agreed board and management roles during a major emergency, including who decides, who is told, and how information is shared.
+Sustainability Oversight||The board checking environmental and social matters relevant to the company's goals, risks, duties, and related reporting.
+Stakeholder Accountability||Explaining company decisions and responding to affected groups, with legal duties distinguished from extra promises the company chooses to make.
+Shareholder Engagement||Communication between a company and its owners about results, governance, and priorities, while following disclosure and fair-treatment rules.
+Annual General Meeting|AGM|A regular yearly meeting for shareholders where required, often used for elections, reports, and other owner decisions.
+Proxy Voting||Letting an authorized person vote for a shareholder, following the instructions and conditions allowed by the relevant rules.
+Director Election||The process of choosing directors through the votes or appointment procedures allowed by law and the company's rules.
+Board Information Rights||The information directors are entitled to receive or request for their work, within the law and relevant company rules.
+Overboarding||Serving on so many boards that a director may not have enough time and attention to do each role properly.
+Clawback Policy||Rules allowing certain pay or rewards to be recovered in stated situations, like when results used to award a bonus are corrected.
+Board Escalation Protocol||Rules for telling the board about serious matters, including what needs reporting, who reports it, and how quickly.
 `;

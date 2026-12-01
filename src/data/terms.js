@@ -7,415 +7,415 @@ import ventureCapital from './venture-capital.js';
 
 // Original, plain-language explanations. Categories indicate the primary area of study.
 const finance = `
-Accounts Payable|AP|Accounts payable is the money a business owes its suppliers for goods or services it has received but has not yet paid for.
-Accounts Receivable|AR|Accounts receivable is the money customers owe a business for goods or services already delivered on credit.
-Accrual Accounting||Accrual accounting records revenue when it is earned and expenses when they are incurred, regardless of when cash changes hands.
-Amortization||Amortization spreads the cost of an intangible asset over its useful life, or describes paying down a loan through scheduled installments.
-Annual Percentage Rate|APR|The annual percentage rate expresses the yearly cost of borrowing as a percentage, including interest and certain fees as required by the applicable rules.
-Asset||An asset is a resource controlled by a business or person that is expected to provide future economic benefits.
-Asset Allocation||Asset allocation is the way an investment portfolio is divided among asset classes such as stocks, bonds, and cash.
-Balance Sheet||A balance sheet shows a company's assets, liabilities, and shareholders' equity at a specific point in time.
-Bear Market||A bear market is a sustained period of declining market prices, commonly described for stock indexes as a fall of at least 20% from a recent high.
-Beta||Beta measures how sensitive an investment's returns have historically been to movements in a chosen market benchmark.
-Bond||A bond is a debt investment through which an investor lends money to an issuer in exchange for agreed payments and repayment terms.
-Book Value||Book value is an asset's carrying amount in accounting records; for a company, it commonly means total assets minus total liabilities.
-Bull Market||A bull market is an extended period in which market prices generally rise, often accompanied by investor optimism.
-Capital Expenditure|CapEx|A capital expenditure is money spent to acquire, improve, or extend the useful life of a long-term asset, such as equipment or a building.
-Capital Gain||A capital gain is the increase in an asset's value above its purchase cost, usually described as realized when the asset is sold.
-Cash Flow||Cash flow is the movement of cash into and out of a business or investment over a period of time.
-Compound Interest||Compound interest is interest earned or charged on both the original principal and previously accumulated interest. Over time, this makes a balance grow faster than it would with simple interest at the same positive rate.
-Cost of Capital||The cost of capital is the return that providers of debt and equity require to fund a business, reflecting the risk they take.
-Cost of Goods Sold|COGS|The cost of goods sold is the direct cost of the products a business sells during a period, including costs such as materials and production labor.
-Current Ratio||The current ratio compares a company's current assets with its current liabilities to help assess its ability to meet short-term obligations.
-Debt-to-Equity Ratio|D/E|The debt-to-equity ratio compares a company's debt with its shareholders' equity to show how much it relies on borrowing relative to owners' capital. Analysts may define debt differently, so comparisons should use a consistent calculation.
-Depreciation||Depreciation allocates the cost of a tangible long-term asset over its estimated useful life rather than recording the entire cost as an immediate expense.
-Discount Rate||A discount rate is the rate used to convert future cash flows into their present value, reflecting factors such as time and risk.
-Discounted Cash Flow|DCF|Discounted cash flow is a valuation method that estimates what future cash flows are worth today by applying a discount rate.
-Diversification||Diversification spreads investments across different assets or exposures to reduce concentration risk. It does not eliminate the possibility of loss.
-Dividend||A dividend is a distribution a company makes to its shareholders, often in cash and sometimes in additional shares.
-Dividend Yield||Dividend yield expresses a stock's annual dividend per share as a percentage of its current share price.
-Earnings per Share|EPS|Earnings per share measures the profit attributable to each weighted-average common share outstanding during a reporting period.
-EBIT||Earnings before interest and taxes measures profit before financing costs and income tax expenses are deducted.
-EBITDA||Earnings before interest, taxes, depreciation, and amortization is a profit measure that excludes those expenses. It is not the same as cash flow.
-Enterprise Value|EV|Enterprise value measures the value of a business to its capital providers, commonly calculated as equity value plus debt and other relevant claims, less cash.
-Equity||Equity is the residual ownership interest in an entity after its liabilities are subtracted from its assets.
-Exchange-Traded Fund|ETF|An exchange-traded fund pools investors' money into a portfolio whose shares trade on an exchange during the trading day.
-Free Cash Flow|FCF|Free cash flow commonly means operating cash flow minus capital expenditures, indicating the cash left after investment in long-term operating assets.
-Gross Profit||Gross profit is revenue minus the cost of goods sold, before operating expenses, financing costs, and taxes are deducted.
-Hedging||Hedging uses an offsetting position or arrangement to reduce exposure to a particular financial risk.
-Income Statement||An income statement reports a business's revenue, expenses, and profit or loss over a specified period.
-Inflation||Inflation is a sustained increase in the general level of prices, which reduces the purchasing power of money over time.
-Initial Public Offering|IPO|An initial public offering is the first time a company offers its shares to the public through a public offering process.
-Interest Coverage Ratio||The interest coverage ratio compares a company's earnings before interest and taxes with its interest expense to assess its ability to service that expense.
-Internal Rate of Return|IRR|The internal rate of return is a discount rate that makes an investment's net present value equal to zero. Some cash-flow patterns produce multiple rates or no meaningful rate.
-Leverage||Leverage is the use of borrowed money or other financial exposure to amplify potential returns, while also amplifying potential losses.
-Liability||A liability is a present obligation of a person or business that is expected to require the transfer of economic resources.
-Liquidity||Liquidity describes how easily an asset can be converted into cash without a significant loss in value, or how readily a business can meet its near-term obligations.
-Market Capitalization||Market capitalization is the total market value of a company's outstanding shares, calculated using its current share price.
-Mutual Fund||A mutual fund pools money from investors to buy a portfolio of assets and generally issues or redeems shares at a calculated net asset value.
-Net Asset Value|NAV|Net asset value is a fund's total assets minus its liabilities, often expressed per share by dividing by the shares outstanding.
-Net Income||Net income is the profit remaining after a business deducts its expenses, interest, and taxes from its income for a period.
-Net Present Value|NPV|Net present value is the present value of an investment's expected cash inflows minus the present value of its cash outflows, using a chosen discount rate.
-Operating Cash Flow|OCF|Operating cash flow is the net cash generated or used by a business's principal operating activities during a period.
-Operating Expense|OpEx|An operating expense is a cost incurred in running a business's ordinary operations, such as rent, administration, or marketing.
-Portfolio||A portfolio is a collection of investments held by an individual or organization.
-Present Value|PV|Present value is the amount a future sum of money or series of cash flows is worth today after discounting at a specified rate.
-Price-to-Book Ratio|P/B|The price-to-book ratio compares a company's market value of equity with its book value of equity.
-Price-to-Earnings Ratio|P/E|The price-to-earnings ratio compares a company's share price with its earnings per share. It describes how much investors pay for each unit of annual earnings and is generally not meaningful when earnings are zero or negative.
-Principal||Principal is the original amount borrowed or invested, excluding interest or subsequent investment returns.
-Quick Ratio||The quick ratio compares a company's most liquid current assets, usually excluding inventory and prepayments, with its current liabilities.
-Return on Assets|ROA|Return on assets measures how much profit a business generates relative to its assets, commonly calculated using net income and average total assets.
-Return on Equity|ROE|Return on equity measures profit relative to shareholders' equity, commonly calculated using net income and average equity.
-Return on Investment|ROI|Return on investment compares an investment's net gain with its cost and is usually expressed as a percentage.
-Risk Premium||A risk premium is the additional expected return investors require for taking risk above a chosen benchmark, often a risk-free rate.
-Time Value of Money||The time value of money is the principle that money available today can be worth more than the same amount received later because it can earn a return.
-Weighted Average Cost of Capital|WACC|The weighted average cost of capital combines a company's cost of equity and after-tax cost of debt according to their proportions in its capital structure.
-Working Capital||Working capital is current assets minus current liabilities and provides a broad indication of the resources available for day-to-day operations.
-Yield to Maturity|YTM|Yield to maturity is the discount rate that equates a bond's current price with the present value of its promised future payments. Realizing that return assumes payments occur as promised and coupons can be reinvested at that rate.
-Annual Percentage Yield|APY|Annual percentage yield measures the effective annual return on a deposit, including the effect of compounding at the stated rate. It assumes the money remains deposited for the full year.
-Arbitrage||Arbitrage seeks to profit from price differences for the same or equivalent assets in different markets. Trading costs, execution delays, and imperfect matches can prevent an apparent opportunity from being profitable.
-Basis Point|bp|A basis point is one hundredth of a percentage point. An interest rate that rises from 4.00% to 4.25% has increased by 25 basis points.
-Capital Budgeting||Capital budgeting is the process of evaluating and selecting long-term investments, such as a new factory or software system, based on their expected costs, cash flows, and risks.
-Capital Structure||Capital structure is the mix of debt, equity, and other financing a business uses to fund its assets and activities.
-Cash Conversion Cycle|CCC|The cash conversion cycle estimates the number of days cash is tied up in operations. It adds inventory days and receivable days, then subtracts payable days.
-Collateral||Collateral is an asset pledged to support a borrowing arrangement. If the borrower defaults, the lender may have a right to take or sell that asset under the agreement.
-Coupon Rate||A coupon rate is a bond's stated annual interest payment expressed as a percentage of its face value. It can differ from the return implied by the bond's current market price.
-Credit Risk||Credit risk is the possibility of loss because a borrower or counterparty fails to meet an agreed financial obligation.
-Current Yield||Current yield is a bond's annual coupon payment divided by its current market price. It excludes gains or losses from price changes and repayment at maturity.
-Debt Service Coverage Ratio|DSCR|The debt service coverage ratio compares cash or income available for debt payments with the principal and interest due over a period. The numerator varies by lending agreement and type of business.
-Deferred Revenue||Deferred revenue is a liability arising when a business receives payment before it has delivered the promised goods or services. It becomes revenue as the relevant obligations are satisfied.
-Dilution||Dilution occurs when issuing additional shares or potential shares reduces existing owners' proportionate ownership or earnings per share, depending on the measure being discussed.
-Duration||Duration measures a bond's timing of cash flows or its sensitivity to changes in yields, depending on the version used. Modified duration approximates percentage price sensitivity for a small yield change.
-Effective Interest Rate|EIR|An effective interest rate reflects the impact of compounding and, in some accounting or lending contexts, relevant fees and cash-flow timing. Comparisons require the same calculation basis.
-Expense Ratio||An expense ratio expresses a fund's annual operating expenses as a percentage of its average net assets. It does not necessarily include every cost an investor pays.
-Financial Modeling||Financial modeling builds a numerical representation of a business or investment to estimate outcomes under stated assumptions. A model's usefulness depends on the quality of its inputs and structure.
-Forward Contract||A forward contract is an agreement between parties to buy or sell an asset at a specified future date and price. Customized terms can create counterparty and liquidity risks.
-Futures Contract||A futures contract is a standardized agreement traded on an exchange to buy or sell an underlying asset or settle its value on specified terms. Margin requirements can produce cash demands before expiration.
-Goodwill||Goodwill is an asset recognized in a business acquisition when the purchase consideration and other required amounts exceed the fair value of identifiable net assets acquired. It reflects benefits that cannot be recognized separately.
-Impairment||Impairment is a reduction in an asset's recorded value when that value exceeds the amount supported by the applicable recoverability test. The test depends on the asset and accounting framework.
-Index Fund||An index fund seeks to track the performance of a specified market index by holding a representative portfolio. Fees and tracking differences can cause its returns to differ from the index.
-Inventory Turnover||Inventory turnover measures how often a business sells and replaces its inventory during a period, commonly calculated as cost of goods sold divided by average inventory.
-Leveraged Buyout|LBO|A leveraged buyout is the acquisition of a business using a substantial amount of borrowed money. Cash flows and assets of the acquired business often support the financing.
-Net Debt||Net debt commonly means interest-bearing debt minus cash and cash equivalents. Analysts may include other items, so comparisons should state the calculation used.
-Option||An option gives its buyer the right, without the obligation, to buy or sell an underlying asset at a specified price under agreed terms. The seller takes on the corresponding obligation if the option is exercised.
-Payback Period||The payback period is the time an investment takes to recover its initial outlay through cash inflows. The basic version ignores the time value of money and cash flows after recovery.
-Preferred Stock||Preferred stock is equity that usually has priority over common stock for dividends and distributions on liquidation. Voting rights, redemption features, and dividend terms vary by issue.
-Profitability Index|PI|The profitability index divides the present value of an investment's expected cash inflows by the present value of its cash outflows. A value above one indicates a positive net present value at the chosen discount rate.
-Retained Earnings||Retained earnings is the cumulative profit kept in a business after distributions to owners and relevant adjustments. It is an equity balance and does not represent a separate pool of cash.
-Return on Invested Capital|ROIC|Return on invested capital compares operating profit after tax with the capital invested in operations. Definitions of invested capital vary, so a consistent basis is essential for comparison.
-Risk-Free Rate||A risk-free rate is a benchmark return intended to reflect minimal default risk for a specified currency and time horizon. It does not necessarily protect against inflation or changes in market value.
-Solvency||Solvency is the ability of a business to meet its longer-term financial obligations. It is assessed using factors such as debt levels, assets, and sustainable cash generation.
-Terminal Value||Terminal value estimates an investment's value beyond an explicit forecast period, often using a perpetual-growth assumption or an exit multiple. Small assumption changes can materially affect the valuation.
-Yield Curve||A yield curve plots yields against maturities for debt instruments with comparable characteristics. Its shape reflects factors such as interest-rate expectations, risk premiums, and market supply and demand.
+Accounts Payable|AP|Money a business still needs to pay for things it already received, like a shop's unpaid bill for snacks.
+Accounts Receivable|AR|Money customers still owe a business for things they already received, like a cake they agreed to pay for later.
+Accrual Accounting||Writing down money earned and costs owed when the work happens, even if the money is paid later.
+Amortization||Spreading the cost of something without a physical shape, like a patent, over its useful years, or paying a loan in scheduled parts.
+Annual Percentage Rate|APR|The yearly cost of borrowing shown as a percentage, including interest and certain fees under the rules used.
+Asset||Something useful that a person or business controls and expects to benefit from, like money, a delivery bike, or a building.
+Asset Allocation||How you divide investment money among different kinds of things, like shares, loans to companies, and cash.
+Balance Sheet||A money snapshot showing what a business owns, what it owes, and what is left for its owners on one date.
+Bear Market||A long stretch when market prices fall, often described for stocks as a drop of at least 20% from a recent high.
+Beta||A number showing how much an investment has tended to move when a chosen market moves, based on past results.
+Bond||A way to lend money to a government or company, which promises payments under agreed rules, usually including interest.
+Book Value||What something is worth in the accounting records, which may differ from its selling price; for a company, usually assets minus debts and other obligations.
+Bull Market||A long stretch when market prices generally rise and many people feel hopeful about investing.
+Capital Expenditure|CapEx|Money spent on something a business will use for a long time, like a delivery truck or a new building.
+Capital Gain||The amount an asset's value rises above what you paid for it, with the gain usually called realized when you sell.
+Cash Flow||Money moving into and out of a business, like customer payments coming in and rent payments going out.
+Compound Interest||Interest added to both your starting money and earlier interest, like a snowball growing as it rolls.
+Cost of Capital||The return lenders and owners expect for letting a business use their money, considering the risk they take.
+Cost of Goods Sold|COGS|What the products a business sold cost to buy or make, like the ingredients and baking work for cakes sold.
+Current Ratio||A business's short-term assets divided by its short-term bills, giving a rough idea of whether it can cover them.
+Debt-to-Equity Ratio|D/E|A comparison of a company's debt with the owners' stake, showing how much it relies on borrowing versus owners' money.
+Depreciation||Spreading the cost of a lasting physical item, like a van, over the years a business expects to use it.
+Discount Rate||The rate used to work out what future money is worth today, allowing for waiting and risk.
+Discounted Cash Flow|DCF|Estimating an investment's value today by adding up its expected future cash after adjusting for waiting and risk.
+Diversification||Spreading investments across different things so one problem has less effect, like not carrying all your eggs in one basket; losses are still possible.
+Dividend||Money or extra shares a company gives its shareholders, rather like sharing part of a shop's earnings with its owners.
+Dividend Yield||A stock's yearly dividend per share divided by its current price, shown as a percentage.
+Earnings per Share|EPS|A company's profit available for ordinary shareholders divided by its average number of ordinary shares during the period.
+EBIT||A business's profit before subtracting interest on borrowing and income taxes, helping show how its work is doing.
+EBITDA||Profit measured before subtracting interest, income taxes, and the accounting costs of using long-lasting assets; it is different from cash coming in.
+Enterprise Value|EV|A common estimate of a whole business's value: the market value of its shares plus debt and other claims, minus cash.
+Equity||The owners' share of a business after subtracting everything it owes from everything it owns.
+Exchange-Traded Fund|ETF|A basket of investments you can buy a share of on an exchange, much like buying a single company's share.
+Free Cash Flow|FCF|Usually, cash from running a business minus spending on lasting equipment and similar assets, showing what cash remains after those purchases.
+Gross Profit||Sales money minus the cost of the products sold, before subtracting other bills such as office rent and income taxes.
+Hedging||Using a second deal to help soften a financial risk, like arranging a fixed fuel price to reduce the risk of rising fuel costs.
+Income Statement||A report showing a business's earnings, costs, and final profit or loss for a stretch of time.
+Inflation||When prices generally rise over time, so the same amount of money buys less than before.
+Initial Public Offering|IPO|The first time a company offers its shares for sale to the public through a public share offering.
+Interest Coverage Ratio||Profit before interest and income taxes divided by interest costs, showing how many times that profit covers the interest bill.
+Internal Rate of Return|IRR|An estimated yearly investment rate that makes future money coming in and going out balance in today's terms; some payment patterns give more than one answer.
+Leverage||Using borrowed money or similar tools to make investment results bigger, which can increase both gains and losses.
+Liability||Something a person or business owes or is required to provide, like an unpaid bill or a loan.
+Liquidity||How easily something can become cash without losing much value, or how readily a business can pay bills due soon.
+Market Capitalization||The stock market's total price for a company's shares, found by multiplying one share's price by the number of shares outstanding.
+Mutual Fund||A shared pot of investors' money used to buy investments, whose shares are usually bought or sold at a calculated end-of-day value.
+Net Asset Value|NAV|What a fund owns minus what it owes, often divided by its number of shares to find the value of one share.
+Net Income||The profit left after a business subtracts all its expenses, including interest and income taxes, for a period.
+Net Present Value|NPV|What an investment's expected money coming in is worth today minus what its money going out is worth today.
+Operating Cash Flow|OCF|Cash coming in from a business's everyday work minus cash going out for that work during a period.
+Operating Expense|OpEx|A cost of keeping a business running, like office rent, office pay, or advertising, rather than buying a lasting asset.
+Portfolio||All the investments a person or group holds, like a collection containing shares, bonds, and funds.
+Present Value|PV|What money promised for the future is worth today after allowing for waiting and a chosen rate.
+Price-to-Book Ratio|P/B|A company's share market value divided by the owners' value in its accounting records, comparing the market price with the book value.
+Price-to-Earnings Ratio|P/E|A share's price divided by its earnings per share, showing the price paid for each unit of yearly profit; zero or negative earnings make it unhelpful.
+Principal||The starting amount of a loan or investment, before adding interest or other gains and losses.
+Quick Ratio||A comparison of cash and other assets that can become cash quickly with bills due soon, usually leaving out stock and prepaid costs.
+Return on Assets|ROA|A measure of how much profit a business makes compared with the assets it uses, often net income divided by average assets.
+Return on Equity|ROE|A measure of profit compared with the owners' stake in a business, often net income divided by average equity.
+Return on Investment|ROI|How much you gained after costs compared with what you spent, usually as a percentage, like earning 10 on an investment of 100.
+Risk Premium||The extra return investors expect for taking more risk than a chosen lower-risk comparison.
+Time Value of Money||Money today can be worth more than the same amount later because you can use it or earn a return while you wait.
+Weighted Average Cost of Capital|WACC|The average return a business's lenders and owners require, weighted by how much funding each provides and allowing for tax effects on debt.
+Working Capital||Short-term assets minus short-term bills, giving a rough picture of the resources available to keep everyday work going.
+Yield to Maturity|YTM|A bond's estimated yearly return if bought at today's price, held until repayment, paid as promised, and its interest reinvested at that same rate.
+Annual Percentage Yield|APY|The percentage your savings would grow in one year, including interest earned on earlier interest, if the money stays saved at that rate.
+Arbitrage||Trying to earn money by buying something in one market and selling it for more in another, after paying trading costs.
+Basis Point|bp|A tiny unit for measuring percentage changes: 100 basis points equal one percentage point, so a rise from 4% to 5% is 100 basis points.
+Capital Budgeting||Deciding which big, long-lasting purchases a business should make by comparing their likely costs, benefits, and risks.
+Capital Structure||The mix of borrowed money and owners' money used to pay for a business and its activities.
+Cash Conversion Cycle|CCC|About how many days a business's cash is tied up between paying for stock and collecting money from customers, allowing for supplier payment time.
+Collateral||Something a borrower promises as backup for a loan, like a car the lender may take if the loan is not repaid.
+Coupon Rate||A bond's promised yearly interest as a percentage of its original face amount, which can differ from what you earn at today's price.
+Credit Risk||The chance of losing money because someone does not repay a loan or make another promised payment.
+Current Yield||A bond's yearly interest payment divided by its price today, leaving out gains or losses when it is sold or repaid.
+Debt Service Coverage Ratio|DSCR|Money available for loan payments divided by the principal and interest due, using the lender's agreed way of counting available money.
+Deferred Revenue||Money a business received before doing the promised work, like payment for a cake it has not baked yet.
+Dilution||When new shares are added and an existing owner's percentage becomes smaller, like cutting a pizza into more slices for more people.
+Duration||A bond measure related to when payments arrive; one common version estimates how much its price could change when interest rates move a little.
+Effective Interest Rate|EIR|A rate that counts interest building on earlier interest and, in some uses, certain fees, giving a fuller picture than the stated rate alone.
+Expense Ratio||The share of a fund's average value used each year to pay its running costs, shown as a percentage; other costs may also apply.
+Financial Modeling||Making a number-based picture of a business to explore what might happen if sales, costs, or other guesses change.
+Forward Contract||A private agreement to buy or sell something later at a price agreed today, with the risk that the other side may not follow through.
+Futures Contract||An agreement traded on an exchange to buy, sell, or settle the value of something later under set rules, which may require extra cash along the way.
+Goodwill||An accounting amount from buying a business that reflects value beyond separately identified assets minus obligations, such as benefits from its reputation or team.
+Impairment||Reducing an asset's value in the books when the accounting rules show that the recorded amount is too high.
+Index Fund||A basket of investments designed to follow a chosen market list, with results that can differ because of fees and other costs.
+Inventory Turnover||How often a business sells and replaces its stock, usually found by dividing the cost of goods sold by average stock value.
+Leveraged Buyout|LBO|Buying a business mostly with borrowed money, often relying on that business's future cash and assets to support the loan.
+Net Debt||Usually, a company's interest-paying debt minus its cash and money that can quickly become cash.
+Option||A bought right to buy or sell something at a set price under agreed rules, without having to use that right.
+Payback Period||How long an investment takes to bring back the money first spent on it; the basic version ignores later earnings and the value of waiting.
+Preferred Stock||A type of company share that usually gets paid before ordinary shares for dividends and money left after closing, depending on its rules.
+Profitability Index|PI|The value today of expected investment cash coming in divided by the value today of cash going out; above one means benefits exceed costs at that rate.
+Retained Earnings||The total profit a business has kept instead of paying it all to owners, recorded in its books rather than held in a separate cash jar.
+Return on Invested Capital|ROIC|A business's operating profit after tax compared with the money invested in its operations, using a clearly chosen calculation.
+Risk-Free Rate||A comparison rate meant to have very little risk of missed payment for a given currency and time, though inflation can still reduce buying power.
+Solvency||A business's ability to meet its debts and other financial promises over the long run.
+Terminal Value||An estimate of what an investment will be worth after the years covered by a detailed forecast, which depends heavily on the guesses used.
+Yield Curve||A chart comparing interest returns on similar loans that are due to be repaid at different times.
 `;
 
 const business = `
-Acquisition||An acquisition occurs when one company purchases control of another business or buys selected assets from it.
-Bootstrapping||Bootstrapping means building a business primarily with personal resources and revenue from customers rather than substantial outside funding.
-Brand Equity||Brand equity is the added value a brand's name, associations, and reputation bring to a product or business.
-Break-Even Point||The break-even point is the sales level at which total revenue equals total costs, so the business makes neither a profit nor a loss.
-Business Model||A business model describes how an organization creates value for customers, delivers that value, and captures enough of it to sustain itself.
-Business-to-Business|B2B|Business-to-business describes transactions in which one business sells goods or services to another business.
-Business-to-Consumer|B2C|Business-to-consumer describes transactions in which a business sells goods or services directly to individual consumers.
-Burn Rate||Burn rate measures how quickly a business spends cash, often reported monthly as either total cash spending or net cash outflow.
-Churn Rate||Churn rate is the proportion of customers or recurring revenue a business loses over a period, measured against a defined starting base.
-Competitive Advantage||A competitive advantage is a capability or position that allows a business to create more value or perform better than its rivals.
-Contribution Margin||Contribution margin is revenue minus variable costs and shows how much is available to cover fixed costs and profit.
-Conversion Rate||Conversion rate is the percentage of people who complete a desired action, such as purchasing, out of a defined group of visitors or prospects.
-Core Competency||A core competency is a distinctive combination of skills and resources that helps an organization deliver valuable benefits to customers.
-Customer Acquisition Cost|CAC|Customer acquisition cost is the sales and marketing spending attributable to acquiring customers divided by the number of new customers acquired in the same defined scope.
-Customer Lifetime Value|CLV|Customer lifetime value estimates the economic value a customer will generate over their relationship with a business. Models differ in whether they use revenue, contribution, or discounted profit.
-Customer Relationship Management|CRM|Customer relationship management is the process and supporting technology used to organize interactions with current and potential customers.
-Distribution Channel||A distribution channel is the route through which a product or service reaches its final customer, directly or through intermediaries.
-Due Diligence||Due diligence is a structured investigation of a business, transaction, or investment to verify information and understand relevant opportunities and risks.
-E-Commerce||E-commerce is the buying and selling of goods or services through electronic networks, especially the internet.
-Economies of Scale||Economies of scale occur when average cost per unit falls as production or operating scale increases over a relevant range.
-Entrepreneurship||Entrepreneurship is the process of identifying an opportunity and organizing resources to create a venture under uncertainty.
-Fixed Cost||A fixed cost remains unchanged in total as activity changes within a relevant range and time period, such as a contracted monthly rent.
-Franchise||A franchise is a business arrangement that allows an operator to use another company's brand and operating system under agreed terms and fees.
-Go-to-Market Strategy|GTM|A go-to-market strategy explains how a business will reach target customers, communicate its value, and sell a particular product or service.
-Gross Margin||Gross margin is gross profit expressed as a percentage of revenue and shows the share of sales left after the cost of goods sold.
-Inventory||Inventory consists of goods and materials a business holds for sale, production, or use in producing goods for sale.
-Joint Venture|JV|A joint venture is an arrangement in which two or more parties collaborate on a business activity and share control, resources, or returns under agreed terms.
-Key Performance Indicator|KPI|A key performance indicator is a measurable signal used to track progress toward an important business objective.
-Lead Generation||Lead generation is the process of attracting and identifying potential customers who may be interested in a business's products or services.
-Market Research||Market research gathers and analyzes information about customers, competitors, and market conditions to support business decisions.
-Market Segmentation||Market segmentation divides a broad market into groups of customers who share relevant needs, characteristics, or behaviors.
-Market Share||Market share is a business's portion of total sales in a defined market over a specified period, measured by revenue or units.
-Merger||A merger combines two businesses into a single organization through an agreed transaction or legal structure.
-Minimum Viable Product|MVP|A minimum viable product is an initial version of a product designed to test important assumptions with real users using the least effort needed to learn.
-Net Profit Margin||Net profit margin is net income divided by revenue and expresses how much of each unit of sales remains as profit after expenses.
-Outsourcing||Outsourcing is the practice of contracting an external provider to perform an activity that could otherwise be handled within the organization.
-Overhead||Overhead consists of indirect costs that support a business's operations but cannot be conveniently traced to a specific product or service.
-Pivot||A pivot is a significant change in a business's product, customer focus, or model based on new evidence or changing conditions.
-Pricing Strategy||A pricing strategy is the approach a business uses to set and adjust prices in support of its customer positioning and commercial goals.
-Product-Market Fit|PMF|Product-market fit describes a situation in which a product satisfies meaningful demand in a particular market.
-Profit||Profit is the amount by which income exceeds the relevant costs during a period, with the precise meaning depending on which costs are included.
-Recurring Revenue||Recurring revenue is income a business expects to receive repeatedly through ongoing customer relationships, such as subscriptions or service contracts.
-Revenue||Revenue is income a business earns from its ordinary activities before the related expenses are deducted.
-Runway||Runway estimates how long a business can continue operating before its available cash runs out if its net cash spending continues at an assumed rate.
-Sales Funnel||A sales funnel describes the stages potential customers move through from first awareness to completing a purchase.
-Scalability||Scalability is a business's ability to handle growth in demand or activity without a proportional increase in resources or costs.
-Stakeholder||A stakeholder is a person or group that can affect an organization or is affected by its decisions and activities.
-Supply Chain||A supply chain is the network of organizations, people, and processes involved in sourcing, producing, and delivering a product or service.
-Target Market||A target market is the particular group of customers a business chooses to serve with its products and marketing efforts.
-Unique Selling Proposition|USP|A unique selling proposition is the specific benefit or distinction a business presents as a compelling reason to choose its offering.
-Unit Economics||Unit economics examines the revenue and costs associated with one defined unit of a business, such as a customer, order, or subscription.
-Value Proposition||A value proposition explains the benefits an offering delivers to a target customer and why those benefits matter.
-Variable Cost||A variable cost changes in total with a relevant level of business activity, such as materials used for each unit produced.
-Venture Capital|VC|Venture capital is investment in privately held businesses with high growth potential, typically provided in exchange for an ownership stake.
-Vertical Integration||Vertical integration occurs when a business controls multiple stages of its supply chain, such as manufacturing and retail distribution.
-Annual Recurring Revenue|ARR|Annual recurring revenue estimates the yearly value of recurring customer contracts at a point in time. It generally excludes one-time fees and is a business metric rather than recognized accounting revenue.
-Average Order Value|AOV|Average order value is sales revenue divided by the number of orders in a defined period. A consistent treatment of discounts, returns, and taxes makes comparisons more useful.
-Backlog||A backlog is work or orders accepted but not yet completed. Its size can indicate future activity, although cancellations, delivery constraints, and contract terms affect how much becomes revenue.
-Brand Positioning||Brand positioning is the place a business wants its brand to occupy in target customers' minds relative to alternatives.
-Business Continuity Planning|BCP|Business continuity planning prepares an organization to maintain or restore essential activities during disruptions such as outages, supplier failures, or natural disasters.
-Channel Conflict||Channel conflict arises when sales partners or routes to market compete in ways that undermine their shared commercial goals, such as a manufacturer undercutting its distributors.
-Cohort Analysis||Cohort analysis compares groups that share a starting event or characteristic, such as customers acquired in the same month, to understand how their behavior changes over time.
-Cross-Selling||Cross-selling encourages a customer to buy complementary products or services alongside an existing purchase, such as a maintenance plan with equipment.
-Customer Retention Rate||Customer retention rate is the percentage of a starting customer group that remains at the end of a defined period. Newly acquired customers are excluded from that starting group.
-Customer Success||Customer success is the coordinated work of helping customers achieve their intended outcomes from a product or service, supporting continued use and long-term relationships.
-Demand Forecasting||Demand forecasting estimates future customer demand using data, assumptions, and judgment. It helps businesses plan inventory, staffing, and capacity.
-Direct-to-Consumer|D2C|Direct-to-consumer describes a business selling its own products directly to end customers rather than relying primarily on wholesale or retail intermediaries.
-Employee Turnover||Employee turnover measures departures from an organization over a period, often relative to average headcount. Voluntary and involuntary departures can reveal different management issues.
-Enterprise Resource Planning|ERP|Enterprise resource planning connects core business processes, such as purchasing, production, and accounting, through integrated software and shared data.
-Freemium||Freemium is a business model that offers a basic product without charge while charging for additional capabilities, capacity, or service.
-Fulfillment||Fulfillment covers the steps needed to complete a customer order, including receiving it, picking and packing goods, shipping, and coordinating delivery.
-Gross Merchandise Value|GMV|Gross merchandise value measures the total value of transactions through a platform over a period under a stated definition. It differs from the platform's own revenue, which may be only fees or commissions.
-Ideal Customer Profile|ICP|An ideal customer profile describes the type of customer or organization most likely to gain value from an offering and be a good commercial fit.
-Inbound Marketing||Inbound marketing attracts potential customers through useful content and experiences that encourage them to seek out a business.
-Licensing||Licensing allows another party to use specified intellectual property, such as a brand or technology, in exchange for agreed compensation and subject to defined conditions.
-Logistics||Logistics plans and manages the movement and storage of goods and related information from their origin to where they are needed.
-Market Penetration||Market penetration describes increasing sales of existing products within an existing market, or measures how widely a product is used within its potential customer base.
-Markup||Markup is the amount added to a product's cost to set its selling price, often expressed as a percentage of cost. It differs from margin, which uses selling price as its denominator.
-Monthly Recurring Revenue|MRR|Monthly recurring revenue estimates the monthly value of recurring customer contracts at a point in time. Businesses should define how they treat discounts, upgrades, and cancellations.
-Net Promoter Score|NPS|Net Promoter Score subtracts the percentage of detractors from the percentage of promoters in a recommendation survey. On the standard zero-to-ten scale, promoters score nine or ten and detractors score zero through six.
-Net Revenue Retention|NRR|Net revenue retention compares recurring revenue from the same starting customer group across periods, including expansion, contraction, and churn. It excludes revenue from new customers.
-Omnichannel||Omnichannel is an approach that connects sales and service channels so customers can move between them with a consistent experience.
-Order-to-Cash|O2C|Order-to-cash is the end-to-end process from receiving a customer order through delivery, invoicing, and collecting payment.
-Penetration Pricing||Penetration pricing sets a relatively low introductory price to attract customers and build adoption. Its success depends on whether later sales volumes and economics support the business.
-Price Skimming||Price skimming starts with a relatively high price for a new offering and lowers it over time to reach additional customer segments.
-Procurement||Procurement is the process of identifying needs, selecting suppliers, and acquiring goods or services on suitable commercial terms.
-Product Lifecycle||The product lifecycle describes how a product's market position and sales may evolve through introduction, growth, maturity, and decline. Actual products do not always follow the same pattern.
-Product Roadmap||A product roadmap communicates a product's intended direction, priorities, and major development goals over time. It guides decisions and may change as the team learns.
-Purchase Order|PO|A purchase order is a buyer's document specifying goods or services requested from a supplier, including details such as quantities, prices, and delivery terms.
-Revenue Operations|RevOps|Revenue operations coordinates sales, marketing, and customer success through shared processes, systems, and data to improve the customer journey and commercial performance.
-Sales Pipeline||A sales pipeline is the set of active selling opportunities organized by their current stage. It helps teams manage follow-up, resources, and expected sales.
-Service Level Agreement|SLA|A service level agreement defines expected service performance, how it will be measured, and the responsibilities or remedies that apply when targets are missed.
-Share of Wallet||Share of wallet is the portion of a customer's spending in a defined product or service category that goes to a particular business.
-Social Enterprise||A social enterprise uses commercial activity to pursue a social or environmental purpose alongside financial sustainability. Its ownership and profit-distribution arrangements can vary.
-Strategic Partnership||A strategic partnership is a relationship in which organizations coordinate resources or activities to advance important business goals under agreed terms.
-Switching Cost||A switching cost is the money, time, effort, or disruption a customer faces when moving from one supplier or product to another.
-Total Cost of Ownership|TCO|Total cost of ownership estimates all relevant costs of acquiring, using, maintaining, and eventually disposing of an asset or service over its life.
-Upselling||Upselling encourages a customer to choose a higher-value version, package, or quantity of an offering they are considering or already use.
-Value-Based Pricing||Value-based pricing sets prices primarily according to the value customers perceive or receive, while also considering costs and competitive conditions.
-Win Rate||Win rate is the proportion of sales opportunities won within a defined group or period. Teams should state whether the denominator includes only closed opportunities or all opportunities created.
+Acquisition||When one company buys control of another business, or buys some of its assets, like a bakery buying another shop.
+Bootstrapping||Starting and growing a business mainly with your own money and customer payments instead of lots of outside funding.
+Brand Equity||The extra value a name or brand brings because people know it, trust it, or feel good about it.
+Break-Even Point||The point where sales cover all costs, so the business has made neither a profit nor a loss.
+Business Model||The plan for how a business helps customers, delivers its product or service, and makes enough money to keep going.
+Business-to-Business|B2B|When a business sells to other businesses, like a flour supplier selling bags of flour to bakeries.
+Business-to-Consumer|B2C|When a business sells directly to people for their own use, like a bakery selling you a birthday cake.
+Burn Rate||How quickly a business spends its cash, often measured each month as total spending or spending minus cash coming in.
+Churn Rate||The percentage of customers or repeating sales lost over a chosen time, compared with a clearly defined starting group.
+Competitive Advantage||Something that helps a business serve customers better or succeed more than its rivals, like a special recipe or faster delivery.
+Contribution Margin||Sales money left after costs that change with sales, which helps pay fixed bills and then creates profit.
+Conversion Rate||The percentage of a group that takes a wanted step, like how many shop visitors buy something.
+Core Competency||Something a business does especially well that helps it create value, like designing simple products or delivering orders reliably.
+Customer Acquisition Cost|CAC|The cost of gaining a new customer, usually found by dividing sales and marketing costs by new customers gained.
+Customer Lifetime Value|CLV|An estimate of how much a customer will contribute over the whole relationship, using a stated way of counting sales or profit.
+Customer Relationship Management|CRM|Keeping track of customer details and conversations so a business can serve people and manage sales better, often using software.
+Distribution Channel||The route a product takes to reach its customer, like going from a maker to a shop to you.
+Due Diligence||Carefully checking facts before an important deal, like examining a shop's bills and sales before buying it.
+E-Commerce||Buying and selling products or services over the internet, like ordering shoes from an online shop.
+Economies of Scale||When making or selling more lowers the average cost of each item, like buying ingredients in bigger, cheaper batches.
+Entrepreneurship||Starting and building a business by spotting an opportunity, organizing resources, and taking on uncertainty.
+Fixed Cost||A cost that stays about the same within a normal activity range, like a shop's monthly rent even when sales change.
+Franchise||An arrangement where someone pays to run a business using another company's brand and methods under agreed rules.
+Go-to-Market Strategy|GTM|A plan for bringing a product to customers, including who will buy it, its price, and how it will be sold.
+Gross Margin||The percentage of sales left after paying for the products sold, before other business costs are subtracted.
+Inventory||The goods and materials a business keeps to sell or use in making things, like shoes on shelves and fabric in storage.
+Joint Venture|JV|When two or more businesses agree to work on a shared business activity and share its risks and rewards.
+Key Performance Indicator|KPI|An important measurement that shows progress toward a goal, like deliveries arriving on time or customers renewing.
+Lead Generation||Finding people or businesses who might be interested in buying, like collecting contact details from visitors who ask about a product.
+Market Research||Gathering information about customers and competitors to help a business understand what people want and how to serve them.
+Market Segmentation||Splitting a broad market into groups with similar needs or traits, like grouping bicycle buyers into commuters and racing fans.
+Market Share||The portion of a market's total sales that belongs to one business, measured consistently by money or number of items.
+Merger||When businesses join together into one combined business, under an agreement about ownership and how it will operate.
+Minimum Viable Product|MVP|A simple early version with enough features to test a key idea and learn from real users.
+Net Profit Margin||The percentage of sales left as profit after all expenses, including interest and taxes, are subtracted.
+Outsourcing||Paying an outside person or company to do work for a business, like hiring another company to handle deliveries.
+Overhead||The shared costs of running a business that are not easily tied to one specific product or job, like office rent.
+Pivot||Making a major change to a business idea or approach after learning something, like switching from selling lunch boxes to providing school lunches.
+Pricing Strategy||The approach a business uses to decide prices, considering costs, customers, competitors, and the results it wants.
+Product-Market Fit|PMF|When a product meets a real need well enough that a clear group of customers wants and keeps using it.
+Profit||The money left when a business subtracts its costs from what it earned during a period.
+Recurring Revenue||Money a business expects to receive repeatedly from continuing customer arrangements, like monthly subscriptions.
+Revenue||Money a business earns from selling goods or services before subtracting its costs, which may arrive before or after payment.
+Runway||About how long a business's cash will last if it keeps using up cash at its current pace.
+Sales Funnel||A picture of the steps from many people first hearing about a product to a smaller group becoming customers.
+Scalability||How well a business can handle more customers or work without its costs and problems growing just as quickly.
+Stakeholder||Anyone affected by or able to affect a business, such as customers, workers, owners, suppliers, and neighbors.
+Supply Chain||The linked people and businesses that help make and deliver a product, from raw materials to the final customer.
+Target Market||The group of customers a business chooses to serve, such as families looking for affordable school shoes.
+Unique Selling Proposition|USP|A clear reason customers might choose one product over others, like shoes repaired for free for a year.
+Unit Economics||The money earned and spent for one business unit, such as one order or one customer, to see whether it makes financial sense.
+Value Proposition||A clear explanation of how a product helps its customer and why that benefit matters.
+Variable Cost||A cost that changes with how much a business makes or sells, like using more flour when baking more bread.
+Venture Capital|VC|Money invested in young businesses with high growth hopes in exchange for ownership, accepting a large risk of losing the investment.
+Vertical Integration||When a business takes over another step in making or delivering its product, like a bakery buying its flour mill.
+Annual Recurring Revenue|ARR|The value of repeating customer payments worked out for one year, usually leaving out one-time sales.
+Average Order Value|AOV|The average amount customers spend each time they order, found by dividing sales money by the number of orders.
+Backlog||Customer orders or work a business has accepted but has not finished yet, like cakes waiting to be baked.
+Brand Positioning||The place a business wants its brand to hold in customers' minds, like being the affordable choice or the fancy choice.
+Business Continuity Planning|BCP|Preparing ways to keep important work going during trouble, like a shop planning what to do during a power cut.
+Channel Conflict||When different sellers or sales routes for the same business compete in ways that cause problems, like its website undercutting its shops.
+Cohort Analysis||Comparing groups that share a starting event, like checking whether customers who joined in January stay longer than those who joined in February.
+Cross-Selling||Offering a related extra product to a customer, like suggesting a helmet to someone buying a bicycle.
+Customer Retention Rate||The percentage of starting customers who are still customers after a chosen time, without counting newly added customers.
+Customer Success||Helping customers get the results they wanted from a product so they keep finding it useful.
+Demand Forecasting||Estimating how much customers will want in the future, like guessing how many umbrellas a shop may sell next month.
+Direct-to-Consumer|D2C|When a brand sells straight to the people using its products instead of selling through another retailer.
+Employee Turnover||How often workers leave a business and need replacing, usually measured over a chosen period.
+Enterprise Resource Planning|ERP|A shared software system that connects business tasks such as buying supplies, tracking stock, recording money, and paying workers.
+Freemium||Offering a basic product for free while charging for extra features, like a free game with a paid upgrade.
+Fulfillment||Getting an order ready and delivered to the customer, including picking items, packing them, and sending them out.
+Gross Merchandise Value|GMV|The total value of goods sold through a marketplace under its counting rules, which is different from the marketplace's own earnings.
+Ideal Customer Profile|ICP|A description of the kind of customer or company most likely to need a product and benefit from buying it.
+Inbound Marketing||Attracting customers with useful things they choose to find, like helpful videos, articles, or answers to their questions.
+Licensing||Giving someone permission to use something you own, such as a design or song, under agreed rules and often for a fee.
+Logistics||Planning and managing how goods move and are stored, so the right items reach the right places on time.
+Market Penetration||How much a product is used in its target market, or a growth approach focused on selling existing products to that market.
+Markup||The amount added to an item's cost to set its selling price, often shown as a percentage of cost.
+Monthly Recurring Revenue|MRR|The value of repeating customer payments worked out for one month, usually leaving out one-time purchases.
+Net Promoter Score|NPS|A survey score based on how likely customers say they are to recommend a business, calculated as promoters' percentage minus detractors' percentage.
+Net Revenue Retention|NRR|How much repeating sales money remains from the same starting customers after upgrades, downgrades, and losses, without adding new customers.
+Omnichannel||Connecting a business's sales and service routes so customers can move smoothly between them, like ordering online and returning in a shop.
+Order-to-Cash|O2C|All the steps from receiving a customer order to collecting the payment, including delivery and sending the bill.
+Penetration Pricing||Starting with a low price to attract customers and gain a place in the market, with the risk that later increases upset buyers.
+Price Skimming||Starting a product at a high price for willing early buyers, then lowering the price to reach more customers.
+Procurement||The work of finding suppliers, agreeing prices and terms, and buying the goods or services a business needs.
+Product Lifecycle||The stages a product may pass through, from launch and growth to slower sales and decline, though not every product follows the same path.
+Product Roadmap||A broad plan showing where a product is heading and which improvements matter most, rather than a promise of every exact release date.
+Purchase Order|PO|A buyer's document telling a seller what it wants to buy, how much, and under which price and delivery terms.
+Revenue Operations|RevOps|Coordinating sales, marketing, and customer service using shared information and processes so they work toward the same growth goals.
+Sales Pipeline||The possible deals a sales team is working on, organized by how far each has moved toward a purchase.
+Service Level Agreement|SLA|An agreement describing the service a customer should receive, like response times, how performance is measured, and what happens if targets are missed.
+Share of Wallet||The portion of a customer's spending in one category that goes to a particular business, like one cafe's share of their coffee spending.
+Social Enterprise||A business that works toward a social or environmental goal while earning money to support its work.
+Strategic Partnership||When businesses work together over time to help important shared goals, like a bike maker teaming up with a delivery service.
+Switching Cost||The money, time, or effort needed to change to another provider, like moving your photos and learning a new app.
+Total Cost of Ownership|TCO|The full cost of buying, using, maintaining, and eventually replacing or disposing of something, rather than just its price tag.
+Upselling||Offering a customer a bigger or upgraded version of what they are considering, like a larger drink for an extra charge.
+Value-Based Pricing||Setting a price mainly around how much benefit customers believe they receive, rather than only what the product costs to make.
+Win Rate||The share of considered sales opportunities that become won deals, using a clearly defined group and time period.
 `;
 
 const mba = `
-Agency Theory||Agency theory studies relationships in which one party delegates work to another and examines problems caused by differences in incentives or information.
-Balanced Scorecard||A balanced scorecard translates strategy into linked objectives and measures across financial results, customers, internal processes, and learning and growth.
-BATNA||The best alternative to a negotiated agreement is the most attractive course of action available if a negotiation does not result in a deal.
-Benchmarking||Benchmarking compares an organization's performance or practices with relevant peers or standards to identify opportunities for improvement.
-Blue Ocean Strategy||Blue ocean strategy seeks new market space by offering a distinctive combination of customer value and cost rather than competing only within existing industry boundaries.
-Bottleneck||A bottleneck is the resource or stage whose limited capacity constrains the output of an overall process.
-Capital Asset Pricing Model|CAPM|The capital asset pricing model estimates a security's expected return using a risk-free rate, its beta, and an assumed market risk premium.
-Change Management||Change management is the structured approach used to help people and organizations move from their current ways of working to a desired future state.
-Competitive Strategy||Competitive strategy is the set of choices a business makes about how and where to compete to achieve an advantageous position.
-Confirmation Bias||Confirmation bias is the tendency to seek, interpret, or remember information in ways that support beliefs a person already holds.
-Corporate Governance||Corporate governance is the system of oversight, rules, and relationships through which an organization is directed and held accountable.
-Cost Leadership||Cost leadership is a competitive strategy that aims to achieve a lower cost position than rivals while delivering an acceptable offering to customers.
-Decision Tree||A decision tree maps choices, uncertain events, and possible outcomes to help compare decisions and their expected consequences.
-Design Thinking||Design thinking is an iterative approach to problem solving that emphasizes understanding users, framing problems, developing ideas, and testing possible solutions.
-Differentiation||Differentiation is a strategy of offering features or benefits customers value as distinct from competing alternatives.
-Disruptive Innovation||Disruptive innovation describes a process in which an offering gains a foothold in an overlooked or new market and improves over time to challenge established competitors.
-Elasticity of Demand||Price elasticity of demand measures how strongly the quantity demanded responds to a change in price, expressed as the percentage change in quantity relative to the percentage change in price.
-Emotional Intelligence|EQ|Emotional intelligence is the ability to recognize, understand, and manage emotions in oneself and in interactions with others.
-Expected Value||Expected value is the probability-weighted average of the possible numerical outcomes of a decision or uncertain event.
-First-Mover Advantage||First-mover advantage is a potential benefit a business gains by entering a market early, such as securing customer relationships or scarce resources.
-Game Theory||Game theory studies strategic decisions in which each participant's outcome depends partly on the choices of other participants.
-Horizontal Integration||Horizontal integration is expansion through combining with or acquiring businesses at a similar stage of the value chain.
-Just-in-Time|JIT|Just-in-time is an operating approach that seeks to produce or receive items close to when they are needed, reducing inventory while requiring reliable coordination.
-Kaizen||Kaizen is an approach to improvement that emphasizes ongoing, incremental changes involving people throughout an organization.
-Lean Management||Lean management aims to increase customer value by improving flow and removing activities that consume resources without adding value.
-Marginal Cost||Marginal cost is the additional cost of producing one more unit of output.
-Maslow's Hierarchy of Needs||Maslow's hierarchy of needs is a motivational framework that groups human needs from basic survival to personal fulfillment. People do not necessarily experience these needs in a fixed sequence.
-Matrix Organization||A matrix organization distributes authority across two dimensions, such as functions and projects, so employees may have more than one reporting relationship.
-McKinsey 7-S Framework||The McKinsey 7-S framework examines how strategy, structure, systems, shared values, skills, style, and staff align within an organization.
-Network Effect||A network effect occurs when the value of a product or service changes as more people use it, often increasing its usefulness to other users.
-Objectives and Key Results|OKR|Objectives and key results is a goal-setting framework that pairs a clear objective with measurable outcomes used to assess progress.
-Opportunity Cost||Opportunity cost is the value of the best alternative forgone when a choice is made.
-Organizational Culture||Organizational culture is the shared pattern of values, assumptions, and behaviors that shapes how people work within an organization.
-Pareto Principle||The Pareto principle is the observation that a large share of outcomes often comes from a relatively small share of causes, commonly illustrated as an 80-to-20 relationship rather than a universal rule.
-PESTLE Analysis||PESTLE analysis examines political, economic, social, technological, legal, and environmental factors that may influence an organization.
-Porter's Five Forces||Porter's five forces is a framework for analyzing industry competition through rivalry, new entrants, substitutes, supplier power, and buyer power.
-Price Discrimination||Price discrimination means charging different prices for the same or similar offering when the differences are not fully explained by differences in cost.
-Principal-Agent Problem||The principal-agent problem arises when a person acting on another's behalf has different interests and information, making it difficult to ensure their actions serve the principal.
-Resource-Based View|RBV|The resource-based view explains competitive advantage through the resources and capabilities a firm controls, especially those that are valuable and difficult for rivals to reproduce.
-Scenario Planning||Scenario planning explores several plausible future environments to help an organization prepare and test the resilience of its decisions.
-Sensitivity Analysis||Sensitivity analysis examines how changes in one or more assumptions affect the results of a model or decision.
-Servant Leadership||Servant leadership is an approach in which a leader prioritizes supporting and developing others so they can contribute effectively.
-Six Sigma||Six Sigma is a structured approach to improving processes by using data and statistical methods to reduce variation and defects.
-Strategic Alliance||A strategic alliance is a cooperative arrangement between independent organizations that pursue shared objectives while remaining separate entities.
-Sunk Cost||A sunk cost is a cost already incurred that cannot be recovered and therefore should not determine a forward-looking choice between alternatives.
-SWOT Analysis||SWOT analysis evaluates an organization's internal strengths and weaknesses alongside external opportunities and threats.
-Synergy||Synergy occurs when combined activities or businesses create more value together than they would independently.
-Theory of Constraints|TOC|The theory of constraints improves overall performance by identifying and addressing the factor that most limits a system's output.
-Total Addressable Market|TAM|The total addressable market estimates the full revenue opportunity for an offering if it served all relevant demand within a defined market.
-Total Quality Management|TQM|Total quality management is an organization-wide approach to continuously improving processes and customer satisfaction through participation and quality-focused practices.
-Transaction Cost||A transaction cost is a cost of arranging or carrying out an exchange, such as searching for information, negotiating, or enforcing an agreement.
-Value Chain||A value chain describes the activities through which a business creates and delivers value, including primary operations and supporting functions.
-VRIO Framework||The VRIO framework assesses whether a resource is valuable, rare, difficult to imitate, and supported by the organization to help evaluate its potential for competitive advantage.
-Zero-Based Budgeting|ZBB|Zero-based budgeting requires each budgeted activity and expense to be justified for the new period rather than automatically carrying forward the prior budget.
-Adverse Selection||Adverse selection occurs when one party's private information affects who participates in a transaction, potentially leaving the less-informed party with an unfavorable mix of customers or risks.
-Anchoring Bias||Anchoring bias is the tendency to rely too heavily on an initial number or piece of information when making a later judgment.
-Ansoff Matrix||The Ansoff matrix organizes growth options by existing or new products and markets: market penetration, market development, product development, and diversification.
-Availability Bias||Availability bias is the tendency to judge how likely something is by how easily examples come to mind, rather than by representative evidence.
-BCG Growth-Share Matrix||The BCG growth-share matrix classifies business units or products by market growth and relative market share to support portfolio discussions and resource allocation.
-Bounded Rationality||Bounded rationality recognizes that people make decisions with limited information, time, and mental capacity, often choosing an acceptable option instead of finding a theoretical optimum.
-Capacity Utilization||Capacity utilization compares actual output with a defined measure of available production or service capacity over a period.
-Centralization||Centralization concentrates decision-making authority at higher levels of an organization. It can support consistency while limiting local discretion and response speed.
-Comparative Advantage||Comparative advantage is the ability to produce a good or service at a lower opportunity cost than another producer. It can create gains from specialization and trade.
-Complementary Goods||Complementary goods are products commonly used together, so demand for one can be affected by the price or availability of the other.
-Contingency Theory||Contingency theory holds that effective management practices depend on the situation, including the organization's environment, tasks, and people.
-Critical Path Method|CPM|The critical path method identifies the longest sequence of dependent project activities. A delay on that path delays the planned completion unless the schedule is adjusted.
-Decentralization||Decentralization distributes decision-making authority to lower organizational levels or local units. It requires suitable information, capabilities, and accountability.
-Delphi Method||The Delphi method gathers judgments from a panel through repeated rounds of questionnaires and feedback, usually anonymously, to refine estimates or explore uncertainty.
-Dynamic Capabilities||Dynamic capabilities are an organization's abilities to sense change, pursue opportunities, and reconfigure its resources as conditions evolve.
-Economic Order Quantity|EOQ|Economic order quantity estimates the order size that balances ordering and inventory-holding costs under assumptions such as steady demand and constant lead time.
-Economies of Scope||Economies of scope occur when producing several products together costs less than producing them separately, for example by sharing facilities or distribution.
-Equity Theory||Equity theory explains motivation through people's perceptions of fairness between their contributions and rewards relative to those of others.
-Escalation of Commitment||Escalation of commitment is the tendency to continue investing in a troubled decision despite unfavorable evidence, often to justify earlier choices.
-Expectancy Theory||Expectancy theory links motivation to beliefs that effort can improve performance, performance can lead to rewards, and those rewards are personally valuable.
-Externality||An externality is a cost or benefit of an activity that affects people outside the transaction and is not fully reflected in its market price.
-Groupthink||Groupthink occurs when pressure for agreement in a group discourages critical evaluation, dissent, or consideration of alternatives.
-Herzberg's Two-Factor Theory||Herzberg's two-factor theory distinguishes working conditions that can cause dissatisfaction from factors, such as achievement and responsibility, that can support satisfaction and motivation.
-Hofstede's Cultural Dimensions||Hofstede's cultural dimensions compare patterns of values across national cultures. They describe broad group-level tendencies and should not be used to predict every individual's behavior.
-Integrative Negotiation||Integrative negotiation looks for agreements that improve outcomes for multiple parties by exploring interests, trade-offs, and opportunities to create value.
-Job Enrichment||Job enrichment redesigns work to give people more responsibility, autonomy, and meaningful involvement in completing tasks.
-Learning Curve||A learning curve describes how performance or unit cost changes as experience accumulates. Improvements depend on factors such as repetition, feedback, and process stability.
-Little's Law||Little's law relates the average number of items in a stable system to their average arrival rate multiplied by their average time in the system. The measures must use consistent boundaries and units.
-Loss Aversion||Loss aversion is the tendency to experience a loss more strongly than an equivalent gain, influencing how people evaluate risky choices.
-Make-or-Buy Decision||A make-or-buy decision compares performing an activity internally with purchasing it from an outside provider, considering relevant costs, capacity, quality, and strategic consequences.
-Marginal Revenue||Marginal revenue is the additional revenue generated by selling one more unit of output. It can differ from the unit's selling price when prices on other units also change.
-Moral Hazard||Moral hazard occurs when a party takes different actions because another party bears some consequences and cannot fully observe or control those actions.
-Nash Equilibrium||A Nash equilibrium is a set of strategies in which no participant can improve their own payoff by changing only their strategy while others keep theirs unchanged.
-Organizational Ambidexterity||Organizational ambidexterity is the ability to improve existing operations while also exploring new capabilities, products, or business models.
-Psychological Safety||Psychological safety is a shared belief that people can raise questions, report mistakes, and offer ideas without being punished or humiliated for speaking up.
-RACI Matrix|RACI|A RACI matrix clarifies who is responsible for doing work, accountable for its outcome, consulted for input, and informed of progress on each activity.
-Real Options||Real options apply the logic of financial options to business flexibility, such as the ability to delay, expand, or abandon an investment as new information arrives.
-Regression Analysis||Regression analysis estimates how an outcome is associated with one or more explanatory variables. An observed statistical relationship alone does not establish causation.
-Safety Stock||Safety stock is inventory held as a buffer against uncertainty in demand or replenishment time. More buffer can improve availability while increasing holding costs.
-Span of Control||Span of control is the number of people who report directly to a manager. An appropriate span depends on task complexity, team experience, and available support.
-Statistical Process Control|SPC|Statistical process control uses data over time, often on control charts, to distinguish routine process variation from signals that may need investigation.
-Substitute Goods||Substitute goods serve similar customer needs, so buyers may switch between them as their relative prices or benefits change.
-Systems Thinking||Systems thinking examines how parts of a whole interact through relationships, feedback, and delays, helping explain outcomes that isolated decisions can miss.
-Transformational Leadership||Transformational leadership motivates people through a shared vision, personal development, and encouragement to rethink established approaches.
-Value Stream Mapping|VSM|Value stream mapping diagrams the flow of materials and information needed to deliver an offering, helping identify waiting, rework, and other improvement opportunities.
-Zone of Possible Agreement|ZOPA|The zone of possible agreement is the range of negotiation outcomes that all parties would prefer to their available alternatives. A deal may be impossible if their acceptable ranges do not overlap.
+Agency Theory||The study of what happens when someone acts for someone else, especially when they want different things or know different facts.
+Balanced Scorecard||A way to track a business using several views together: money, customers, internal work, and learning, rather than only counting profit.
+BATNA||Your best other choice if a deal does not happen, like buying from another shop if you cannot agree on a price.
+Benchmarking||Comparing your results or methods with useful examples or standards to see where you could improve.
+Blue Ocean Strategy||Finding a new way to serve customers that offers different value and costs, instead of fighting rivals over the same choices.
+Bottleneck||The slowest or most limited step holding back the whole process, like one small oven limiting a bakery's output.
+Capital Asset Pricing Model|CAPM|A model estimating the return investors expect using a low-risk comparison rate, an investment's market sensitivity, and the market's extra expected return.
+Change Management||Helping people move to a new way of working, including explaining the change, preparing them, and supporting them as they learn.
+Competitive Strategy||A business's choices about which customers to serve and how to win their business against other sellers.
+Confirmation Bias||Paying extra attention to facts that support what you already believe while overlooking facts that challenge it.
+Corporate Governance||The rules, roles, and checks that guide a company and help make its leaders answer for their decisions.
+Cost Leadership||Trying to make and deliver a suitable product at a lower cost than rivals, so the business has a cost advantage.
+Decision Tree||A branching picture of choices and possible outcomes, like a map showing what might happen after each decision.
+Design Thinking||Solving problems by understanding users, trying ideas, building simple versions, and learning from how people use them.
+Differentiation||Making a product meaningfully different in ways customers value, like offering easier repairs or a more comfortable design.
+Disruptive Innovation||When a simpler or different offering starts with overlooked or new customers, improves, and eventually challenges established businesses.
+Elasticity of Demand||How strongly the amount people want to buy changes when the price changes, comparing percentage changes in each.
+Emotional Intelligence|EQ|Understanding and managing your feelings and noticing others' feelings, so you can respond thoughtfully and work well with people.
+Expected Value||The average outcome you would expect over many repeats, found by giving each possible outcome weight based on its chance.
+First-Mover Advantage||A possible benefit from entering a market early, like building customer trust before rivals arrive, though being first does not guarantee success.
+Game Theory||The study of choices where your result depends partly on what other people choose, like deciding a move in a game.
+Horizontal Integration||Growing by joining with or buying businesses doing a similar job, like a bakery buying another bakery.
+Just-in-Time|JIT|Getting or making items close to when they are needed to reduce stored stock, which requires dependable suppliers and timing.
+Kaizen||Making small, ongoing improvements with help from people across the organization, like finding a slightly easier way to pack orders each week.
+Lean Management||Improving how work flows and removing steps that use time or resources without adding value for customers.
+Marginal Cost||The extra cost of making one more item, like the ingredients and extra work needed for one more sandwich.
+Maslow's Hierarchy of Needs||A theory grouping needs from basics like food and safety to belonging and personal growth, though people do not follow one fixed order.
+Matrix Organization||A structure where people answer along two lines, such as to both a department manager and a project manager.
+McKinsey 7-S Framework||A way to check how seven business parts fit together: strategy, structure, systems, shared values, skills, leadership style, and staff.
+Network Effect||When a product's usefulness changes as more people use it, like a messaging app becoming more useful when friends join.
+Objectives and Key Results|OKR|A way to set goals by pairing what you want to achieve with measurable results that show whether you got there.
+Opportunity Cost||The best thing you give up when choosing something else, like missing a movie because you chose to spend that time playing football.
+Organizational Culture||The shared habits, values, and expectations that shape how people behave at work, like whether asking questions is welcomed.
+Pareto Principle||The idea that a small number of causes often explain a large share of results, commonly pictured as 80/20 rather than an exact rule.
+PESTLE Analysis||Checking how politics, the economy, society, technology, laws, and the environment could affect a business.
+Porter's Five Forces||A way to study competition by looking at rivals, new sellers, replacement products, suppliers' power, and customers' power.
+Price Discrimination||Charging different prices for the same or similar thing when the difference is not fully explained by different costs.
+Principal-Agent Problem||When someone hired to act for another person has different interests and more information, making it hard to know whose goals they serve.
+Resource-Based View|RBV|The idea that a business can gain an advantage from valuable skills and resources that rivals find hard to copy.
+Scenario Planning||Thinking through several possible futures so a business can prepare, like planning for both a rainy season and a dry one.
+Sensitivity Analysis||Changing the guesses in a calculation to see which ones have the biggest effect on the answer.
+Servant Leadership||Leading by helping others learn, solve problems, and do their best work, rather like a captain supporting the whole team.
+Six Sigma||A method for improving work by using measurements and statistics to reduce mistakes and unwanted differences in results.
+Strategic Alliance||An agreement between separate businesses to work toward shared goals while each keeps its own identity and ownership.
+Sunk Cost||Time or money already spent that you cannot get back, so the next choice should focus on future costs and benefits.
+SWOT Analysis||Listing strengths and weaknesses inside a business, plus opportunities and threats outside it, to help make plans.
+Synergy||When working together creates more value than working separately, like two businesses sharing skills to build a better product.
+Theory of Constraints|TOC|Improving a whole process by finding and addressing what limits it most, like fixing the slowest step in a production line.
+Total Addressable Market|TAM|An estimate of all possible sales for a product if it served every relevant customer in a clearly defined market.
+Total Quality Management|TQM|Making quality everyone's job and continually improving how work is done to serve customers better.
+Transaction Cost||The extra cost of making a deal happen, like searching for a seller, agreeing terms, or checking that promises are kept.
+Value Chain||The connected activities that help a business create and deliver something useful, from getting materials to supporting customers.
+VRIO Framework||Checking whether a resource is valuable, rare, hard to copy, and supported by the organization to see whether it can help a business compete.
+Zero-Based Budgeting|ZBB|Planning spending by explaining why each activity needs money this time, instead of simply copying last year's budget.
+Adverse Selection||When one side knows more before a deal and that shapes who joins, like insurance attracting people who privately know they face higher risks.
+Anchoring Bias||Letting the first number or idea you hear influence you too much, like judging every price against the first expensive one.
+Ansoff Matrix||A planning grid with four ways to grow: sell existing or new products to existing or new markets.
+Availability Bias||Thinking something is more common because examples are easy to remember, like fearing plane crashes after seeing one in the news.
+BCG Growth-Share Matrix||A grid that groups products by market growth and their share compared with rivals, helping discuss where to invest resources.
+Bounded Rationality||Making decisions with limited time, information, and thinking power, so people often settle for something good enough.
+Capacity Utilization||How much of the available ability to produce or serve is being used, like filling 80 of 100 possible seats.
+Centralization||Keeping most decision power near the top of an organization, like a head office choosing rules for every shop.
+Comparative Advantage||Being able to make something while giving up less of another thing than someone else would, which can make trading helpful.
+Complementary Goods||Things people often use together, like printers and ink, so a change affecting one can change demand for the other.
+Contingency Theory||The idea that the best way to manage depends on the situation, like using different plans for beginners and experienced workers.
+Critical Path Method|CPM|Finding the longest chain of tasks that must happen in order, because a delay there can delay the whole project.
+Decentralization||Sharing decision power with local teams or lower levels, like letting each shop manager choose some of the stock.
+Delphi Method||Asking experts questions in several rounds, usually privately, and sharing summaries so they can rethink and refine their answers.
+Dynamic Capabilities||A business's ability to notice changes, act on opportunities, and rearrange its skills and resources as conditions change.
+Economic Order Quantity|EOQ|A calculation estimating an order size that balances the cost of placing orders with the cost of storing stock, under simplifying assumptions.
+Economies of Scope||Saving money by making different products together, like a bakery using the same kitchen for bread and cookies.
+Equity Theory||The idea that people judge fairness by comparing what they contribute and receive with what others contribute and receive.
+Escalation of Commitment||Continuing to pour time or money into a failing choice because you already spent so much on it.
+Expectancy Theory||The idea that people try harder when they believe effort can improve results, results can bring rewards, and those rewards matter to them.
+Externality||A side effect on people outside a deal, like factory smoke bothering neighbors who did not buy or sell anything.
+Groupthink||When a group wants agreement so much that people avoid questioning ideas, pointing out problems, or suggesting other choices.
+Herzberg's Two-Factor Theory||A theory separating things that prevent job unhappiness, like fair conditions, from things that build satisfaction, like achievement and responsibility.
+Hofstede's Cultural Dimensions||A framework comparing broad value patterns across national cultures, which cannot tell you exactly how any one person thinks or acts.
+Integrative Negotiation||Looking for a deal that helps everyone by understanding their needs and trading things each side values differently.
+Job Enrichment||Making work more meaningful by giving a person more responsibility, freedom, or involvement in completing a whole task.
+Learning Curve||How doing a task repeatedly can change the time, cost, or effort needed, often improving performance as experience grows.
+Little's Law||In a stable system, average items inside equal average arrivals per time period multiplied by average time spent there, using matching units.
+Loss Aversion||Feeling the pain of losing something more strongly than the pleasure of gaining the same amount, which can affect choices.
+Make-or-Buy Decision||Choosing whether to do work yourself or pay someone else, considering costs, available time, quality, and long-term needs.
+Marginal Revenue||The extra sales money gained from selling one more item, allowing for any price changes affecting other sales.
+Moral Hazard||When someone takes different risks because another person bears some consequences and cannot fully watch or control what they do.
+Nash Equilibrium||A set of choices where no one can improve their own result by changing only their choice while everyone else stays the same.
+Organizational Ambidexterity||A business's ability to improve what it already does while also exploring new products, skills, and ways of working.
+Psychological Safety||Feeling able to ask questions, admit mistakes, or share ideas with your team without being shamed or punished for speaking up.
+RACI Matrix|RACI|A chart showing who does the work, who answers for the result, who gives advice, and who needs updates.
+Real Options||The value of keeping choices open in a business decision, like being able to wait, expand a project, or stop it later.
+Regression Analysis||A number-based way to study how an outcome relates to other factors, though a relationship alone does not prove one causes another.
+Safety Stock||Extra stock kept in case demand is higher or deliveries are later than expected, like keeping spare flour for a busy weekend.
+Span of Control||How many people report directly to one manager, which affects how much attention and support each may receive.
+Statistical Process Control|SPC|Tracking measurements over time to spot unusual changes in a process, like checking whether a machine suddenly fills bottles unevenly.
+Substitute Goods||Products that can meet a similar need, like taking a bus instead of a train when the train gets more expensive.
+Systems Thinking||Looking at how parts connect and affect each other over time, instead of judging each part on its own.
+Transformational Leadership||Inspiring people with a shared goal, helping them grow, and encouraging them to find better ways to work.
+Value Stream Mapping|VSM|Drawing the steps that move materials and information toward a customer, making waiting, repeated work, and other problems easier to spot.
+Zone of Possible Agreement|ZOPA|The range of deals everyone would prefer to their best other choices; if those ranges do not overlap, there may be no workable deal.
 `;
 
 const accounting = `
-Absorption Costing||Absorption costing assigns all manufacturing costs, including fixed manufacturing overhead, to products. Some of those costs remain in inventory until the products are sold.
-Account||An account is a record that groups increases, decreases, and the balance for a particular asset, liability, equity item, revenue, or expense.
-Accounting Cycle||The accounting cycle is the sequence used to record transactions, adjust balances, prepare financial statements, and close the books for a reporting period.
-Accounting Equation||The accounting equation states that assets equal liabilities plus equity. It expresses how an entity's resources are financed by creditors and owners.
-Accounting Estimate||An accounting estimate is a monetary amount subject to measurement uncertainty, such as an asset's useful life or the expected loss on receivables. It may change as new information becomes available.
-Accounting Period||An accounting period is the span of time covered by a set of financial reports, such as a month, quarter, or year.
-Accounting Policy||An accounting policy is a principle, measurement basis, or practice an entity applies when preparing its financial statements under its reporting framework.
-Accrued Expense||An accrued expense is a cost already incurred but not yet paid, such as wages earned by employees before payday. Recording it usually creates an expense and a liability.
-Accrued Revenue||Accrued revenue is revenue earned before the related cash is received or the customer is billed. Recording it usually creates revenue and an asset.
-Accumulated Depreciation||Accumulated depreciation is the total depreciation recorded against a tangible asset since it became available for use. It reduces the asset's reported carrying amount.
-Adjusted Trial Balance||An adjusted trial balance lists ledger account balances after period-end adjustments have been posted. It provides the updated balances used to prepare financial statements.
-Adjusting Entry||An adjusting entry updates accounts at the end of a reporting period for items such as accruals, prepayments, and depreciation so the statements reflect the appropriate period.
-Aging of Receivables||Aging of receivables groups unpaid customer balances by how long they have been outstanding. It helps monitor collections and estimate amounts that may not be recovered.
-Allowance for Doubtful Accounts||An allowance for doubtful accounts is a contra-asset account used to estimate the portion of receivables that may not be collected. It reduces gross receivables to their expected collectible amount.
-Audit||An audit is a systematic examination of information and evidence against defined criteria. A financial statement audit supports an independent opinion and provides reasonable assurance rather than a guarantee of accuracy.
-Audit Trail||An audit trail is the sequence of records that allows a transaction to be traced from its source through processing and into reported balances.
-Bad Debt Expense||Bad debt expense records the cost of credit sales or receivables expected to be uncollectible under the applicable accounting method.
-Bank Reconciliation||A bank reconciliation explains differences between an entity's cash records and its bank statement, including timing differences and errors. Necessary book adjustments are recorded separately.
-Bookkeeping||Bookkeeping is the routine recording, classification, and organization of an entity's financial transactions.
-Budget Variance||A budget variance is the difference between an actual result and the corresponding budgeted amount. Whether it is favorable depends on the measure and the business circumstances.
-Capitalization||Capitalization records an eligible expenditure as part of an asset's cost rather than immediately as an expense. The cost is then recognized over time or when the asset is sold, used, or impaired.
-Cash-Basis Accounting||Cash-basis accounting generally records revenue when cash is received and expenses when cash is paid. It can produce different period results from accrual accounting.
-Chart of Accounts|COA|A chart of accounts is the organized list of account names and codes used in an entity's accounting system.
-Closing Entry||A closing entry clears temporary accounts at the end of a reporting period and transfers their net effect into the appropriate equity accounts.
-Activity-Based Costing|ABC|Activity-based costing assigns indirect costs using the activities that consume resources and the drivers of those activities. It can reveal differences in the cost of serving products or customers.
-Comparative Financial Statements||Comparative financial statements present corresponding figures for more than one reporting period so readers can assess changes over time.
-Generally Accepted Accounting Principles|GAAP|Generally accepted accounting principles are the accounting requirements and practices recognized in a particular jurisdiction. The abbreviation often refers to US GAAP, which differs in some respects from IFRS Accounting Standards.
-Contingent Liability||A contingent liability concerns a possible obligation, or certain present obligations that are not recognized because of uncertainty about outflow or measurement. Recognition and disclosure depend on the applicable accounting framework.
-Contra-Asset Account||A contra-asset account offsets a related asset account and normally has a credit balance. Accumulated depreciation and an allowance for doubtful accounts are common examples.
-Contra Account||A contra account offsets another account and normally carries the opposite type of balance. It helps show an original amount and its reduction separately.
-International Financial Reporting Standards|IFRS|International Financial Reporting Standards are accounting standards issued by the International Accounting Standards Board. Many jurisdictions use or adapt them for general-purpose financial reporting.
-Cost Accounting||Cost accounting measures and analyzes the costs of products, services, and activities to support planning, control, inventory measurement, and decisions.
-Cost Allocation||Cost allocation assigns shared or indirect costs to departments, products, or other cost objects using a selected basis. The basis should reflect the purpose of the analysis.
-Cost Center||A cost center is a unit or activity whose manager is primarily responsible for controlling costs rather than directly generating revenue or earning an investment return.
-Cost Driver||A cost driver is a factor associated with changes in the cost of an activity, such as machine hours, production setups, or orders processed.
-Cost Object||A cost object is anything for which costs are measured separately, such as a product, customer, department, or project.
-Cost-Volume-Profit Analysis|CVP|Cost-volume-profit analysis examines how selling prices, sales volume, variable costs, and fixed costs affect profit. Its conclusions depend on assumptions such as a stable sales mix and relevant operating range.
-Credit||A credit is an entry on the right side of an account. It generally increases liabilities, equity, and revenue while decreasing assets and expenses, subject to contra-account conventions.
-Current Asset||A current asset is an asset expected to be realized, sold, or consumed in the normal operating cycle or otherwise meeting short-term classification criteria under the reporting framework.
-Current Liability||A current liability is an obligation classified as short term under the reporting framework, for example because it is settled in the normal operating cycle or due within twelve months.
-Debit||A debit is an entry on the left side of an account. It generally increases assets and expenses while decreasing liabilities, equity, and revenue, subject to contra-account conventions.
-Deferred Tax Asset|DTA|A deferred tax asset represents a potential future income tax benefit from items such as deductible temporary differences or unused tax losses. Recognition depends on the relevant accounting requirements and expected recoverability.
-Deferred Tax Liability|DTL|A deferred tax liability represents future income taxes associated with taxable temporary differences between accounting carrying amounts and tax bases, subject to the reporting framework's exceptions.
-Direct Labor||Direct labor is the cost of employee work that can be specifically and economically traced to a product, service, or other cost object.
-Direct Materials||Direct materials are materials whose cost can be specifically and economically traced to a product or other cost object.
-Double-Entry Bookkeeping||Double-entry bookkeeping records each transaction with equal total debits and credits across at least two accounts. This keeps the accounting equation in balance.
-Expense||An expense is a decrease in economic benefits that reduces equity, apart from distributions to owners. It can arise through consuming assets or incurring liabilities.
-External Audit||An external audit is an examination performed by an auditor independent of the organization. In a financial statement audit, the auditor evaluates whether the statements follow the applicable reporting framework in all material respects.
-Fair Value||Fair value generally measures the price received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date.
-First-In, First-Out|FIFO|First-in, first-out is an inventory cost-flow method that assigns the earliest costs to goods sold first. It describes the accounting cost flow and does not require the same physical movement of goods.
-Financial Accounting||Financial accounting records transactions and prepares general-purpose financial statements, primarily to inform external users such as investors and lenders.
-Financial Statements||Financial statements are structured reports of an entity's financial position, performance, and cash flows, together with related statements and explanatory notes required by its reporting framework.
-Finished Goods||Finished goods are completed products held for sale that have passed through the manufacturing process.
-Fiscal Year||A fiscal year is an entity's annual accounting period. It may end on a different date from the calendar year and can use a week-based reporting calendar.
-Flexible Budget||A flexible budget adjusts budgeted revenue and costs to the actual level of activity. It helps separate the effect of volume changes from other performance differences.
-General Journal||A general journal records accounting entries chronologically, typically showing the accounts, debit and credit amounts, date, and explanation for each entry.
-General Ledger|GL|A general ledger contains the accounts and balances that summarize an entity's recorded transactions. It is a central source for preparing financial statements.
-Going Concern||Going concern is the assumption that an entity will continue operating for the foreseeable future. Significant uncertainty about its ability to do so can affect financial reporting and disclosures.
-Historical Cost||Historical cost measures an asset or liability using amounts associated with the original transaction, with subsequent adjustments required by the relevant accounting rules.
-Income Tax Expense||Income tax expense is the income tax amount recognized in profit or loss for a period, generally combining current and deferred tax effects. It can differ from cash taxes paid.
-Indirect Cost||An indirect cost cannot be conveniently or economically traced to a particular cost object and is commonly allocated using a chosen basis.
-Intangible Asset||An intangible asset is an identifiable nonmonetary asset without physical substance, such as certain patents or software. Recognition depends on control, expected benefits, and the applicable accounting rules.
-Internal Controls||Internal controls are processes designed to provide reasonable assurance about objectives such as reliable reporting, effective operations, and compliance. They reduce risk but cannot eliminate every error or fraud.
-Job Order Costing||Job order costing accumulates costs for a distinct job, contract, or batch, making it useful when outputs differ substantially from one another.
-Journal Entry||A journal entry records a transaction or adjustment by identifying the accounts debited and credited, the amounts, and supporting details.
-Last-In, First-Out|LIFO|Last-in, first-out is an inventory cost-flow method that assigns the latest costs to goods sold first. It is permitted under US GAAP in qualifying circumstances but is prohibited under IFRS inventory rules.
-Manufacturing Overhead||Manufacturing overhead includes production costs other than direct materials and direct labor, such as factory rent, equipment depreciation, and indirect labor.
-Matching Principle||The matching principle associates expenses with the related revenue or reporting period when appropriate. It does not permit recognizing an asset or liability that fails the applicable recognition requirements.
-Materiality||Materiality concerns whether omitting, misstating, or obscuring information could reasonably influence users' decisions. It depends on both the size and nature of an item in context.
-Net Realizable Value|NRV|For inventory, net realizable value is the estimated ordinary selling price less estimated completion costs and costs necessary to make the sale. It helps assess whether inventory needs to be written down.
-Normal Balance||An account's normal balance is the debit or credit side on which increases are ordinarily recorded. Contra accounts have the opposite normal balance from the accounts they offset.
-Notes Payable||Notes payable are obligations documented by written promises to pay specified amounts under agreed terms, often including interest and a maturity date.
-Notes Receivable||Notes receivable are rights to collect amounts under written promises from borrowers or customers, often including interest and a maturity date.
-Period Cost||A period cost is charged to expense in the period to which it relates rather than included in manufactured inventory. Selling and administrative costs are common examples.
-Periodic Inventory System||A periodic inventory system determines ending inventory and cost of goods sold at intervals, typically using a physical count rather than updating those balances for every sale.
-Managerial Accounting||Managerial accounting provides financial and nonfinancial information to people inside an organization for planning, control, and decision-making. Reports can be tailored to the decision rather than an external reporting format.
-Perpetual Inventory System||A perpetual inventory system updates inventory records as purchases, sales, and other movements occur. Physical counts are still useful for identifying errors, damage, and shrinkage.
-Petty Cash||Petty cash is a small fund maintained for minor routine payments. Receipts and periodic reconciliation help account for how the fund is used.
-Posting||Posting transfers transaction information from a journal to the relevant ledger accounts so their balances are updated.
-Prepaid Expense||A prepaid expense is an asset arising from payment for a benefit that has not yet been consumed, such as insurance coverage for future months. The cost becomes an expense as the benefit is used.
-Process Costing||Process costing accumulates costs by department or production stage and assigns average costs to units, making it useful for large volumes of similar output.
-Product Cost||A product cost is included in inventory and becomes an expense when the related goods are sold. For a manufacturer, it generally includes direct materials, direct labor, and manufacturing overhead.
-Property, Plant, and Equipment|PP&E|Property, plant, and equipment are tangible assets held for operational use over more than one period, such as buildings, machinery, and vehicles.
-Raw Materials||Raw materials are inputs held for use in manufacturing products. Their costs move through production accounts as the materials are used.
-Reconciliation||Reconciliation compares two sets of records or a balance with supporting evidence, identifies differences, and resolves or explains them.
-Residual Value||Residual value is the estimated amount an entity could obtain from disposing of an asset at the end of its useful life, after estimated disposal costs.
-Revenue Recognition||Revenue recognition determines when and how much revenue is recorded. For many customer contracts, revenue is recognized as promised goods or services transfer to the customer, rather than simply when cash arrives.
-Reversing Entry||A reversing entry offsets a selected prior-period adjusting entry at the start of the next period to simplify routine recording. Not every adjusting entry should be reversed.
-Segregation of Duties||Segregation of duties divides responsibilities such as authorization, custody of assets, and recordkeeping among different people to reduce the risk of errors and fraud.
-Source Document||A source document is evidence of a transaction, such as an invoice, receipt, or bank record, that supports an accounting entry.
-Standard Costing||Standard costing assigns predetermined costs to inputs or output and compares them with actual costs. The resulting variances help identify differences for investigation.
-Statement of Cash Flows||A statement of cash flows explains changes in cash and cash equivalents over a period by grouping cash flows into operating, investing, and financing activities.
-Statement of Changes in Equity||A statement of changes in equity reconciles opening and closing equity balances, including profit or loss, owner contributions, distributions, and other recognized changes.
-Straight-Line Depreciation||Straight-line depreciation allocates an asset's depreciable amount evenly over its estimated useful life. The depreciable amount is generally cost less estimated residual value.
-Subsidiary Ledger||A subsidiary ledger records details supporting a general ledger balance, such as the individual customer balances making up accounts receivable.
-T-Account||A T-account is a simplified visual record of an account, with debits on the left and credits on the right, used to analyze transactions and balances.
-Temporary Account||A temporary account accumulates activity for a reporting period and is closed at period end. Revenue and expense accounts are typical examples.
-Trial Balance||A trial balance lists ledger account balances to check that total debits equal total credits. Equality does not prove that every transaction is correct or complete.
-Weighted-Average Cost||Weighted-average cost assigns an average cost to interchangeable inventory items based on total cost and quantity. It may be calculated periodically or updated as a moving average.
-Work in Process|WIP|Work in process is inventory that has entered production but is not yet complete. Its cost includes the materials, labor, and overhead assigned to work performed so far.
+Absorption Costing||Counting all factory costs in the cost of products, including shared fixed costs like factory rent, with some staying in stock until items sell.
+Account||A separate record for one kind of money item, like cash, sales, or rent, showing changes and the amount left.
+Accounting Cycle||The repeating steps of recording business activity, checking and adjusting records, preparing reports, and finishing the books for a period.
+Accounting Equation||The rule that assets equal liabilities plus owners' equity: what a business owns equals what it owes plus the owners' part.
+Accounting Estimate||An informed guess needed for the books, like how many years a delivery van will be useful.
+Accounting Period||The stretch of time covered by a set of accounts, like one month, three months, or one year.
+Accounting Policy||A method or rule a business chooses within the accounting rules for recording and reporting its financial activities.
+Accrued Expense||A cost a business already owes but has not paid yet, like wages earned by workers before payday.
+Accrued Revenue||Money a business has earned but has not collected yet, like payment for work already finished but not yet billed.
+Accumulated Depreciation||The total cost of a physical long-lasting asset already counted as depreciation over time, which reduces its value in the books.
+Adjusted Trial Balance||A list of account balances after end-of-period corrections and updates, used to help prepare the financial reports.
+Adjusting Entry||An update to the books so income and costs belong to the right period, like recording unpaid wages at month-end.
+Aging of Receivables||Sorting money customers owe by how long it has been unpaid, helping a business see which bills may be hard to collect.
+Allowance for Doubtful Accounts||An estimated amount of customer debts a business may not collect, recorded to reduce the value of money customers owe.
+Audit||A careful check of records or processes against agreed rules, like checking whether financial reports are fairly prepared.
+Audit Trail||The records that let someone trace a reported number back to its original documents and see what happened along the way.
+Bad Debt Expense||The cost recorded when a business expects some money owed by customers will not be collected.
+Bank Reconciliation||Comparing a business's cash records with its bank statement and explaining differences, like payments the bank has not processed yet.
+Bookkeeping||Keeping organized records of a business's money activities, like sales, purchases, payments, and money still owed.
+Budget Variance||The difference between what was planned in a budget and what actually happened, like spending more on supplies than expected.
+Capitalization||Recording a qualifying cost as an asset to use over time instead of counting the whole amount as an expense immediately.
+Cash-Basis Accounting||Recording income when cash is received and expenses when cash is paid, rather than when work happens or bills arise.
+Chart of Accounts|COA|The organized list of account names and numbers a business uses to sort its financial records.
+Closing Entry||An end-of-period record that clears temporary accounts, such as sales and expenses, and moves their results into the appropriate lasting accounts.
+Activity-Based Costing|ABC|Sharing business costs among products based on the activities they use, like assigning more setup costs to products needing more machine setups.
+Comparative Financial Statements||Financial reports showing different periods side by side, making changes in things like sales, costs, and assets easier to see.
+Generally Accepted Accounting Principles|GAAP|The accepted accounting rules for a particular place, often referring to US rules, that guide how businesses prepare financial reports.
+Contingent Liability||A possible obligation depending on what happens later, or one not recorded because the accounting rules' conditions are not met, such as some lawsuits.
+Contra-Asset Account||An account that reduces an asset's recorded value, like accumulated depreciation reducing the book value of a van.
+Contra Account||An account that reduces a related account's balance, like a separate record of sales returns reducing total sales.
+International Financial Reporting Standards|IFRS|A set of accounting standards used in many countries to help businesses prepare understandable and comparable financial reports.
+Cost Accounting||Working out what products, services, or activities cost so a business can plan, control spending, and make decisions.
+Cost Allocation||Sharing a common cost among products, teams, or jobs using a chosen rule, like dividing rent based on floor space used.
+Cost Center||A part of a business tracked mainly for its costs, like a support department, rather than for the sales it earns.
+Cost Driver||Something that helps explain why a cost changes, like the number of deliveries affecting delivery spending.
+Cost Object||Whatever you want to measure the cost of, like one product, one customer, one job, or one department.
+Cost-Volume-Profit Analysis|CVP|Studying how costs, selling prices, and the number of items sold affect profit, including how many sales cover all costs.
+Credit||An entry on the right side of an account, which increases some account types and decreases others; it does not always mean money coming in.
+Current Asset||Cash or something a business expects to use, sell, or turn into cash within its normal operating cycle or roughly a year.
+Current Liability||An obligation normally due within the operating cycle or roughly a year, like a supplier bill due next month.
+Debit||An entry on the left side of an account, which increases some account types and decreases others; it does not always mean money going out.
+Deferred Tax Asset|DTA|An accounting amount for a tax benefit that may reduce future tax bills, recorded only when the relevant rules allow it.
+Deferred Tax Liability|DTL|An accounting amount for income tax expected to become payable later because accounting values and tax values differ.
+Direct Labor||The cost of workers' time that can be traced to making a product or completing a specific job.
+Direct Materials||Materials that become part of a product and can be traced to it, like wood used to build a table.
+Double-Entry Bookkeeping||Recording each transaction with matching total debits and credits in at least two accounts, so the books stay balanced.
+Expense||A cost counted against a period's income, like the rent used up while running a shop that month.
+External Audit||A check by an independent outside auditor who gives an opinion on whether financial reports meet the relevant reporting rules.
+Fair Value||The price for selling an asset or transferring an obligation in a normal deal between market participants on the measurement date.
+First-In, First-Out|FIFO|An inventory costing method that treats the oldest costs as belonging to the first items sold, even if different physical items leave first.
+Financial Accounting||Recording business activity and preparing financial reports mainly for people outside the business, such as investors and lenders.
+Financial Statements||The main reports showing a business's financial position, performance, and cash movements, along with notes explaining important details.
+Finished Goods||Products that are fully made and ready for customers to buy, like boxed shoes waiting in a warehouse.
+Fiscal Year||The twelve-month period a business uses for its yearly accounts, which does not have to start in January.
+Flexible Budget||A budget adjusted to the actual amount of work or sales, making planned and actual costs easier to compare fairly.
+General Journal||A date-ordered record of accounting entries, showing which accounts change, by how much, and why.
+General Ledger|GL|The main collection of a business's accounts and balances, bringing recorded transactions together for financial reports.
+Going Concern||The assumption that a business will keep operating for the foreseeable future, rather than needing to close soon.
+Historical Cost||Recording something using the amount from its original transaction, with later changes made when the accounting rules require them.
+Income Tax Expense||The income tax cost counted in a period's profit calculation, which can differ from the tax cash actually paid.
+Indirect Cost||A cost that cannot easily be traced to one specific product or job, like electricity shared by a whole workshop.
+Intangible Asset||An identifiable asset without a physical form, like certain patents or software, that meets the accounting rules for being recorded.
+Internal Controls||Checks and routines that help protect assets, keep records reliable, and follow rules, like requiring approval before large payments.
+Job Order Costing||Tracking the costs of each separate job or batch, like recording materials and work used for one custom kitchen.
+Journal Entry||A written accounting record of a transaction or adjustment, showing the accounts changed and matching debit and credit amounts.
+Last-In, First-Out|LIFO|An inventory costing method treating the newest costs as sold first; US rules may allow it, but IFRS inventory rules do not.
+Manufacturing Overhead||Factory costs beyond direct materials and direct production work, like factory rent, machine wear, and supervisors' pay.
+Matching Principle||Counting related costs with the income or period they help produce, while still following the rules for recording assets and obligations.
+Materiality||Whether information is important enough that leaving it out or getting it wrong could change someone's decision about the financial reports.
+Net Realizable Value|NRV|For stock, the expected selling price minus the costs still needed to finish it and make the sale.
+Normal Balance||The debit or credit side where an account usually increases, like cash normally increasing with a debit.
+Notes Payable||Money a business owes under written promises to repay specified amounts, often with interest and a due date.
+Notes Receivable||Money others owe a business under written promises to repay specified amounts, often with interest and a due date.
+Period Cost||A cost counted as an expense for the relevant period instead of being stored in product inventory, like office salaries.
+Periodic Inventory System||Checking stock and working out the cost of goods sold at intervals, often using a physical count instead of updating after every sale.
+Managerial Accounting||Preparing numbers and other information for managers inside a business to help them plan, control work, and make choices.
+Perpetual Inventory System||Updating stock records whenever goods are bought, sold, or moved, while still using physical counts to catch mistakes or losses.
+Petty Cash||A small amount of cash kept for minor business purchases, like stamps, with receipts to track how it is used.
+Posting||Moving information from accounting entries into the relevant accounts so their balances show the recorded changes.
+Prepaid Expense||Something paid for before its benefit is used, like a year's insurance paid upfront and counted as an expense month by month.
+Process Costing||Adding costs by production stage and averaging them across similar items, like thousands of identical bottles moving through a factory.
+Product Cost||A cost included in stock until the goods sell, such as a manufacturer's materials, direct production work, and factory overhead.
+Property, Plant, and Equipment|PP&E|Physical things a business uses over more than one period, like buildings, machines, delivery trucks, and equipment.
+Raw Materials||The basic supplies waiting to become products, like flour for bread or wood for furniture.
+Reconciliation||Comparing records with each other or with supporting evidence, then explaining or fixing differences between them.
+Residual Value||The estimated amount an asset could be sold for at the end of its useful life, after paying disposal costs.
+Revenue Recognition||Deciding when and how much sales income to record, often as promised goods or services reach the customer rather than when cash arrives.
+Reversing Entry||An entry at the start of a new period that undoes a selected earlier adjustment to make later routine recording easier.
+Segregation of Duties||Giving different people responsibility for approving actions, handling assets, and keeping records, so one person cannot easily hide a mistake or theft.
+Source Document||An original record supporting a transaction, like a receipt, invoice, or bank statement used to back up an accounting entry.
+Standard Costing||Using planned costs for products or work, then comparing them with actual costs to see what needs investigating.
+Statement of Cash Flows||A report showing cash coming in and going out from running the business, buying or selling investments, and raising or repaying funding.
+Statement of Changes in Equity||A report showing how the owners' stake changed, including profit, losses, money owners added, and payments made to them.
+Straight-Line Depreciation||Spreading an asset's cost minus its expected end value evenly over the years the business expects to use it.
+Subsidiary Ledger||A detailed set of records supporting a main account, like individual customers' unpaid bills adding up to total accounts receivable.
+T-Account||A simple T-shaped picture of an account, with debits on the left and credits on the right, used to understand entries.
+Temporary Account||An account that collects activity for one reporting period and is then cleared, like a sales or expense account.
+Trial Balance||A list checking that total debit balances equal total credit balances, though matching totals do not prove every record is correct.
+Weighted-Average Cost||A way to cost stock by dividing the total cost of available items by their total number to get an average cost per item.
+Work in Process|WIP|Products that have started being made but are not finished, including the materials, work, and factory costs added so far.
 `;
 
 export const categories = ['Finance', 'Business', 'MBA', 'Accounting', 'Investing', 'Management', 'Sales', 'Marketing', 'Board of Directors Essentials', 'Venture Capital'];

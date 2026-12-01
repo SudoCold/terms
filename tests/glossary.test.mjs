@@ -16,13 +16,12 @@ test('the offline glossary has complete, unique terms across all ten subjects', 
     assert.ok(categories.includes(term.category));
   }
 });
-test('new subject definitions stay within one or two short sentences', () => {
-  const added = terms.filter(t => ['Board of Directors Essentials', 'Venture Capital'].includes(t.category));
-  assert.equal(added.length, 200);
-  for (const term of added) {
+test('every subject uses distinct definitions of one or two short sentences', () => {
+  assert.equal(new Set(terms.map(term => term.definition)).size, terms.length);
+  for (const term of terms) {
     const sentences = term.definition.match(/[.!?](?:\s|$)/g) || [];
     assert.ok(sentences.length >= 1 && sentences.length <= 2, term.name);
-    assert.ok(term.definition.split(/\s+/).length <= 55, term.name);
+    assert.ok(term.definition.split(/\s+/).length <= 40, term.name);
   }
 });
 test('search handles acronyms, punctuation, case, and spacing', () => {
